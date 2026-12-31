@@ -23,7 +23,7 @@ A modular, local-first, free & open-source **Serbian BIMCraft library, BIMobject
 | `bimolex/` | **Bimolex** Blender 5.x archviz addon (`View3D > N > BMX`): Materialiq/EPBR/Raw_PBR + `Archi Glass Krupaja`, 3D roof tiles + *sleme* + *oluci*, single-emitter OpenScatter grass with per-asset seeds, one-way per-floor bounce ceiling, native `engon` spawning & instant-on Interniq lamps |
 | `tools/` | Reversible PBR albedo library patcher (`patch_asset_library.py` + `albedo_changelog.json`) for syncing shared team `AssetLibrary` copies without re-uploading 50+ GB |
 | `TEAM_SYNC_PROMPT.md` | One-paste Antigravity setup prompt to make a teammate's PC 100% identical |
-| `SETUP-ONCE.ps1` | One-click Windows installer (BIMCraft PyAddins + ribbon buttons + `Serbia.bimt` template + `bimolex` Blender junction & auto-enable + clean `bimolex.zip`) |
+| `SETUP-ONCE.ps1` | One-click Windows installer (BIMCraft PyAddins + ribbon buttons + `Serbia.bimt` template + `RvtIO.Cli` `.rfa` converter + `bimolex` Blender junction & auto-enable + clean `bimolex.zip`) |
 | `converters_to_look_foreward_to.md` | Tracked list of free/open-source converters, licensing warnings, and mesh sidekicks |
 | `FUTURE_GOALS.md` | Planned future improvements (yard vegetation scattering, roads, edge bevelling, GeoNodes cobblestone, roof framing) |
 
@@ -49,7 +49,7 @@ blender -b --python-exit-code 1 --python bimolex\tests\test_bimolex.py
 1. Enable agent access in BIMCraft (`File > Settings > Agents`).
 2. Load `browser-addon/` unpacked in Chrome/Edge/Firefox (`+ Auto-3D` is ON by default).
 3. Click **RS Asset Browser** inside BIMCraft (auto-starts `asset-bridge/server.py` silently, or run `start_asset_bridge.bat`).
-4. Optional: install `RvtIO.Cli` (MIT, `IOExtend/RvtIO`) for automatic `.rfa` → `.glb`/`IFC4` conversion. Converted assets are prefixed `[CONV]` with `Verified: false` so `audit_converted.py` flags them before issuing drawings.
+4. `RvtIO.Cli` (MIT, `IOExtend/RvtIO`) is auto-installed by `SETUP-ONCE.ps1` for automatic `.rfa` → `.glb`/`IFC4` conversion — no manual converter setup needed. Converted assets are prefixed `[CONV]` with `Verified: false` so `audit_converted.py` flags them before issuing drawings.
 
 ### Rebuild Data Files After Editing `catalogs/`
 ```powershell

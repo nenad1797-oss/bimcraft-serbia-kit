@@ -2,6 +2,7 @@
 .SYNOPSIS
   One-click setup for the unified bimcraft-serbia-kit + Bimolex monorepo.
   - Installs BIMCraft Serbia PyAddins, ribbon buttons, serbia_kit_root.txt & Serbia.bimt template
+  - Auto-installs RvtIO.Cli (MIT .rfa converter) via dotnet tool (installing .NET 8 SDK via winget if missing)
   - Junctions Bimolex addon into Blender 5.x scripts\addons\bimolex (and auto-enables it)
   - Builds shareable bimolex\blender\bimolex.zip (excluding __pycache__)
   - Prints next steps for companion addons (hdri-split, OpenScatter), browser addon & AssetLibrary sync
@@ -23,6 +24,38 @@ if (Test-Path $InstallPy) {
         throw "install_pyaddins.py failed (exit code $LASTEXITCODE)"
     }
     Write-Host "[OK] Installed BIMCraft PyAddins, 'Serbia Kit' ribbon buttons, and Serbia.bimt template" -ForegroundColor Green
+}
+
+# 1b. Auto-install RvtIO.Cli (MIT .rfa/.rvt converter) if missing
+$RvtioCmd = Get-Command rvtio -ErrorAction SilentlyContinue
+$RvtioPath = if ($RvtioCmd) { $RvtioCmd.Source } else { Join-Path $env:USERPROFILE ".dotnet\tools\rvtio.exe" }
+if (Test-Path $RvtioPath) {
+    $RvtioVer = (& $RvtioPath --version 2>$null | Select-Object -First 1)
+    Write-Host "[OK] RvtIO converter ready ($RvtioVer) -> $RvtioPath" -ForegroundColor Green
+} else {
+    $DotnetCmd = Get-Command dotnet -ErrorAction SilentlyContinue
+    $DotnetExe = if ($DotnetCmd) { $DotnetCmd.Source } elseif (Test-Path "C:\Program Files\dotnet\dotnet.exe") { "C:\Program Files\dotnet\dotnet.exe" } else { $null }
+    if (-not $DotnetExe) {
+        $Winget = Get-Command winget -ErrorAction SilentlyContinue
+        if ($Winget) {
+            Write-Host "[..] Installing .NET 8 SDK via winget for RvtIO.Cli..." -ForegroundColor Yellow
+            & $Winget.Source install -e --id Microsoft.DotNet.SDK.8 --silent --accept-package-agreements --accept-source-agreements
+            if (Test-Path "C:\Program Files\dotnet\dotnet.exe") { $DotnetExe = "C:\Program Files\dotnet\dotnet.exe" }
+        }
+    }
+    if ($DotnetExe) {
+        Write-Host "[..] Installing RvtIO.Cli (MIT .rfa converter)..." -ForegroundColor Yellow
+        & $DotnetExe tool install --global RvtIO.Cli
+        $RvtioFallback = Join-Path $env:USERPROFILE ".dotnet\tools\rvtio.exe"
+        if (Test-Path $RvtioFallback) {
+            $RvtioVer = (& $RvtioFallback --version 2>$null | Select-Object -First 1)
+            Write-Host "[OK] Installed RvtIO converter ($RvtioVer) -> $RvtioFallback" -ForegroundColor Green
+        } else {
+            Write-Warning "RvtIO.Cli install did not produce $RvtioFallback. Run 'dotnet tool install --global RvtIO.Cli' manually."
+        }
+    } else {
+        Write-Warning ".NET SDK not found and winget unavailable; skipping RvtIO.Cli auto-install (IFC/GLB/OBJ imports still work)."
+    }
 }
 
 # 2. Ensure assets_bimobject\ root exists
@@ -91,5 +124,5 @@ Write-Host ""
 Write-Host "Next steps:" -ForegroundColor Yellow
 Write-Host "  1. Companion Blender extensions: install 'hdri-split' (https://github.com/nenad1797-oss/hdri-split) and 'OpenScatter' (https://github.com/joseph-wardle/openscatter)."
 Write-Host "  2. Browser addon: load '$RepoRoot\browser-addon' unpacked in Chrome/Edge/Firefox (+ Auto-3D is ON by default)."
-Write-Host "  3. Local bridge:  python '$RepoRoot\asset-bridge\server.py' (listens on 127.0.0.1:41735)."
+Write-Host "  3. Local bridge:  auto-starts silently when you click 'RS Asset Browser' in BIMCraft (or run '$RepoRoot\asset-bridge\server.py')."
 Write-Host "  4. Library sync:  see TEAM_SYNC_PROMPT.md to run tools\patch_asset_library.py --install-archi-glass --apply on your AssetLibrary."
