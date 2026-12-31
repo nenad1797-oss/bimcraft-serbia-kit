@@ -27,6 +27,7 @@ def _cycles_archviz_setup(context):
     scene.render.engine = "CYCLES"
 
     gpu_enabled = False
+    active_backend = None
     try:
         cycles_addon = context.preferences.addons.get("cycles")
         if cycles_addon is not None:
@@ -39,8 +40,14 @@ def _cycles_archviz_setup(context):
                     if gpu_devs:
                         for d in cp.devices:
                             d.use = (d.type == backend)
+                        if backend == "ONEAPI" and hasattr(cp, "use_oneapi_embree"):
+                            try:
+                                cp.use_oneapi_embree = True
+                            except Exception:
+                                pass
                         scene.cycles.device = "GPU"
                         gpu_enabled = True
+                        active_backend = backend
                         log("Cycles GPU enabled: %s (%s)" % (backend, gpu_devs[0].name))
                         break
                 except Exception:
@@ -61,14 +68,24 @@ def _cycles_archviz_setup(context):
         scene.cycles.use_adaptive_sampling = True
         scene.cycles.preview_samples = 32
         scene.cycles.samples = 128
+        pref_denoiser = "OPTIX" if active_backend == "OPTIX" else "OPENIMAGEDENOISE"
         for den_attr in ("denoiser", "preview_denoiser"):
             try:
-                setattr(scene.cycles, den_attr, "OPTIX" if gpu_enabled else "OPENIMAGEDENOISE")
+                setattr(scene.cycles, den_attr, pref_denoiser)
             except Exception:
                 try:
                     setattr(scene.cycles, den_attr, "OPENIMAGEDENOISE")
                 except Exception:
                     pass
+        if pref_denoiser == "OPENIMAGEDENOISE" and gpu_enabled:
+            try:
+                scene.cycles.denoising_use_gpu = True
+            except Exception:
+                pass
+            try:
+                scene.cycles.denoising_input_passes = "RGB_ALBEDO_NORMAL"
+            except Exception:
+                pass
     except Exception:
         pass
     try:
@@ -298,7 +315,7 @@ class BMX_OT_clear_grass(bpy.types.Operator):
 class BMX_OT_cycles_setup(bpy.types.Operator):
     bl_idname = "bmx.cycles_setup"
     bl_label = "Archviz Cycles Setup"
-    bl_description = "Configure Cycles OPTIX GPU, AgX Medium High Contrast, denoiser, and high bounces"
+    bl_description = "Configure Cycles GPU (OptiX/CUDA/HIP/oneAPI), AgX Medium High Contrast, denoiser, and high bounces"
     bl_options = {"REGISTER", "UNDO"}
 
     def execute(self, context):

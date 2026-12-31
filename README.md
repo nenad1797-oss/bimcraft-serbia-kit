@@ -29,6 +29,7 @@ A modular, local-first, free & open-source **Serbian BIMCraft library, BIMobject
 
 ## Companion Blender Extensions (Installed Separately)
 - **[hdri-split](https://github.com/nenad1797-oss/hdri-split)** — Driven directly by Bimolex for `HYBRID` low-VRAM HDRI worlds with accurate highlight recovery.
+- **[OptimiZoran](https://github.com/nenad1797-oss/OptimiZoran)** — Geometry density, VRAM, and scatter optimizer with live GPU VRAM guard and 1-click packed texture resizing.
 - **[OpenScatter](https://github.com/joseph-wardle/openscatter)** — Drives 100% of Bimolex's lawn/vegetation scattering on a single carved emitter per lawn.
 - **Engon (Polygoniq)** — Required for native `materialiq_full`, `botaniq_full`, `interniq_full`, and `traffiq_full` spawning and live `pq_light_*` / `tq_main_lights` controls.
 
