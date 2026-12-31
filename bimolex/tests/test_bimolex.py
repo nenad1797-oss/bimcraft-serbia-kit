@@ -1,5 +1,6 @@
 """Headless Blender 5.x end-to-end test for unified Bimolex (zero hardcoded paths, engon, one-way ceiling)."""
 
+import json
 import os
 import sys
 from pathlib import Path
@@ -24,9 +25,11 @@ from bimolex.model import floors
 
 def _clear_scene():
     for o in list(bpy.data.objects):
-        bpy.data.objects.remove(o, do_unlink=True)
+        if o.library is None:
+            bpy.data.objects.remove(o, do_unlink=True)
     for m in list(bpy.data.meshes):
-        bpy.data.meshes.remove(m, do_unlink=True)
+        if m.library is None:
+            bpy.data.meshes.remove(m, do_unlink=True)
 
 
 def run():
@@ -65,6 +68,11 @@ def run():
         print("IMPORT RESULT:", res)
         assert res["objects"] > 100
         assert res["levels"] >= 2
+        assert res["skipped_lights"] > 0, f"Expected BIMCraft light fixtures to be stripped, got {res['skipped_lights']}"
+        assert not any("svetiljk" in o.name.lower() for o in bpy.data.objects), "BIMCraft light fixture mesh leaked into scene!"
+        saved_anchors = json.loads(sc.get("bmx_bimc_light_anchors", "[]"))
+        assert len(saved_anchors) == res["skipped_lights"], f"Anchor mismatch: {len(saved_anchors)} vs {res['skipped_lights']}"
+        print(f"SKIPPED BIMCRAFT LIGHTS CHECK: {res['skipped_lights']} fixture(s) stripped, {len(saved_anchors)} anchor(s) saved")
 
         story_names = [s["name"] for s in floors.stories(bpy.context)]
         assert any("Prizemlje" in n for n in story_names)
@@ -229,6 +237,8 @@ def run():
             sp, act = bmx_archviz.spawn_interior_lights(bpy.context, strength_w=45.0, kelvin=3000)
             raw_area_lights = [o for o in bpy.data.collections.get("BMX_Interior_Lights", []).objects if o.type == "LIGHT"] if bpy.data.collections.get("BMX_Interior_Lights") else []
             assert len(raw_area_lights) == 0, f"Expected ZERO raw AREA lights, found {raw_area_lights}"
+            assert sp == res["skipped_lights"], f"Expected {res['skipped_lights']} spawned Interniq lamps, got {sp}"
+            assert act >= sp, f"Expected >= {sp} activated Interniq lamps, got {act}"
             print(f"ENGON-ONLY LIGHTS CHECK: spawned={sp} native Interniq lamp(s), activated={act}, raw AREA=0")
         else:
             print("SKIP engon native check (engon extension not installed)")

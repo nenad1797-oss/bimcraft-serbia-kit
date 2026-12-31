@@ -1,11 +1,13 @@
 """End-to-end BIMCraft (.bimc) importer: GLB load, story organization, materials, glass, roof tiles."""
 
+import json
 import os
 import re
 import tempfile
 from pathlib import Path
 
 import bpy
+from mathutils import Vector
 
 from ..build import materials as bmx_materials
 from ..build import roof_details as bmx_roof_details
@@ -21,6 +23,33 @@ from ..core.log import log
 from ..io import bimcraft as bmx_io
 from ..io import library as bmx_lib
 from ..model import floors
+
+
+_LIGHT_FIXTURE_TOKENS = (
+    "svetiljk", "plafonjer", "luster", "rasvet", "lampa", "lamp_",
+    "sijalic", "reflektor", "lighting", "light_fixture", "luminaire",
+    "ceiling_light", "wall_sconce", "pendant", "chandelier",
+    "downlight", "spotlight",
+)
+_STRUCTURAL_CATS = {
+    "wall", "floor", "roof", "door", "window", "toposolid", "stair",
+    "ramp", "railing", "column", "structuralcolumn", "beam",
+    "footing", "stripfooting",
+}
+
+
+def is_bimcraft_light_fixture(category, family_name="", type_name="", obj_name=""):
+    """Return True if a BIMCraft object is a light fixture (never matches switches/outlets/panels)."""
+    cat = str(category or "").strip().lower()
+    if cat in ("lighting", "lightingfixture", "light"):
+        return True
+    if cat in _STRUCTURAL_CATS:
+        return False
+    blob = "%s %s %s" % (family_name or "", type_name or "", obj_name or "")
+    low = blob.lower()
+    if any(ex in low for ex in ("prekidac", "uticnic", "razvodna", "switch", "outlet", "socket", "panel")):
+        return False
+    return any(tok in low for tok in _LIGHT_FIXTURE_TOKENS)
 
 
 def _short_label(text, max_len=20):
@@ -76,9 +105,32 @@ def import_bimc(context, bimc_path, replace_existing=True):
 
     elems_by_id = meta["elements_by_id"]
     imported_meshes = []
+    light_anchors = []
+    skipped_lights = 0
     for obj in new_objs:
         eid = _extract_element_id(obj.name)
         info = elems_by_id.get(eid) if eid else None
+
+        cat_check = info["category"] if info is not None else ""
+        fam_check = info["family_name"] if info is not None else ""
+        typ_check = info["type_name"] if info is not None else ""
+        if is_bimcraft_light_fixture(cat_check, fam_check, typ_check, obj.name):
+            if obj.type == "MESH" and obj.data is not None:
+                pts = [obj.matrix_world @ Vector(c) for c in obj.bound_box]
+                ctr = sum(pts, Vector((0, 0, 0))) / 8.0
+                max_z = max(p.z for p in pts)
+                light_anchors.append({
+                    "id": info["id"] if info is not None else obj.name,
+                    "level": info["level_name"] if info is not None else "",
+                    "type": info["type_name"] if info is not None else obj.name,
+                    "pos": [round(float(ctr.x), 4), round(float(ctr.y), 4), round(float(max_z), 4)],
+                })
+            me = obj.data if obj.type == "MESH" else None
+            bpy.data.objects.remove(obj, do_unlink=True)
+            if me is not None and me.users == 0:
+                bpy.data.meshes.remove(me)
+            skipped_lights += 1
+            continue
 
         if info is not None:
             cat = info["category"]
@@ -113,6 +165,12 @@ def import_bimc(context, bimc_path, replace_existing=True):
         move_object_to_collection(obj, target_col)
         if obj.type == "MESH" and obj.data is not None:
             imported_meshes.append(obj)
+
+    context.scene["bmx_bimc_light_anchors"] = json.dumps(light_anchors)
+    if skipped_lights > 0:
+        log("Skipped %d BIMCraft light fixture mesh(es); saved %d anchor(s) for Engon/Interniq lamps" % (
+            skipped_lights, len(light_anchors)
+        ))
 
     bpy.context.view_layer.update()
 
@@ -149,7 +207,6 @@ def import_bimc(context, bimc_path, replace_existing=True):
             ground_z = 0.0
             topo_objs = [o for o in imported_meshes if o.get("bmx_category") == "toposolid"]
             if topo_objs:
-                from mathutils import Vector
                 ground_z = min(max((o.matrix_world @ Vector(c)).z for c in o.bound_box) for o in topo_objs)
             wall_objs = [o for o in imported_meshes if o.get("bmx_category") == "wall"]
             n_gutters, n_downspouts = bmx_roof_details.build_oluci(
@@ -173,6 +230,7 @@ def import_bimc(context, bimc_path, replace_existing=True):
         "sleme_caps": n_sleme_caps,
         "gutters": n_gutters,
         "downspouts": n_downspouts,
+        "skipped_lights": skipped_lights,
     }
     log("Import complete: %s" % summary)
     return summary

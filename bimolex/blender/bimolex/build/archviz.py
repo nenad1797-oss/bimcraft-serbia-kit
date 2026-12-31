@@ -1,5 +1,6 @@
 """Archviz helpers: HDRI Split default world, Mist + Fog Glow compositor, opt-in Saffron Flim, Light Portals, Interniq lights, 2-point cameras."""
 
+import json
 import math
 import tempfile
 from pathlib import Path
@@ -333,53 +334,99 @@ def activate_interniq_lights(objs, strength=55.0, kelvin=3200):
 
 
 def spawn_interior_lights(context, strength_w=45.0, kelvin=3000):
-    """Replace BIMCraft lighting placeholders with native Engon/Interniq lamps ONLY (zero raw AREA lights!)."""
+    """Spawn native Engon/Interniq lamps at BIMCraft light anchors and remove any legacy BIMCraft light meshes."""
     from ..io import engon_native
+    from .import_bim import is_bimcraft_light_fixture
 
     col = bpy.data.collections.get("BMX_Interior_Lights")
     if col is None:
         col = bpy.data.collections.new("BMX_Interior_Lights")
         context.scene.collection.children.link(col)
+    col_objs = set(col.objects)
+
+    # Load saved ceiling anchors from import_bimc()
+    anchors = []
+    raw_anchors = context.scene.get("bmx_bimc_light_anchors")
+    if raw_anchors:
+        try:
+            parsed = json.loads(raw_anchors) if isinstance(raw_anchors, str) else list(raw_anchors)
+            for item in parsed:
+                if isinstance(item, dict) and isinstance(item.get("pos"), (list, tuple)) and len(item["pos"]) == 3:
+                    anchors.append(dict(item))
+        except Exception as exc:
+            log("WARN failed reading bmx_bimc_light_anchors: %s" % exc)
+
+    # Also strip any legacy BIMCraft light fixture meshes left in older .blend files
+    removed_legacy = 0
+    for o in list(context.scene.objects):
+        if o.type == "MESH" and not o.get("bmx_interniq_light") and is_bimcraft_light_fixture(
+            o.get("bmx_category"), o.get("bmx_family"), o.get("bmx_type"), o.name
+        ):
+            pts = [o.matrix_world @ Vector(c) for c in o.bound_box]
+            ctr = sum(pts, Vector((0, 0, 0))) / 8.0
+            max_z = max(p.z for p in pts)
+            pos = [round(float(ctr.x), 4), round(float(ctr.y), 4), round(float(max_z), 4)]
+            if not any((Vector(a["pos"]) - Vector(pos)).length < 0.15 for a in anchors):
+                anchors.append({
+                    "id": str(o.get("bmx_id") or o.name),
+                    "level": str(o.get("bmx_level") or ""),
+                    "type": str(o.get("bmx_type") or o.name),
+                    "pos": pos,
+                })
+            me = o.data
+            bpy.data.objects.remove(o, do_unlink=True)
+            if me is not None and me.users == 0:
+                bpy.data.meshes.remove(me)
+            removed_legacy += 1
+    if removed_legacy:
+        context.scene["bmx_bimc_light_anchors"] = json.dumps(anchors)
+        log("Removed %d legacy BIMCraft light fixture mesh(es)" % removed_legacy)
+
+    # Preserve positions of user-placed Interniq lamps outside BMX_Interior_Lights so we don't double-spawn
+    manual_iq_positions = []
+    for o in context.scene.objects:
+        if o.library is None and o not in col_objs and not o.get("bmx_interniq_light"):
+            if "iq_lamp" in o.name.lower():
+                manual_iq_positions.append(o.matrix_world.translation.copy())
+
     for o in list(col.objects):
         bpy.data.objects.remove(o, do_unlink=True)
 
     spawned = 0
-    for o in list(context.scene.objects):
-        if o.type == "MESH" and o.get("bmx_category") == "lighting" and not o.get("bmx_interniq_light"):
-            pts = [o.matrix_world @ Vector(c) for c in o.bound_box]
-            ctr = sum(pts, Vector((0, 0, 0))) / 8.0
-            max_z = max(p.z for p in pts)
-            spawn_pos = Vector((ctr.x, ctr.y, max_z))
-
-            roots = engon_native.spawn_engon_asset(
-                context,
-                engon_native.DEFAULT_CEILING_LAMP_ID,
-                location=spawn_pos,
-                make_editable=False,
-                collection=col,
-                pack="interniq",
-            )
-            if roots:
-                for r in roots:
-                    r["bmx_interniq_light"] = True
-                    r["bmx_replaced_fixture"] = o.name
-                    r.lightgroup = "Interior_Lights"
-                    engon_native.set_interniq_light_props([r], strength=strength_w, kelvin=kelvin)
-                # Hide crude BIMCraft placeholder disc now that the real Interniq lamp sits in its place
-                o.hide_viewport = True
-                o.hide_render = True
-                spawned += 1
-            else:
-                log("WARN could not spawn Engon Interniq lamp for %s (engon unavailable?)" % o.name)
+    for anchor in anchors:
+        spawn_pos = Vector(anchor["pos"])
+        if any((spawn_pos.xy - mp.xy).length < 0.45 for mp in manual_iq_positions):
+            continue
+        roots = engon_native.spawn_engon_asset(
+            context,
+            engon_native.DEFAULT_CEILING_LAMP_ID,
+            location=spawn_pos,
+            make_editable=False,
+            collection=col,
+            pack="interniq",
+        )
+        if roots:
+            for r in roots:
+                r["bmx_interniq_light"] = True
+                r["bmx_replaced_fixture"] = str(anchor.get("id") or "")
+                r.lightgroup = "Interior_Lights"
+                engon_native.set_interniq_light_props([r], strength=strength_w, kelvin=kelvin)
+            spawned += 1
+        else:
+            log("WARN could not spawn Engon Interniq lamp for anchor %s (engon unavailable?)" % anchor.get("id"))
 
     iq_objs = [
         o for o in context.scene.objects
-        if o.get("bmx_interniq_light") or "iq_lamp" in o.name.lower() or "iq_light" in o.name.lower()
+        if o.library is None and (
+            o.get("bmx_interniq_light") or "iq_lamp" in o.name.lower() or "iq_light" in o.name.lower()
+        )
     ]
     activated = engon_native.set_interniq_light_props(iq_objs, strength=strength_w, kelvin=kelvin)
     if activated == 0 and iq_objs:
         activated = activate_interniq_lights(iq_objs, strength=strength_w, kelvin=kelvin)
-    log("Engon/Interniq-only lights: %d BIMCraft fixture(s) swapped to native Interniq lamps, %d Interniq node(s) activated" % (spawned, activated))
+    log("Engon/Interniq-only lights: %d anchor lamp(s) spawned, %d legacy BIMCraft mesh(es) removed, %d Interniq node(s) activated" % (
+        spawned, removed_legacy, activated
+    ))
     return spawned, activated
 
 
