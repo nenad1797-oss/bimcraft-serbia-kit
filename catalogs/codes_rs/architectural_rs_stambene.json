@@ -1,0 +1,111 @@
+{
+  "code": "rs-pravilnik-58-2012",
+  "discipline": "architectural",
+  "base_code": "generic",
+  "name": "Serbia — Pravilnik za stambene zgrade i stanove",
+  "region": "Serbia",
+  "edition": "Sl. glasnik RS br. 58/2012, 74/2015, 82/2015",
+  "checked": false,
+  "references": [
+    "Pravilnik o uslovima i normativima za projektovanje stambenih zgrada i stanova (Sl. glasnik RS, br. 58/2012, 74/2015, 82/2015)",
+    "Pravilnik o energetskoj efikasnosti zgrada (Sl. glasnik RS, br. 61/2011)",
+    "Pravilnik o sertifikatima o energetskim svojstvima zgrada / CREP (Sl. glasnik RS, br. 102/2025)"
+  ],
+  "note": "Editable Serbian residential clearance and energy-limit reference (design helper, not permit sign-off). Verify latest amendments before filing.",
+  "bimcraft_rules": {
+    "stairs": {
+      "riser": 175.0,
+      "riser_max": 175.0,
+      "riser_min": 140.0,
+      "going": 280.0,
+      "going_min": 280.0,
+      "going_max": 320.0,
+      "width_min": 1200.0,
+      "guard_min": 1000.0,
+      "handrail_min": 900.0,
+      "handrail_max": 1050.0,
+      "headroom": 2200.0
+    },
+    "doors": {
+      "clear_width_min": 800.0,
+      "clear_height_min": 2000.0
+    }
+  },
+  "pravilnik_reference": {
+    "min_clear_ceiling_height_mm": 2600,
+    "attic_knee_wall_counted_from_mm": 1500,
+    "typical_floor_to_floor_mm": {
+      "single_family": [2900, 3050],
+      "multi_family": [2950, 3100],
+      "commercial": [3300, 3800]
+    },
+    "standard_door_openings_mm": {
+      "apartment_entrance": [1000, 2100],
+      "room_interior": [900, 2050],
+      "bathroom_wc": [800, 2050],
+      "balcony_single": [900, 2200],
+      "balcony_double": [1600, 2200]
+    },
+    "single_family_stairs": {
+      "min_width_mm": 900,
+      "max_riser_mm": 180,
+      "min_tread_mm": 270
+    },
+    "guardrail_high_drop_mm": 1100,
+    "energy_u_max": {
+      "new": {
+        "exterior_wall": 0.30,
+        "expansion_joint_wall": 0.35,
+        "flat_roof": 0.15,
+        "pitched_roof": 0.15,
+        "floor_over_unheated": 0.25,
+        "floor_over_open": 0.20,
+        "floor_on_ground": 0.30,
+        "wall_against_ground": 0.35,
+        "wall_toward_unheated": 0.40,
+        "window": 1.50,
+        "exterior_door": 1.60,
+        "curtain_wall": 1.40
+      },
+      "existing": {
+        "exterior_wall": 0.40,
+        "expansion_joint_wall": 0.50,
+        "flat_roof": 0.20,
+        "pitched_roof": 0.20,
+        "floor_over_unheated": 0.35,
+        "floor_over_open": 0.30,
+        "floor_on_ground": 0.40,
+        "wall_against_ground": 0.45,
+        "wall_toward_unheated": 0.55,
+        "window": 1.50,
+        "exterior_door": 1.60,
+        "curtain_wall": 1.40
+      }
+    },
+    "surface_resistances_m2k_w": {
+      "exterior_wall": { "r_si": 0.13, "r_se": 0.04 },
+      "exterior_wall_ventilated": { "r_si": 0.13, "r_se": 0.13 },
+      "flat_roof": { "r_si": 0.10, "r_se": 0.04 },
+      "pitched_roof": { "r_si": 0.10, "r_se": 0.04 },
+      "floor_over_unheated": { "r_si": 0.17, "r_se": 0.04 },
+      "floor_over_open": { "r_si": 0.17, "r_se": 0.04 },
+      "floor_on_ground": { "r_si": 0.17, "r_se": 0.00 },
+      "wall_against_ground": { "r_si": 0.13, "r_se": 0.00 },
+      "wall_toward_unheated": { "r_si": 0.13, "r_se": 0.13 }
+    },
+    "q_h_nd_class_c_max_kwh_m2a": {
+      "single_family_new": 65,
+      "single_family_existing": 75,
+      "multi_family_new": 60,
+      "multi_family_existing": 70,
+      "passive_house": 15
+    },
+    "design_outdoor_temp_c": {
+      "Beograd": -12.1,
+      "Novi Sad": -15.0,
+      "Nis": -14.5,
+      "Kragujevac": -15.0,
+      "Zlatibor / Mountain": -19.0
+    }
+  }
+}

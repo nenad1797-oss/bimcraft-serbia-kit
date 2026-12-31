@@ -1,0 +1,190 @@
+{
+  "schema_version": 2,
+  "description": "Multi-provider material map for Serbian BIMCraft assemblies -> Archi Glass Krupaja, Materialiq (via native engon), EPBR/AmbientCG, and Raw_PBR/Poliigon.",
+  "glass_exclude_keywords": [
+    "parna brana",
+    "hidroizolacija",
+    "folija",
+    "membrane",
+    "vazdusni",
+    "vazduh",
+    "izolacija",
+    "vuna",
+    "eps",
+    "xps",
+    "pir",
+    "wood",
+    "oak",
+    "hrast",
+    "metal",
+    "steel",
+    "alum",
+    "frame",
+    "handle",
+    "rubber",
+    "seal"
+  ],
+  "rules": [
+    {
+      "name": "Archi Glass Krupaja",
+      "keywords": ["glass", "staklo", "glaz", "glazing"],
+      "builtin": "archi_glass_krupaja",
+      "priority": 1
+    },
+    {
+      "name": "MQ_Facade_Plaster",
+      "provider": "materialiq",
+      "keywords": ["fasad", "silikat", "demit"],
+      "mq_path": "WS_Wall-Surfaces/mq_WS002_PLASTER-Thin-Layer.blend",
+      "value_mul": 0.84,
+      "sat_mul": 0.25,
+      "min_roughness": 0.88,
+      "bump_scale": 0.10,
+      "map_scale": 0.45,
+      "priority": 10
+    },
+    {
+      "name": "MQ_Interior_Plaster",
+      "provider": "materialiq",
+      "keywords": ["gips", "malter", "plaster", "glet", "krec"],
+      "mq_path": "WS_Wall-Surfaces/mq_WS002_PLASTER-Thin-Layer.blend",
+      "value_mul": 0.78,
+      "sat_mul": 0.18,
+      "min_roughness": 0.88,
+      "bump_scale": 0.05,
+      "map_scale": 0.50,
+      "priority": 11
+    },
+    {
+      "name": "MQ_Oak_Wood",
+      "provider": "materialiq",
+      "keywords": ["parket", "hrast", "oak", "drvo", "wood"],
+      "mq_path": "WD_Wood/mq_WD001_DECIDUOUS-Oak-Natural.blend",
+      "value_mul": 0.84,
+      "sat_mul": 0.88,
+      "min_roughness": 0.40,
+      "priority": 12
+    },
+    {
+      "name": "MQ_Timber_Framing",
+      "provider": "materialiq",
+      "keywords": ["camovina", "jelovina", "smreka", "rog", "greda", "timber", "osb"],
+      "mq_path": "WD_Wood/mq_WD026_DECIDUOUS-Oak-Sonoma.blend",
+      "value_mul": 0.85,
+      "sat_mul": 0.85,
+      "min_roughness": 0.55,
+      "priority": 13
+    },
+    {
+      "name": "MQ_Concrete_AB",
+      "provider": "materialiq",
+      "keywords": ["beton", "concrete", "kosuljica", "screed", "temelj"],
+      "mq_path": "CC_Concrete/mq_CC002_COMMON-Smooth-Poured.blend",
+      "value_mul": 0.82,
+      "sat_mul": 0.40,
+      "min_roughness": 0.78,
+      "bump_scale": 0.25,
+      "priority": 14
+    },
+    {
+      "name": "MQ_Brick_Porotherm",
+      "provider": "materialiq",
+      "keywords": ["cigla", "opeka", "porotherm", "giter", "blok", "brick"],
+      "mq_path": "WL_Walls/mq_WL030_BRICK-Running-Bond-Classic.blend",
+      "value_mul": 0.85,
+      "sat_mul": 0.85,
+      "min_roughness": 0.82,
+      "priority": 15
+    },
+    {
+      "name": "MQ_Ceramic_Roof_Tile",
+      "provider": "materialiq",
+      "keywords": ["crep", "tondach", "terracotta", "roof tile"],
+      "mq_path": "RF_Roof/mq_RF200_CERAMIC-STiles.blend",
+      "value_mul": 0.85,
+      "sat_mul": 0.85,
+      "min_roughness": 0.65,
+      "priority": 16
+    },
+    {
+      "name": "MQ_Anthracite_Steel",
+      "provider": "materialiq",
+      "keywords": ["antracit", "ral 7016", "celik", "steel", "sigurnosna", "metal"],
+      "mq_path": "ML_Metal/mq_ML040_STEEL-Blackened-Smooth.blend",
+      "value_mul": 0.48,
+      "sat_mul": 0.22,
+      "min_roughness": 0.38,
+      "bump_scale": 0.15,
+      "priority": 17
+    },
+    {
+      "name": "MQ_Aluminum_Brushed",
+      "provider": "materialiq",
+      "keywords": ["aluminijum", "okapnica", "inox", "chrome"],
+      "mq_path": "ML_Metal/mq_ML005_STEEL-Brushed-Directional.blend",
+      "value_mul": 0.85,
+      "sat_mul": 0.15,
+      "min_roughness": 0.30,
+      "priority": 18
+    },
+    {
+      "name": "MQ_White_PVC_Ceramic",
+      "provider": "materialiq",
+      "keywords": ["pvc", "mdf belo", "porcelain", "keramik", "plocic"],
+      "mq_path": "GE_Generic/mq_GE010_COLOR-White.blend",
+      "value_mul": 0.82,
+      "sat_mul": 0.08,
+      "min_roughness": 0.28,
+      "priority": 19
+    },
+    {
+      "name": "MQ_Gravel_Ballast",
+      "provider": "materialiq",
+      "keywords": ["sljunak", "gravel", "tampon"],
+      "mq_path": "GN_Ground/mq_GN125_PAVING-Pebbles-Round-S.blend",
+      "value_mul": 0.85,
+      "sat_mul": 0.55,
+      "min_roughness": 0.84,
+      "priority": 20
+    },
+    {
+      "name": "MQ_Stone_Paving",
+      "provider": "materialiq",
+      "keywords": ["behaton", "kamen", "stone", "terasa", "staza", "granit", "plocnik", "dvoriste"],
+      "mq_path": "GN_Ground/mq_GN111_PAVING-Flagstone-Sandstone.blend",
+      "value_mul": 0.80,
+      "sat_mul": 0.88,
+      "min_roughness": 0.74,
+      "priority": 20
+    },
+    {
+      "name": "Poliigon_Dirty_Ground",
+      "provider": "raw_pbr",
+      "blend_path": "02_Materials/Raw_PBR_Catalog.blend",
+      "mat_name": "Poliigon GroundDirtRocky020 2K",
+      "keywords": ["suta", "kamenjar", "rocky dirt"],
+      "value_mul": 0.88,
+      "min_roughness": 0.90,
+      "priority": 21
+    },
+    {
+      "name": "MQ_Asphalt",
+      "provider": "materialiq",
+      "keywords": ["asfalt", "asphalt"],
+      "mq_path": "GN_Ground/mq_GN001_SURFACE-Asphalt-Clean.blend",
+      "value_mul": 0.85,
+      "min_roughness": 0.80,
+      "priority": 21
+    },
+    {
+      "name": "MQ_Lawn_Ground",
+      "provider": "materialiq",
+      "keywords": ["trava", "humus", "zemlja", "lawn", "grass"],
+      "mq_path": "GN_Ground/mq_GN501_GROWTH-Lawn.blend",
+      "value_mul": 0.84,
+      "sat_mul": 0.92,
+      "min_roughness": 0.84,
+      "priority": 22
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "standard": "SRPS EN 60617 / JUS N.A3.xxx (harmonized with IEC 60617 installation plan symbols)",
+  "notes": "Plain JSON 2D symbol definitions in millimetres (y up, front toward -y). Consumed by families/build_families.py to emit native BIMCraft .bimf families with auto-circuit labels (`Circuit` + `Show Circuit`).",
+  "grid_voltage_v": 230.0,
+  "grid_frequency_hz": 50,
+  "symbols": {
+    "RS_Uticnica_Schuko_230V": {
+      "category": "outlet",
+      "description": "Serbian 230 V Schuko (protective contact) socket outlet",
+      "default_mounting_height_mm": 300,
+      "connector": {
+        "kind": "power",
+        "system": "power-balanced",
+        "poles": 1,
+        "voltage": 230.0,
+        "load_va": "Load",
+        "power_factor": 0.85,
+        "classification": "receptacle"
+      },
+      "plan_symbols": [
+        { "arc": { "centre": [0.0, -100.0], "radius": 80.0, "from": 0.0, "to": 180.0 } },
+        { "line": [[0.0, -20.0], [0.0, 40.0]] },
+        { "line": [[-90.0, 40.0], [90.0, 40.0]] },
+        { "line": [[-80.0, -100.0], [-100.0, -100.0]] },
+        { "line": [[80.0, -100.0], [100.0, -100.0]] },
+        {
+          "text": {
+            "at": [0.0, -210.0],
+            "height": 90.0,
+            "value": "{Circuit}",
+            "align": "center"
+          },
+          "visible": "Show Circuit"
+        }
+      ]
+    },
+    "RS_Prekidac_Jednopolni": {
+      "category": "switch",
+      "description": "Serbian single-pole / serial / changeover light switch",
+      "default_mounting_height_mm": 1050,
+      "connector": {
+        "kind": "switch",
+        "system": "switch",
+        "poles": 1,
+        "voltage": 0.0,
+        "load_va": 0.0,
+        "power_factor": 1.0,
+        "classification": "switching"
+      },
+      "plan_symbols": [
+        { "arc": { "centre": [0.0, 0.0], "radius": 55.0, "from": 0.0, "to": 360.0 } },
+        { "line": [[38.0, 38.0], [150.0, 150.0]] },
+        { "line": [[150.0, 150.0], [190.0, 110.0]] },
+        {
+          "text": {
+            "at": [0.0, -170.0],
+            "height": 90.0,
+            "value": "{Circuit}",
+            "align": "center"
+          },
+          "visible": "Show Circuit"
+        }
+      ]
+    },
+    "RS_Svetiljka_Plafonska": {
+      "category": "lighting",
+      "description": "Serbian ceiling luminaire (230 V, X-in-circle IEC 60617 plan symbol)",
+      "default_mounting_height_mm": 2600,
+      "connector": {
+        "kind": "power",
+        "system": "power-balanced",
+        "poles": 1,
+        "voltage": 230.0,
+        "load_va": "Load",
+        "power_factor": 0.9,
+        "classification": "lighting"
+      },
+      "plan_symbols": [
+        { "arc": { "centre": [0.0, 0.0], "radius": 110.0, "from": 0.0, "to": 360.0 } },
+        { "line": [[-78.0, -78.0], [78.0, 78.0]] },
+        { "line": [[-78.0, 78.0], [78.0, -78.0]] },
+        {
+          "text": {
+            "at": [0.0, -210.0],
+            "height": 90.0,
+            "value": "{Circuit}",
+            "align": "center"
+          },
+          "visible": "Show Circuit"
+        }
+      ]
+    },
+    "RS_Razvodna_Tabla_RT": {
+      "category": "equipment",
+      "description": "Serbian distribution board (razvodna tabla — RT)",
+      "default_mounting_height_mm": 1600,
+      "connector": null,
+      "plan_symbols": [
+        { "line": [[-200.0, -120.0], [200.0, -120.0], [200.0, 0.0], [-200.0, 0.0], [-200.0, -120.0]] },
+        { "line": [[-200.0, -120.0], [200.0, 0.0]] },
+        { "fill": { "rings": [[[-200.0, -120.0], [200.0, -120.0], [200.0, 0.0]]] } },
+        {
+          "text": {
+            "at": [0.0, -220.0],
+            "height": 100.0,
+            "value": "RT",
+            "align": "center"
+          }
+        }
+      ]
+    }
+  }
+}

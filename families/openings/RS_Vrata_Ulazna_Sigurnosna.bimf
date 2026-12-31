@@ -1,0 +1,861 @@
+{
+  "category": "door",
+  "forms": [
+    {
+      "from": 0.0,
+      "guid": "65713f3a-b320-425b-853c-5d24d5ebd0f0",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998803,
+      "material": "RS Alu Profil Antracit RAL 7016",
+      "sketch": [
+        {
+          "end": [
+            "-Width / 2 + Frame Width",
+            "-Wall Thickness / 2"
+          ],
+          "guid": "127d0ee3-25f6-4f49-8632-39ccd4c6cb58",
+          "id": 998791,
+          "start": [
+            "-Width / 2",
+            "-Wall Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width",
+            "Wall Thickness / 2"
+          ],
+          "guid": "f5ab0156-57cf-4e59-bcce-7a3f210c2fe2",
+          "id": 998790,
+          "start": [
+            "-Width / 2 + Frame Width",
+            "-Wall Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2",
+            "Wall Thickness / 2"
+          ],
+          "guid": "78ba81a3-b770-4e56-a325-445f679e2b5e",
+          "id": 998789,
+          "start": [
+            "-Width / 2 + Frame Width",
+            "Wall Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2",
+            "-Wall Thickness / 2"
+          ],
+          "guid": "f27018b6-5907-4b80-b928-7a8ba7f85be7",
+          "id": 998788,
+          "start": [
+            "-Width / 2",
+            "Wall Thickness / 2"
+          ]
+        }
+      ],
+      "to": "Height - Frame Width"
+    },
+    {
+      "from": 0.0,
+      "guid": "70d5f702-358f-43ab-a0c1-c34c6e9b3611",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998802,
+      "material": "RS Alu Profil Antracit RAL 7016",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2",
+            "-Wall Thickness / 2"
+          ],
+          "guid": "06b862c4-5fbc-4cf7-bb98-fbbc8496f39c",
+          "id": 998787,
+          "start": [
+            "Width / 2 - Frame Width",
+            "-Wall Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2",
+            "Wall Thickness / 2"
+          ],
+          "guid": "2c3f1005-61df-4f57-a26b-dcda4ffc2647",
+          "id": 998786,
+          "start": [
+            "Width / 2",
+            "-Wall Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width",
+            "Wall Thickness / 2"
+          ],
+          "guid": "a4a9f5f5-f9b1-4979-b7ff-5f722fb66431",
+          "id": 998785,
+          "start": [
+            "Width / 2",
+            "Wall Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width",
+            "-Wall Thickness / 2"
+          ],
+          "guid": "a26d56a8-4fa6-4ccf-b228-c8943cfa653a",
+          "id": 998784,
+          "start": [
+            "Width / 2 - Frame Width",
+            "Wall Thickness / 2"
+          ]
+        }
+      ],
+      "to": "Height - Frame Width"
+    },
+    {
+      "from": "Height - Frame Width",
+      "guid": "35dce51a-9155-4832-b446-bd2c08e9c944",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998801,
+      "material": "RS Alu Profil Antracit RAL 7016",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2",
+            "-Wall Thickness / 2"
+          ],
+          "guid": "7e237d79-4a14-4619-90f2-f2e3fac3bfcf",
+          "id": 998783,
+          "start": [
+            "-Width / 2",
+            "-Wall Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2",
+            "Wall Thickness / 2"
+          ],
+          "guid": "473cdf65-e9b7-42b4-aaad-71a9f8e317ed",
+          "id": 998782,
+          "start": [
+            "Width / 2",
+            "-Wall Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2",
+            "Wall Thickness / 2"
+          ],
+          "guid": "413aa797-adea-4c08-acdc-f424ce3b1b89",
+          "id": 998781,
+          "start": [
+            "Width / 2",
+            "Wall Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2",
+            "-Wall Thickness / 2"
+          ],
+          "guid": "a19453a2-662e-4613-ae42-2de9ff1401b7",
+          "id": 998780,
+          "start": [
+            "-Width / 2",
+            "Wall Thickness / 2"
+          ]
+        }
+      ],
+      "to": "Height"
+    },
+    {
+      "from": 0.0,
+      "guid": "f7ce819d-8239-4b69-900e-afae5de066d7",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998800,
+      "material": "RS Okapnica Aluminijum",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 - Frame Width",
+            "-Leaf Thickness / 2 - 20"
+          ],
+          "guid": "fd61443f-977c-4793-8745-d3b77871a632",
+          "id": 998779,
+          "start": [
+            "-Width / 2 + Frame Width",
+            "-Leaf Thickness / 2 - 20"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width",
+            "Leaf Thickness / 2 + 20"
+          ],
+          "guid": "c2980ed3-f766-4ec2-908f-be2effc481bd",
+          "id": 998778,
+          "start": [
+            "Width / 2 - Frame Width",
+            "-Leaf Thickness / 2 - 20"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width",
+            "Leaf Thickness / 2 + 20"
+          ],
+          "guid": "93f3e9f4-7c20-4155-9858-2615ff111273",
+          "id": 998777,
+          "start": [
+            "Width / 2 - Frame Width",
+            "Leaf Thickness / 2 + 20"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width",
+            "-Leaf Thickness / 2 - 20"
+          ],
+          "guid": "dc1f05d5-246b-414a-afa3-2898f7d3b6b3",
+          "id": 998776,
+          "start": [
+            "-Width / 2 + Frame Width",
+            "Leaf Thickness / 2 + 20"
+          ]
+        }
+      ],
+      "to": 22.0
+    },
+    {
+      "from": 22.0,
+      "guid": "0f4a51ef-36f5-4f00-ace3-f0ca798fa239",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998799,
+      "material": "RS Sigurnosna Vrata Tamna",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 - Frame Width - 2",
+            "-Leaf Thickness / 2"
+          ],
+          "guid": "01dd5651-9b54-41e7-a811-cb6f5ee2252d",
+          "id": 998775,
+          "start": [
+            "-Width / 2 + Frame Width + 2",
+            "-Leaf Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 2",
+            "Leaf Thickness / 2"
+          ],
+          "guid": "0156ccdb-564d-47f1-84cf-b56e81faca34",
+          "id": 998774,
+          "start": [
+            "Width / 2 - Frame Width - 2",
+            "-Leaf Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width + 2",
+            "Leaf Thickness / 2"
+          ],
+          "guid": "b1e44885-c1bc-4a3f-a127-fe1b1b9ec489",
+          "id": 998773,
+          "start": [
+            "Width / 2 - Frame Width - 2",
+            "Leaf Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width + 2",
+            "-Leaf Thickness / 2"
+          ],
+          "guid": "c531d85c-a75f-4c81-b8a8-88681ff6f09f",
+          "id": 998772,
+          "start": [
+            "-Width / 2 + Frame Width + 2",
+            "Leaf Thickness / 2"
+          ]
+        }
+      ],
+      "to": "Height - Frame Width - 2"
+    },
+    {
+      "from": 550.0,
+      "guid": "2e450390-0b35-4a55-864e-f94c0a5a4943",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998798,
+      "material": "Metal",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 - Frame Width - 15",
+            "Leaf Thickness / 2"
+          ],
+          "guid": "5bbf468e-034c-4529-a93b-f8de9b806aea",
+          "id": 998771,
+          "start": [
+            "-Width / 2 + Frame Width + 15",
+            "Leaf Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 15",
+            "Leaf Thickness / 2 + 4"
+          ],
+          "guid": "31b47984-a72d-4d00-b899-cb889132ff40",
+          "id": 998770,
+          "start": [
+            "Width / 2 - Frame Width - 15",
+            "Leaf Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width + 15",
+            "Leaf Thickness / 2 + 4"
+          ],
+          "guid": "a3661b15-7426-47f3-a342-6bad00c4284f",
+          "id": 998769,
+          "start": [
+            "Width / 2 - Frame Width - 15",
+            "Leaf Thickness / 2 + 4"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width + 15",
+            "Leaf Thickness / 2"
+          ],
+          "guid": "b2d48c63-8c1f-47fc-b52a-a7cbe12c535e",
+          "id": 998768,
+          "start": [
+            "-Width / 2 + Frame Width + 15",
+            "Leaf Thickness / 2 + 4"
+          ]
+        }
+      ],
+      "to": 566.0
+    },
+    {
+      "from": 1050.0,
+      "guid": "9e61d1c8-7462-4b33-8cd8-c0c32e2568fc",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998797,
+      "material": "Metal",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 - Frame Width - 15",
+            "Leaf Thickness / 2"
+          ],
+          "guid": "1d9d53ba-7a5d-4485-8c8d-7ef76195095f",
+          "id": 998767,
+          "start": [
+            "-Width / 2 + Frame Width + 15",
+            "Leaf Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 15",
+            "Leaf Thickness / 2 + 4"
+          ],
+          "guid": "98753335-af0d-46d4-9199-ba9724e9c60d",
+          "id": 998766,
+          "start": [
+            "Width / 2 - Frame Width - 15",
+            "Leaf Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width + 15",
+            "Leaf Thickness / 2 + 4"
+          ],
+          "guid": "91568f24-688d-465f-9b8f-951b2e4451bc",
+          "id": 998765,
+          "start": [
+            "Width / 2 - Frame Width - 15",
+            "Leaf Thickness / 2 + 4"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width + 15",
+            "Leaf Thickness / 2"
+          ],
+          "guid": "050d72cd-6428-4023-a939-dd405a9a4544",
+          "id": 998764,
+          "start": [
+            "-Width / 2 + Frame Width + 15",
+            "Leaf Thickness / 2 + 4"
+          ]
+        }
+      ],
+      "to": 1066.0
+    },
+    {
+      "from": 1550.0,
+      "guid": "453d5173-75e9-4134-b2fd-e0c9b2067b06",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998796,
+      "material": "Metal",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 - Frame Width - 15",
+            "Leaf Thickness / 2"
+          ],
+          "guid": "91fab67e-d9dc-499d-a300-2c6c31da7e45",
+          "id": 998763,
+          "start": [
+            "-Width / 2 + Frame Width + 15",
+            "Leaf Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 15",
+            "Leaf Thickness / 2 + 4"
+          ],
+          "guid": "1061bb8d-ea2b-499f-9f4e-b502bc064eec",
+          "id": 998762,
+          "start": [
+            "Width / 2 - Frame Width - 15",
+            "Leaf Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width + 15",
+            "Leaf Thickness / 2 + 4"
+          ],
+          "guid": "dedf0133-b2bc-4e49-bad2-c0aeef7a8347",
+          "id": 998761,
+          "start": [
+            "Width / 2 - Frame Width - 15",
+            "Leaf Thickness / 2 + 4"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width + 15",
+            "Leaf Thickness / 2"
+          ],
+          "guid": "5f822729-33e7-4c44-abae-eefe9c0d4ea3",
+          "id": 998760,
+          "start": [
+            "-Width / 2 + Frame Width + 15",
+            "Leaf Thickness / 2 + 4"
+          ]
+        }
+      ],
+      "to": 1566.0
+    },
+    {
+      "from": 620.0,
+      "guid": "328c2a3e-3ef9-4dc1-b619-e0b6e9f13420",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998795,
+      "material": "Metal",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 - Frame Width - 95",
+            "Leaf Thickness / 2 + 52"
+          ],
+          "guid": "012c2992-7d1a-4b8d-9beb-346b8e493d86",
+          "id": 998759,
+          "start": [
+            "Width / 2 - Frame Width - 125",
+            "Leaf Thickness / 2 + 52"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 95",
+            "Leaf Thickness / 2 + 78"
+          ],
+          "guid": "1ee6f0cd-7f8b-45cd-b7f5-3b54d68fe8a6",
+          "id": 998758,
+          "start": [
+            "Width / 2 - Frame Width - 95",
+            "Leaf Thickness / 2 + 52"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 125",
+            "Leaf Thickness / 2 + 78"
+          ],
+          "guid": "90d454f4-fb05-47e3-8fa1-389faad2a4c2",
+          "id": 998757,
+          "start": [
+            "Width / 2 - Frame Width - 95",
+            "Leaf Thickness / 2 + 78"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 125",
+            "Leaf Thickness / 2 + 52"
+          ],
+          "guid": "185d3364-5e25-49d1-90a5-3e03fd9147a2",
+          "id": 998756,
+          "start": [
+            "Width / 2 - Frame Width - 125",
+            "Leaf Thickness / 2 + 78"
+          ]
+        }
+      ],
+      "to": 1620.0
+    },
+    {
+      "from": 720.0,
+      "guid": "7e5a8c07-658e-43b1-ad89-af5eae599366",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998794,
+      "material": "Metal",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 - Frame Width - 95",
+            "Leaf Thickness / 2"
+          ],
+          "guid": "f20760e5-53ba-4f82-ac24-8ec3fa72be41",
+          "id": 998755,
+          "start": [
+            "Width / 2 - Frame Width - 125",
+            "Leaf Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 95",
+            "Leaf Thickness / 2 + 52"
+          ],
+          "guid": "d6f592d5-fde6-44a0-abe0-c6e4a462e46d",
+          "id": 998754,
+          "start": [
+            "Width / 2 - Frame Width - 95",
+            "Leaf Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 125",
+            "Leaf Thickness / 2 + 52"
+          ],
+          "guid": "cc30034a-a43a-417a-ba4d-1e3172cebea1",
+          "id": 998753,
+          "start": [
+            "Width / 2 - Frame Width - 95",
+            "Leaf Thickness / 2 + 52"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 125",
+            "Leaf Thickness / 2"
+          ],
+          "guid": "64602001-f0ee-4113-a252-d116813f94c3",
+          "id": 998752,
+          "start": [
+            "Width / 2 - Frame Width - 125",
+            "Leaf Thickness / 2 + 52"
+          ]
+        }
+      ],
+      "to": 745.0
+    },
+    {
+      "from": 1495.0,
+      "guid": "05e6caa3-98f2-4f92-b42b-969f9fb36edf",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998793,
+      "material": "Metal",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 - Frame Width - 95",
+            "Leaf Thickness / 2"
+          ],
+          "guid": "3ae44ab7-9b9d-47ef-9ca1-572a9f1807e3",
+          "id": 998751,
+          "start": [
+            "Width / 2 - Frame Width - 125",
+            "Leaf Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 95",
+            "Leaf Thickness / 2 + 52"
+          ],
+          "guid": "c6cbaa84-d1b0-4f57-9d69-6ce0bc72db4e",
+          "id": 998750,
+          "start": [
+            "Width / 2 - Frame Width - 95",
+            "Leaf Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 125",
+            "Leaf Thickness / 2 + 52"
+          ],
+          "guid": "670db5d4-829b-4c93-858e-9648d9a11eca",
+          "id": 998749,
+          "start": [
+            "Width / 2 - Frame Width - 95",
+            "Leaf Thickness / 2 + 52"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 125",
+            "Leaf Thickness / 2"
+          ],
+          "guid": "1f015146-edd3-45af-ba8f-a055b9731a3d",
+          "id": 998748,
+          "start": [
+            "Width / 2 - Frame Width - 125",
+            "Leaf Thickness / 2 + 52"
+          ]
+        }
+      ],
+      "to": 1520.0
+    },
+    {
+      "from": 1000.0,
+      "guid": "b2908077-cc74-49f9-8743-756fc49f08c6",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998792,
+      "material": "Metal",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 - Frame Width - 42",
+            "-Leaf Thickness / 2 - 58"
+          ],
+          "guid": "73cc7425-14da-4434-b3a1-8db4839329d9",
+          "id": 998747,
+          "start": [
+            "Width / 2 - Frame Width - 140",
+            "-Leaf Thickness / 2 - 58"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 42",
+            "-Leaf Thickness / 2"
+          ],
+          "guid": "6e446631-1847-43c2-8021-6b916d51f651",
+          "id": 998746,
+          "start": [
+            "Width / 2 - Frame Width - 42",
+            "-Leaf Thickness / 2 - 58"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 140",
+            "-Leaf Thickness / 2"
+          ],
+          "guid": "69b7c8c3-c2d6-4772-b747-122e492e715c",
+          "id": 998745,
+          "start": [
+            "Width / 2 - Frame Width - 42",
+            "-Leaf Thickness / 2"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 140",
+            "-Leaf Thickness / 2 - 58"
+          ],
+          "guid": "041a6a0c-3af7-4c93-8a39-8267c765efb5",
+          "id": 998744,
+          "start": [
+            "Width / 2 - Frame Width - 140",
+            "-Leaf Thickness / 2"
+          ]
+        }
+      ],
+      "to": 1030.0
+    }
+  ],
+  "name": "RS_Vrata_Ulazna_Sigurnosna",
+  "operation": "swing",
+  "parameters": [
+    {
+      "kind": "length",
+      "name": "Width",
+      "value": 1000.0
+    },
+    {
+      "kind": "length",
+      "name": "Height",
+      "value": 2100.0
+    },
+    {
+      "kind": "length",
+      "name": "Frame Width",
+      "value": 70.0
+    },
+    {
+      "kind": "length",
+      "name": "Leaf Thickness",
+      "value": 68.0
+    },
+    {
+      "kind": "number",
+      "name": "U_Value",
+      "value": 1.3
+    }
+  ],
+  "planes": [
+    {
+      "defines_origin": true,
+      "end": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1",
+      "level": true,
+      "name": "Ref. Level",
+      "reference": "bottom",
+      "start": [
+        -1000.0,
+        -0.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        1000.0,
+        0.0
+      ]
+    },
+    {
+      "defines_origin": true,
+      "end": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a2",
+      "name": "Center (Front/Back)",
+      "reference": "center_front_back",
+      "start": [
+        -1000.0,
+        -0.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1000.0
+      ]
+    },
+    {
+      "defines_origin": true,
+      "end": [
+        0.0,
+        1000.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a3",
+      "name": "Center (Left/Right)",
+      "reference": "center_left_right",
+      "start": [
+        -0.0,
+        -1000.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1000.0
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "guid": "57f701a2-c238-408c-9b1e-53bdf180eefd",
+      "id": 998743,
+      "line": [
+        [
+          "-Width / 2 + Frame Width",
+          "Wall Thickness / 2"
+        ],
+        [
+          "-Width / 2 + Frame Width",
+          "Wall Thickness / 2 + Width - 2 * Frame Width"
+        ]
+      ]
+    },
+    {
+      "arc": {
+        "centre": [
+          "-Width / 2 + Frame Width",
+          "Wall Thickness / 2"
+        ],
+        "from": 0.0,
+        "radius": "Width - 2 * Frame Width",
+        "to": 90.0
+      },
+      "guid": "20fdbfee-9a46-4335-b8d6-7daf14a5bb7a",
+      "id": 998742
+    }
+  ],
+  "types": {
+    "100 x 210 (Ulazna stan)": {
+      "Height": 2100.0,
+      "U_Value": 1.3,
+      "Width": 1000.0
+    },
+    "110 x 210 (Ulazna kuca)": {
+      "Height": 2100.0,
+      "U_Value": 1.2,
+      "Width": 1100.0
+    }
+  }
+}

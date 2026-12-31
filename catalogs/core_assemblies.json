@@ -1,0 +1,953 @@
+{
+  "schema_version": 1,
+  "regulation": "Pravilnik o energetskoj efikasnosti zgrada (Sl. glasnik RS br. 61/2011; CREP 102/2025)",
+  "conventions": {
+    "walls": "exterior_to_interior",
+    "floors": "top_to_bottom",
+    "roofs": "top_to_bottom",
+    "ceilings": "top_to_bottom",
+    "bimcraft_layer_functions": ["structure", "substrate", "thermal", "membrane", "finish"]
+  },
+  "walls": [
+    {
+      "id": "EW-01",
+      "name": "RS EW-01 Giter 25 + EPS 12",
+      "description": "Classic Serbian family house wall — Giter blok 25 cm + 12 cm white EPS demit facade",
+      "pravilnik_element_class": "exterior_wall",
+      "u_max_new": 0.30,
+      "u_max_existing": 0.40,
+      "r_si": 0.13,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.27,
+      "brgp_bonus_rule": "heterogeneous_insulation_over_50mm_excluded",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "facade_render_etics", "thickness_mm": 7, "function": "finish" },
+        { "material_id": "eps_af_white", "thickness_mm": 120, "function": "thermal" },
+        { "material_id": "etics_adhesive", "thickness_mm": 5, "function": "substrate" },
+        { "material_id": "giter_blok_25", "thickness_mm": 250, "function": "structure" },
+        { "material_id": "lime_cement_plaster", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "EW-01b",
+      "name": "RS EW-01b Giter 25 + EPS 15",
+      "description": "Upgraded Serbian house wall — Giter blok 25 cm + 15 cm white EPS demit facade",
+      "pravilnik_element_class": "exterior_wall",
+      "u_max_new": 0.30,
+      "u_max_existing": 0.40,
+      "r_si": 0.13,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.22,
+      "brgp_bonus_rule": "heterogeneous_insulation_over_50mm_excluded",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "facade_render_etics", "thickness_mm": 7, "function": "finish" },
+        { "material_id": "eps_af_white", "thickness_mm": 150, "function": "thermal" },
+        { "material_id": "etics_adhesive", "thickness_mm": 5, "function": "substrate" },
+        { "material_id": "giter_blok_25", "thickness_mm": 250, "function": "structure" },
+        { "material_id": "lime_cement_plaster", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "EW-02",
+      "name": "RS EW-02 Porotherm 25 S + EPS 12",
+      "description": "Modern Serbian house wall — Wienerberger Porotherm 25 S + 12 cm white EPS",
+      "pravilnik_element_class": "exterior_wall",
+      "u_max_new": 0.30,
+      "u_max_existing": 0.40,
+      "r_si": 0.13,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.22,
+      "brgp_bonus_rule": "heterogeneous_insulation_over_50mm_excluded",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "facade_render_etics", "thickness_mm": 7, "function": "finish" },
+        { "material_id": "eps_af_white", "thickness_mm": 120, "function": "thermal" },
+        { "material_id": "etics_adhesive", "thickness_mm": 5, "function": "substrate" },
+        { "material_id": "porotherm_25_s", "thickness_mm": 250, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "EW-02b",
+      "name": "RS EW-02b Porotherm 25 S + Grafit EPS 10",
+      "description": "Slim modern wall — Porotherm 25 S + 10 cm Austrotherm EPS AF Plus (graphite)",
+      "pravilnik_element_class": "exterior_wall",
+      "u_max_new": 0.30,
+      "u_max_existing": 0.40,
+      "r_si": 0.13,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.21,
+      "brgp_bonus_rule": "heterogeneous_insulation_over_50mm_excluded",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "facade_render_etics", "thickness_mm": 7, "function": "finish" },
+        { "material_id": "eps_af_plus_graphite", "thickness_mm": 100, "function": "thermal" },
+        { "material_id": "etics_adhesive", "thickness_mm": 5, "function": "substrate" },
+        { "material_id": "porotherm_25_s", "thickness_mm": 250, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "EW-02c",
+      "name": "RS EW-02c Porotherm 38 IZO Profi",
+      "description": "Monolithic rockwool-filled Wienerberger Porotherm 38 IZO Profi (no ETICS)",
+      "pravilnik_element_class": "exterior_wall",
+      "u_max_new": 0.30,
+      "u_max_existing": 0.40,
+      "r_si": 0.13,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.18,
+      "brgp_bonus_rule": "homogeneous_wall_over_300mm_excluded",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "lime_cement_plaster", "thickness_mm": 15, "function": "finish" },
+        { "material_id": "porotherm_izo_profi", "thickness_mm": 375, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "EW-03",
+      "name": "RS EW-03 Giter 25 + Vuna FKD-S 12",
+      "description": "Multi-family residential wall with non-combustible A1 Knauf FKD-S stone wool",
+      "pravilnik_element_class": "exterior_wall",
+      "u_max_new": 0.30,
+      "u_max_existing": 0.40,
+      "r_si": 0.13,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.25,
+      "brgp_bonus_rule": "heterogeneous_insulation_over_50mm_excluded",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "facade_render_etics", "thickness_mm": 7, "function": "finish" },
+        { "material_id": "knauf_fkd_s", "thickness_mm": 120, "function": "thermal" },
+        { "material_id": "etics_adhesive", "thickness_mm": 5, "function": "substrate" },
+        { "material_id": "giter_blok_25", "thickness_mm": 250, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "EW-03b",
+      "name": "RS EW-03b AB 20 + Vuna FKD-S 15",
+      "description": "Structural RC facade wall (multi-family/commercial) + 15 cm A1 stone wool",
+      "pravilnik_element_class": "exterior_wall",
+      "u_max_new": 0.30,
+      "u_max_existing": 0.40,
+      "r_si": 0.13,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.22,
+      "brgp_bonus_rule": "heterogeneous_insulation_over_50mm_excluded",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "facade_render_etics", "thickness_mm": 7, "function": "finish" },
+        { "material_id": "knauf_fkd_s", "thickness_mm": 150, "function": "thermal" },
+        { "material_id": "etics_adhesive", "thickness_mm": 5, "function": "substrate" },
+        { "material_id": "ab_c25_30", "thickness_mm": 200, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "EW-04",
+      "name": "RS EW-04 Ytong Termo TB 30",
+      "description": "Monolithic Ytong Termo TB 30 wall without extra thermal insulation",
+      "pravilnik_element_class": "exterior_wall",
+      "u_max_new": 0.30,
+      "u_max_existing": 0.40,
+      "r_si": 0.13,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.278,
+      "brgp_bonus_rule": "homogeneous_wall_over_300mm_excluded",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "lime_cement_plaster", "thickness_mm": 15, "function": "finish" },
+        { "material_id": "ytong_termo_tb", "thickness_mm": 300, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 10, "function": "finish" }
+      ]
+    },
+    {
+      "id": "EW-04b",
+      "name": "RS EW-04b Ytong Termo TB 37.5",
+      "description": "Monolithic Ytong Termo TB 37.5 low-energy wall without ETICS",
+      "pravilnik_element_class": "exterior_wall",
+      "u_max_new": 0.30,
+      "u_max_existing": 0.40,
+      "r_si": 0.13,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.22,
+      "brgp_bonus_rule": "homogeneous_wall_over_300mm_excluded",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "lime_cement_plaster", "thickness_mm": 15, "function": "finish" },
+        { "material_id": "ytong_termo_tb", "thickness_mm": 375, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 10, "function": "finish" }
+      ]
+    },
+    {
+      "id": "EW-05",
+      "name": "RS EW-05 AB 20 + Vent Fasada Vuna 14",
+      "description": "Commercial/office RC wall with ventilated facade and 14 cm stone wool",
+      "pravilnik_element_class": "exterior_wall",
+      "u_max_new": 0.30,
+      "u_max_existing": 0.40,
+      "r_si": 0.13,
+      "r_se": 0.13,
+      "expected_u_w_m2k": 0.23,
+      "brgp_bonus_rule": "heterogeneous_insulation_over_50mm_excluded",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "alubond_cladding", "thickness_mm": 10, "function": "finish" },
+        { "material_id": "vent_air_gap", "thickness_mm": 40, "function": "substrate" },
+        { "material_id": "knauf_fkd_s", "thickness_mm": 140, "function": "thermal" },
+        { "material_id": "ab_c25_30", "thickness_mm": 200, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "EW-06",
+      "name": "RS EW-06 Ukopani AB 25 + XPS 10",
+      "description": "Basement/retaining RC wall against soil with Kondor waterproofing and 10 cm XPS",
+      "pravilnik_element_class": "wall_against_ground",
+      "u_max_new": 0.35,
+      "u_max_existing": 0.45,
+      "r_si": 0.13,
+      "r_se": 0.00,
+      "expected_u_w_m2k": 0.31,
+      "brgp_bonus_rule": "none",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "cepasta_folija", "thickness_mm": 8, "function": "membrane" },
+        { "material_id": "xps_top_30", "thickness_mm": 100, "function": "thermal" },
+        { "material_id": "bitumen_kondor", "thickness_mm": 5, "function": "membrane" },
+        { "material_id": "ab_c25_30", "thickness_mm": 250, "function": "structure" },
+        { "material_id": "lime_cement_plaster", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "EW-07",
+      "name": "RS EW-07 Zid Prema Negrejanom",
+      "description": "Wall between heated space and unheated stairwell/garage (Giter 20 + 8 cm stone wool)",
+      "pravilnik_element_class": "wall_toward_unheated",
+      "u_max_new": 0.40,
+      "u_max_existing": 0.55,
+      "r_si": 0.13,
+      "r_se": 0.13,
+      "expected_u_w_m2k": 0.34,
+      "brgp_bonus_rule": "none",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "facade_render_etics", "thickness_mm": 7, "function": "finish" },
+        { "material_id": "knauf_fkd_s", "thickness_mm": 80, "function": "thermal" },
+        { "material_id": "giter_blok_25", "thickness_mm": 200, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "IW-01",
+      "name": "RS IW-01 Nosivi Giter 20",
+      "description": "Interior load-bearing masonry wall (20 cm block + plaster both sides)",
+      "pravilnik_element_class": "interior_partition",
+      "u_max_new": null,
+      "u_max_existing": null,
+      "r_si": 0.13,
+      "r_se": 0.13,
+      "expected_u_w_m2k": null,
+      "brgp_bonus_rule": "none",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "lime_cement_plaster", "thickness_mm": 15, "function": "finish" },
+        { "material_id": "giter_blok_25", "thickness_mm": 200, "function": "structure" },
+        { "material_id": "lime_cement_plaster", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "IW-01b",
+      "name": "RS IW-01b Nosivi Porotherm 25",
+      "description": "Interior load-bearing Porotherm 25 S wall",
+      "pravilnik_element_class": "interior_partition",
+      "u_max_new": null,
+      "u_max_existing": null,
+      "r_si": 0.13,
+      "r_se": 0.13,
+      "expected_u_w_m2k": null,
+      "brgp_bonus_rule": "none",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" },
+        { "material_id": "porotherm_25_s", "thickness_mm": 250, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "IW-02",
+      "name": "RS IW-02 Nosivi AB 20",
+      "description": "Interior structural RC core / shear wall (20 cm C25/30 + plaster)",
+      "pravilnik_element_class": "interior_partition",
+      "u_max_new": null,
+      "u_max_existing": null,
+      "r_si": 0.13,
+      "r_se": 0.13,
+      "expected_u_w_m2k": null,
+      "brgp_bonus_rule": "none",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" },
+        { "material_id": "ab_c25_30", "thickness_mm": 200, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "IW-03",
+      "name": "RS IW-03 Pregradni Blok 12",
+      "description": "Standard brick partition wall (12 cm hollow block + plaster, total 15 cm)",
+      "pravilnik_element_class": "interior_partition",
+      "u_max_new": null,
+      "u_max_existing": null,
+      "r_si": 0.13,
+      "r_se": 0.13,
+      "expected_u_w_m2k": null,
+      "brgp_bonus_rule": "none",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "lime_cement_plaster", "thickness_mm": 15, "function": "finish" },
+        { "material_id": "pregradni_blok", "thickness_mm": 120, "function": "structure" },
+        { "material_id": "lime_cement_plaster", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "IW-03b",
+      "name": "RS IW-03b Pregradni Ytong 10",
+      "description": "Lightweight AAC partition wall (10 cm Ytong + thin plaster, total 12 cm)",
+      "pravilnik_element_class": "interior_partition",
+      "u_max_new": null,
+      "u_max_existing": null,
+      "r_si": 0.13,
+      "r_se": 0.13,
+      "expected_u_w_m2k": null,
+      "brgp_bonus_rule": "none",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 10, "function": "finish" },
+        { "material_id": "ytong_classic", "thickness_mm": 100, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 10, "function": "finish" }
+      ]
+    },
+    {
+      "id": "IW-04",
+      "name": "RS IW-04 Knauf W112 125mm",
+      "description": "Knauf W112 drywall partition (2x12.5 GKB + 75 mm CW/mineral wool + 2x12.5 GKB)",
+      "pravilnik_element_class": "interior_partition",
+      "u_max_new": null,
+      "u_max_existing": null,
+      "r_si": 0.13,
+      "r_se": 0.13,
+      "expected_u_w_m2k": null,
+      "brgp_bonus_rule": "none",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "knauf_gkb", "thickness_mm": 25, "function": "finish" },
+        { "material_id": "knauf_unifit_035", "thickness_mm": 75, "function": "structure" },
+        { "material_id": "knauf_gkb", "thickness_mm": 25, "function": "finish" }
+      ]
+    },
+    {
+      "id": "IW-05",
+      "name": "RS IW-05 Medjustanski AB 25",
+      "description": "Apartment-to-apartment acoustic wall (R'w >= 52 dB, 25 cm RC + plaster)",
+      "pravilnik_element_class": "interior_partition",
+      "u_max_new": null,
+      "u_max_existing": null,
+      "r_si": 0.13,
+      "r_se": 0.13,
+      "expected_u_w_m2k": null,
+      "brgp_bonus_rule": "none",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" },
+        { "material_id": "ab_c25_30", "thickness_mm": 250, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "IW-05b",
+      "name": "RS IW-05b Medjustanski Silka 25",
+      "description": "Acoustic apartment party wall in high-density Silka calcium-silicate blocks",
+      "pravilnik_element_class": "interior_partition",
+      "u_max_new": null,
+      "u_max_existing": null,
+      "r_si": 0.13,
+      "r_se": 0.13,
+      "expected_u_w_m2k": null,
+      "brgp_bonus_rule": "none",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" },
+        { "material_id": "silka_aku", "thickness_mm": 250, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" }
+      ]
+    }
+  ],
+  "floors": [
+    {
+      "id": "FL-01",
+      "name": "RS FL-01 Pod na tlu",
+      "description": "Ground floor slab on soil with 12 cm EPS A100 and Kondor waterproofing",
+      "pravilnik_element_class": "floor_on_ground",
+      "u_max_new": 0.30,
+      "u_max_existing": 0.40,
+      "r_si": 0.17,
+      "r_se": 0.00,
+      "expected_u_w_m2k": 0.26,
+      "brgp_bonus_rule": "none",
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "parquet_oak", "thickness_mm": 15, "function": "finish" },
+        { "material_id": "cement_screed", "thickness_mm": 50, "function": "substrate" },
+        { "material_id": "pe_foil", "thickness_mm": 1, "function": "membrane" },
+        { "material_id": "eps_a100", "thickness_mm": 120, "function": "thermal" },
+        { "material_id": "bitumen_kondor", "thickness_mm": 5, "function": "membrane" },
+        { "material_id": "ab_c25_30", "thickness_mm": 120, "function": "structure" },
+        { "material_id": "gravel_tampon", "thickness_mm": 150, "function": "substrate" }
+      ]
+    },
+    {
+      "id": "FL-01b",
+      "name": "RS FL-01b Pod na tlu + Podno grejanje",
+      "description": "Ground slab with 6.5 cm screed for hydronic floor heating + 14 cm EPS A100",
+      "pravilnik_element_class": "floor_on_ground",
+      "u_max_new": 0.30,
+      "u_max_existing": 0.40,
+      "r_si": 0.17,
+      "r_se": 0.00,
+      "expected_u_w_m2k": 0.23,
+      "brgp_bonus_rule": "none",
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "ceramic_tile", "thickness_mm": 12, "function": "finish" },
+        { "material_id": "cement_screed", "thickness_mm": 65, "function": "substrate" },
+        { "material_id": "pe_foil", "thickness_mm": 1, "function": "membrane" },
+        { "material_id": "eps_a100", "thickness_mm": 140, "function": "thermal" },
+        { "material_id": "bitumen_kondor", "thickness_mm": 5, "function": "membrane" },
+        { "material_id": "ab_c25_30", "thickness_mm": 120, "function": "structure" },
+        { "material_id": "gravel_tampon", "thickness_mm": 150, "function": "substrate" }
+      ]
+    },
+    {
+      "id": "FL-02",
+      "name": "RS FL-02 Medjuspratna AB 18",
+      "description": "Standard intermediate monolithic RC slab (heated to heated, with EPS T650 acoustic layer)",
+      "pravilnik_element_class": "interior_slab",
+      "u_max_new": null,
+      "u_max_existing": null,
+      "r_si": 0.13,
+      "r_se": 0.13,
+      "expected_u_w_m2k": null,
+      "brgp_bonus_rule": "none",
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "parquet_oak", "thickness_mm": 15, "function": "finish" },
+        { "material_id": "cement_screed", "thickness_mm": 50, "function": "substrate" },
+        { "material_id": "pe_foil", "thickness_mm": 1, "function": "membrane" },
+        { "material_id": "eps_t650", "thickness_mm": 25, "function": "thermal" },
+        { "material_id": "ab_c25_30", "thickness_mm": 180, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "FL-02b",
+      "name": "RS FL-02b Medjuspratna FERT 16+4",
+      "description": "Traditional Serbian FERT semi-prefab ribbed slab (16 cm clay infill + 4 cm RC topping)",
+      "pravilnik_element_class": "interior_slab",
+      "u_max_new": null,
+      "u_max_existing": null,
+      "r_si": 0.13,
+      "r_se": 0.13,
+      "expected_u_w_m2k": null,
+      "brgp_bonus_rule": "none",
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "parquet_oak", "thickness_mm": 15, "function": "finish" },
+        { "material_id": "cement_screed", "thickness_mm": 50, "function": "substrate" },
+        { "material_id": "pe_foil", "thickness_mm": 1, "function": "membrane" },
+        { "material_id": "eps_t650", "thickness_mm": 20, "function": "thermal" },
+        { "material_id": "ab_c25_30", "thickness_mm": 40, "function": "substrate" },
+        { "material_id": "fert_clay_infill", "thickness_mm": 160, "function": "structure" },
+        { "material_id": "lime_cement_plaster", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "FL-03",
+      "name": "RS FL-03 Tavanica iznad garaze",
+      "description": "Floor/slab over unheated garage or basement with 14 cm A1 stone wool soffit insulation",
+      "pravilnik_element_class": "floor_over_unheated",
+      "u_max_new": 0.25,
+      "u_max_existing": 0.35,
+      "r_si": 0.17,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.20,
+      "brgp_bonus_rule": "none",
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "parquet_oak", "thickness_mm": 15, "function": "finish" },
+        { "material_id": "cement_screed", "thickness_mm": 50, "function": "substrate" },
+        { "material_id": "pe_foil", "thickness_mm": 1, "function": "membrane" },
+        { "material_id": "eps_t650", "thickness_mm": 25, "function": "thermal" },
+        { "material_id": "ab_c25_30", "thickness_mm": 180, "function": "structure" },
+        { "material_id": "knauf_fkd_s", "thickness_mm": 140, "function": "thermal" },
+        { "material_id": "facade_render_etics", "thickness_mm": 7, "function": "finish" }
+      ]
+    },
+    {
+      "id": "FL-04",
+      "name": "RS FL-04 Konzolna AB + XPS 16",
+      "description": "Cantilever / floor over open passage (Umax <= 0.20) with 16 cm XPS soffit insulation",
+      "pravilnik_element_class": "floor_over_open",
+      "u_max_new": 0.20,
+      "u_max_existing": 0.30,
+      "r_si": 0.17,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.19,
+      "brgp_bonus_rule": "none",
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "parquet_oak", "thickness_mm": 15, "function": "finish" },
+        { "material_id": "cement_screed", "thickness_mm": 50, "function": "substrate" },
+        { "material_id": "pe_foil", "thickness_mm": 1, "function": "membrane" },
+        { "material_id": "ab_c25_30", "thickness_mm": 200, "function": "structure" },
+        { "material_id": "xps_top_30", "thickness_mm": 160, "function": "thermal" },
+        { "material_id": "facade_render_etics", "thickness_mm": 7, "function": "finish" }
+      ]
+    },
+    {
+      "id": "FD-02",
+      "name": "RS FD-02 Temeljna AB Ploca 35",
+      "description": "Structural RC raft foundation slab (multi-family, commercial, poor soil)",
+      "pravilnik_element_class": "foundation_slab",
+      "u_max_new": null,
+      "u_max_existing": null,
+      "r_si": 0.17,
+      "r_se": 0.00,
+      "expected_u_w_m2k": null,
+      "brgp_bonus_rule": "none",
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "ab_c25_30", "thickness_mm": 350, "function": "structure" },
+        { "material_id": "cement_screed", "thickness_mm": 40, "function": "substrate" },
+        { "material_id": "bitumen_kondor", "thickness_mm": 8, "function": "membrane" },
+        { "material_id": "mrsavi_beton_c12_15", "thickness_mm": 100, "function": "substrate" },
+        { "material_id": "gravel_tampon", "thickness_mm": 250, "function": "substrate" }
+      ]
+    },
+    {
+      "id": "RF-02-FL",
+      "name": "RS RF-02 Ravan Krov EPS 24 (Flat)",
+      "description": "Non-walkable flat RC roof with 24 cm EPS A150 and TPO/PVC membrane — Floor tool version (0° immediately)",
+      "pravilnik_element_class": "flat_roof",
+      "u_max_new": 0.15,
+      "u_max_existing": 0.20,
+      "r_si": 0.10,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.14,
+      "brgp_bonus_rule": "none",
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "gravel_tampon", "thickness_mm": 50, "function": "finish" },
+        { "material_id": "tpo_pvc_membrane", "thickness_mm": 4, "function": "membrane" },
+        { "material_id": "eps_a150", "thickness_mm": 240, "function": "thermal" },
+        { "material_id": "bitumen_kondor", "thickness_mm": 4, "function": "membrane" },
+        { "material_id": "beton_za_pad", "thickness_mm": 80, "function": "substrate" },
+        { "material_id": "ab_c25_30", "thickness_mm": 200, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "RF-02b-FL",
+      "name": "RS RF-02b Ravan Prohodni PIR 16 (Flat)",
+      "description": "Walkable terrace / flat roof with ceramic tiles + 16 cm PIR rigid insulation — Floor tool version (0° immediately)",
+      "pravilnik_element_class": "flat_roof",
+      "u_max_new": 0.15,
+      "u_max_existing": 0.20,
+      "r_si": 0.10,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.14,
+      "brgp_bonus_rule": "none",
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "ceramic_tile", "thickness_mm": 15, "function": "finish" },
+        { "material_id": "cement_screed", "thickness_mm": 50, "function": "substrate" },
+        { "material_id": "tpo_pvc_membrane", "thickness_mm": 4, "function": "membrane" },
+        { "material_id": "pir_board", "thickness_mm": 160, "function": "thermal" },
+        { "material_id": "bitumen_kondor", "thickness_mm": 4, "function": "membrane" },
+        { "material_id": "beton_za_pad", "thickness_mm": 80, "function": "substrate" },
+        { "material_id": "ab_c25_30", "thickness_mm": 200, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" }
+      ]
+    }
+  ],
+  "roofs": [
+    {
+      "id": "RF-01",
+      "name": "RS RF-01 Kosi Krov Crep + Vuna 25",
+      "description": "Classic Serbian pitched timber roof over heated attic (16 cm + 9 cm Unifit 035 wool)",
+      "pravilnik_element_class": "pitched_roof",
+      "u_max_new": 0.15,
+      "u_max_existing": 0.20,
+      "r_si": 0.10,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.13,
+      "brgp_bonus_rule": "none",
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "clay_roof_tile", "thickness_mm": 30, "function": "finish" },
+        { "material_id": "vent_air_gap", "thickness_mm": 50, "function": "substrate" },
+        { "material_id": "osb_3", "thickness_mm": 22, "function": "substrate" },
+        { "material_id": "knauf_unifit_035", "thickness_mm": 160, "function": "structure" },
+        { "material_id": "knauf_unifit_035", "thickness_mm": 90, "function": "thermal" },
+        { "material_id": "pe_foil", "thickness_mm": 1, "function": "membrane" },
+        { "material_id": "knauf_gkb", "thickness_mm": 13, "function": "finish" }
+      ]
+    },
+    {
+      "id": "RF-01b",
+      "name": "RS RF-01b Kosi Krov Lim + Vuna 25",
+      "description": "Modern Serbian standing-seam metal pitched roof over heated attic (25 cm wool)",
+      "pravilnik_element_class": "pitched_roof",
+      "u_max_new": 0.15,
+      "u_max_existing": 0.20,
+      "r_si": 0.10,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.13,
+      "brgp_bonus_rule": "none",
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "standing_seam_metal", "thickness_mm": 2, "function": "finish" },
+        { "material_id": "vent_air_gap", "thickness_mm": 50, "function": "substrate" },
+        { "material_id": "osb_3", "thickness_mm": 22, "function": "substrate" },
+        { "material_id": "knauf_unifit_035", "thickness_mm": 160, "function": "structure" },
+        { "material_id": "knauf_unifit_035", "thickness_mm": 90, "function": "thermal" },
+        { "material_id": "pe_foil", "thickness_mm": 1, "function": "membrane" },
+        { "material_id": "knauf_gkb", "thickness_mm": 13, "function": "finish" }
+      ]
+    },
+    {
+      "id": "RF-02",
+      "name": "RS RF-02 Ravan Krov EPS 24 (Slope 0)",
+      "description": "Non-walkable flat RC roof with 24 cm EPS A150 and TPO/PVC membrane",
+      "pravilnik_element_class": "flat_roof",
+      "u_max_new": 0.15,
+      "u_max_existing": 0.20,
+      "r_si": 0.10,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.14,
+      "brgp_bonus_rule": "none",
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "gravel_tampon", "thickness_mm": 50, "function": "finish" },
+        { "material_id": "tpo_pvc_membrane", "thickness_mm": 4, "function": "membrane" },
+        { "material_id": "eps_a150", "thickness_mm": 240, "function": "thermal" },
+        { "material_id": "bitumen_kondor", "thickness_mm": 4, "function": "membrane" },
+        { "material_id": "beton_za_pad", "thickness_mm": 80, "function": "substrate" },
+        { "material_id": "ab_c25_30", "thickness_mm": 200, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "RF-02b",
+      "name": "RS RF-02b Ravan Prohodni PIR 16 (Slope 0)",
+      "description": "Walkable terrace / flat roof with ceramic tiles + 16 cm PIR rigid insulation",
+      "pravilnik_element_class": "flat_roof",
+      "u_max_new": 0.15,
+      "u_max_existing": 0.20,
+      "r_si": 0.10,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.14,
+      "brgp_bonus_rule": "none",
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "ceramic_tile", "thickness_mm": 15, "function": "finish" },
+        { "material_id": "cement_screed", "thickness_mm": 50, "function": "substrate" },
+        { "material_id": "tpo_pvc_membrane", "thickness_mm": 4, "function": "membrane" },
+        { "material_id": "pir_board", "thickness_mm": 160, "function": "thermal" },
+        { "material_id": "bitumen_kondor", "thickness_mm": 4, "function": "membrane" },
+        { "material_id": "beton_za_pad", "thickness_mm": 80, "function": "substrate" },
+        { "material_id": "ab_c25_30", "thickness_mm": 200, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" }
+      ]
+    }
+  ],
+  "ceilings": [
+    {
+      "id": "CL-01",
+      "name": "RS CL-01 Spusteni Plafon Knauf GKB",
+      "description": "Suspended Knauf plasterboard ceiling with 5 cm mineral wool acoustic infill",
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "knauf_unifit_035", "thickness_mm": 50, "function": "thermal" },
+        { "material_id": "knauf_gkb", "thickness_mm": 13, "function": "finish" }
+      ]
+    },
+    {
+      "id": "CL-02",
+      "name": "RS CL-02 Modularni 600x600",
+      "description": "Commercial acoustic modular suspended ceiling (600x600 grid)",
+      "grid_mm": 600,
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "knauf_gkb", "thickness_mm": 20, "function": "finish" }
+      ]
+    }
+  ],
+  "strip_footings": [
+    {
+      "id": "FD-01a",
+      "name": "RS FD-01a Trakasti 500x350",
+      "width_mm": 500,
+      "depth_mm": 350,
+      "material_id": "ab_c25_30",
+      "notes": "Light single-story strip footing (frost depth 800-1000 mm; verify with geotech)."
+    },
+    {
+      "id": "FD-01b",
+      "name": "RS FD-01b Trakasti 600x400",
+      "width_mm": 600,
+      "depth_mm": 400,
+      "material_id": "ab_c25_30",
+      "notes": "Standard Serbian family house strip footing (frost depth 800-1000 mm; verify with geotech)."
+    },
+    {
+      "id": "FD-01c",
+      "name": "RS FD-01c Trakasti 800x450",
+      "width_mm": 800,
+      "depth_mm": 450,
+      "material_id": "ab_c25_30",
+      "notes": "Wider strip footing for multi-story masonry / softer soil (verify with geotech)."
+    }
+  ],
+  "pad_footings": [
+    {
+      "id": "PF-01",
+      "name": "RS PF-01 Stopa 1000x1000",
+      "width_mm": 1000,
+      "depth_mm": 1000,
+      "round": false,
+      "material_id": "ab_c25_30"
+    },
+    {
+      "id": "PF-02",
+      "name": "RS PF-02 Stopa 1200x1200",
+      "width_mm": 1200,
+      "depth_mm": 1200,
+      "round": false,
+      "material_id": "ab_c25_30"
+    },
+    {
+      "id": "PF-03",
+      "name": "RS PF-03 Stopa 1500x1500",
+      "width_mm": 1500,
+      "depth_mm": 1500,
+      "round": false,
+      "material_id": "ab_c25_30"
+    }
+  ],
+  "toposolids": [
+    {
+      "id": "TS-01",
+      "name": "RS TS-01 Teren Zemlja + Glina",
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "humus_topsoil", "thickness_mm": 200, "function": "finish" },
+        { "material_id": "clay_soil", "thickness_mm": 800, "function": "structure" }
+      ]
+    },
+    {
+      "id": "TS-02",
+      "name": "RS TS-02 Dvoriste Behaton 6 + Tampon",
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "behaton_paver", "thickness_mm": 60, "function": "finish" },
+        { "material_id": "gravel_tampon", "thickness_mm": 40, "function": "substrate" },
+        { "material_id": "gravel_tampon", "thickness_mm": 250, "function": "substrate" },
+        { "material_id": "clay_soil", "thickness_mm": 500, "function": "structure" }
+      ]
+    },
+    {
+      "id": "TS-03",
+      "name": "RS TS-03 Prilaz Asfalt AB11 + Tampon",
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "asphalt_ab11", "thickness_mm": 60, "function": "finish" },
+        { "material_id": "gravel_tampon", "thickness_mm": 300, "function": "substrate" },
+        { "material_id": "clay_soil", "thickness_mm": 500, "function": "structure" }
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "id": "FR-01",
+      "name": "RS FR-01 Rogovi 10x16 @ 800",
+      "spacing": 800,
+      "thickness": 100,
+      "depth": 160,
+      "material_id": "softwood_timber",
+      "ridge": true,
+      "rim": true,
+      "trimmers": 2,
+      "bottom_plates": 1,
+      "top_plates": 1,
+      "headers": [
+        { "depth": 160, "plies": 1 }
+      ],
+      "stock": [4000, 5000, 6000]
+    },
+    {
+      "id": "FR-02",
+      "name": "RS FR-02 Rogovi 10x14 @ 800",
+      "spacing": 800,
+      "thickness": 100,
+      "depth": 140,
+      "material_id": "softwood_timber",
+      "ridge": true,
+      "rim": true,
+      "trimmers": 2,
+      "bottom_plates": 1,
+      "top_plates": 1,
+      "headers": [
+        { "depth": 140, "plies": 1 }
+      ],
+      "stock": [4000, 5000, 6000]
+    },
+    {
+      "id": "FR-03",
+      "name": "RS FR-03 Tavanica Grede 10x20 @ 625",
+      "spacing": 625,
+      "thickness": 100,
+      "depth": 200,
+      "material_id": "softwood_timber",
+      "rim": true,
+      "bridging": 2500,
+      "trimmers": 2,
+      "under_partitions": true,
+      "headers": [
+        { "depth": 200, "plies": 1 }
+      ],
+      "stock": [4000, 5000, 6000]
+    },
+    {
+      "id": "FR-04",
+      "name": "RS FR-04 Knauf CW 75 @ 625",
+      "spacing": 625,
+      "thickness": 50,
+      "depth": 75,
+      "material_id": "steel_sheet",
+      "bottom_plates": 1,
+      "top_plates": 1,
+      "corner": "two_stud",
+      "headers": [
+        { "depth": 50, "plies": 1, "flat": true }
+      ],
+      "stock": [2600, 3000, 4000]
+    }
+  ],
+  "columns": [
+    { "id": "ST-01", "name": "RS ST-01 AB Stub 25x25", "width_mm": 250, "depth_mm": 250, "round": false, "material_id": "ab_c25_30" },
+    { "id": "ST-02", "name": "RS ST-02 AB Stub 30x30", "width_mm": 300, "depth_mm": 300, "round": false, "material_id": "ab_c25_30" },
+    { "id": "ST-03", "name": "RS ST-03 AB Okrugli D300", "width_mm": 300, "depth_mm": 300, "round": true, "material_id": "ab_c25_30" },
+    { "id": "ST-04", "name": "RS ST-04 Drveni Stub 14x14", "width_mm": 140, "depth_mm": 140, "round": false, "material_id": "softwood_timber" }
+  ],
+  "structural_columns": [
+    { "id": "KS-01", "name": "RS KS-01 AB Stub 25x25 C25/30", "width_mm": 250, "depth_mm": 250, "round": false, "material_id": "ab_c25_30" },
+    { "id": "KS-02", "name": "RS KS-02 AB Stub 30x30 C25/30", "width_mm": 300, "depth_mm": 300, "round": false, "material_id": "ab_c25_30" },
+    { "id": "KS-03", "name": "RS KS-03 AB Stub 30x50 C30/37", "width_mm": 300, "depth_mm": 500, "round": false, "material_id": "ab_c30_37" },
+    { "id": "KS-04", "name": "RS KS-04 AB Okrugli D400 C30/37", "width_mm": 400, "depth_mm": 400, "round": true, "material_id": "ab_c30_37" },
+    { "id": "KS-05", "name": "RS KS-05 Celik HEA 160", "profile": "HEA 160", "material_id": "structural_steel_s235" },
+    { "id": "KS-06", "name": "RS KS-06 Celik HEB 200", "profile": "HEB 200", "material_id": "structural_steel_s235" }
+  ],
+  "beams": [
+    { "id": "GR-01", "name": "RS GR-01 AB Greda 25x40", "width_mm": 250, "depth_mm": 400, "material_id": "ab_c25_30" },
+    { "id": "GR-02", "name": "RS GR-02 AB Greda 30x50", "width_mm": 300, "depth_mm": 500, "material_id": "ab_c25_30" },
+    { "id": "GR-03", "name": "RS GR-03 AB Serklaz 25x25", "width_mm": 250, "depth_mm": 250, "material_id": "ab_c25_30" },
+    { "id": "GR-04", "name": "RS GR-04 Drvena Roznjaca 14x18", "width_mm": 140, "depth_mm": 180, "material_id": "softwood_timber" },
+    { "id": "GR-05", "name": "RS GR-05 Drvena Vencanica 12x14", "width_mm": 120, "depth_mm": 140, "material_id": "softwood_timber" },
+    { "id": "GR-06", "name": "RS GR-06 Celik IPE 200", "profile": "IPE 200", "material_id": "structural_steel_s235" },
+    { "id": "GR-07", "name": "RS GR-07 Celik IPE 300", "profile": "IPE 300", "material_id": "structural_steel_s235" },
+    { "id": "GR-08", "name": "RS GR-08 Celik HEA 200", "profile": "HEA 200", "material_id": "structural_steel_s235" },
+    { "id": "GR-09", "name": "RS GR-09 Fasadni Venac Balkona", "width_mm": 60, "depth_mm": 440, "material_id": "facade_render_etics" }
+  ],
+  "railings": [
+    {
+      "id": "OG-01",
+      "name": "RS OG-01 Ograda Terasa Staklo 1100",
+      "height_mm": 1100,
+      "spacing_mm": 110,
+      "panel": {
+        "bottom": 100,
+        "thickness": 12,
+        "material_id": "laminated_glass",
+        "side_gap": 20,
+        "top": "Top Rail",
+        "top_gap": 20
+      },
+      "posts": [
+        {
+          "depth": 60,
+          "kind": "post",
+          "material_id": "alu_frame_anthracite",
+          "name": "Post",
+          "shape": "rectangle",
+          "spacing": 1200,
+          "steps": 3,
+          "top": "Top Rail",
+          "width": 60
+        }
+      ],
+      "rails": [
+        {
+          "depth": 50,
+          "extend_end": 100,
+          "extend_start": 100,
+          "height": 1100,
+          "material_id": "alu_frame_anthracite",
+          "name": "Top Rail",
+          "shape": "rectangle",
+          "width": 50
+        }
+      ]
+    },
+    { "id": "OG-02", "name": "RS OG-02 Ograda Metalna 1000", "height_mm": 1000, "spacing_mm": 110 },
+    { "id": "OG-03", "name": "RS OG-03 Ograda Stepeniste 950", "height_mm": 950, "spacing_mm": 110 }
+  ],
+  "curtain_panels": [
+    { "id": "CP-01", "name": "RS CP-01 Troslojno Staklo 44mm", "thickness_mm": 44, "offset_mm": 0, "material_id": "laminated_glass" },
+    { "id": "CP-02", "name": "RS CP-02 Panel Parapet Alubond", "thickness_mm": 44, "offset_mm": 0, "material_id": "alubond_cladding" }
+  ],
+  "mullions": [
+    { "id": "ML-01", "name": "RS ML-01 Alu Profil 50x150 RAL7016", "width_mm": 50, "depth_mm": 150, "offset_x_mm": 0, "offset_y_mm": 50, "material_id": "alu_frame_anthracite" },
+    { "id": "ML-02", "name": "RS ML-02 Alu Profil 50x100 RAL7016", "width_mm": 50, "depth_mm": 100, "offset_x_mm": 0, "offset_y_mm": 35, "material_id": "alu_frame_anthracite" }
+  ],
+  "corner_mullions": [
+    { "id": "CM-01", "name": "RS CM-01 Alu Ugaoni 150x150", "width_mm": 150, "depth_mm": 150, "offset_x_mm": 50, "offset_y_mm": 50, "material_id": "alu_frame_anthracite" }
+  ],
+  "rooms": [
+    { "id": "RM-01", "name": "RS Soba / Dnevna", "colour": [245, 238, 220] },
+    { "id": "RM-02", "name": "RS Kuhinja / Trpezarija", "colour": [252, 232, 208] },
+    { "id": "RM-03", "name": "RS Kupatilo / WC", "colour": [208, 234, 248] },
+    { "id": "RM-04", "name": "RS Hodnik / Komunikacija", "colour": [232, 232, 236] },
+    { "id": "RM-05", "name": "RS Terasa / Balkon", "colour": [216, 240, 214] },
+    { "id": "RM-06", "name": "RS Garaza / Tehnicka", "colour": [214, 218, 224] }
+  ],
+  "stairs": [
+    { "id": "SP-01", "name": "RS SP-01 AB Monolitno 150 (Kuca)", "construction": "monolithic", "waist": 150, "material_id": "ab_c25_30" },
+    { "id": "SP-02", "name": "RS SP-02 AB Monolitno 180 (Zgrada)", "construction": "monolithic", "waist": 180, "material_id": "ab_c25_30" },
+    { "id": "SP-03", "name": "RS SP-03 AB + Hrast Gazista 40", "construction": "monolithic", "waist": 150, "tread_thickness": 40, "nosing": 20, "material_id": "parquet_oak" },
+    { "id": "SP-04", "name": "RS SP-04 AB + Keramika / Teraco", "construction": "monolithic", "waist": 160, "tread_thickness": 25, "nosing": 15, "material_id": "ceramic_tile" },
+    { "id": "SP-05", "name": "RS SP-05 Celicna Centralna + Hrast", "construction": "carriage", "carriage_width": 120, "carriage_depth": 240, "tread_thickness": 50, "nosing": 20, "material_id": "parquet_oak" },
+    { "id": "SP-06", "name": "RS SP-06 Drveno Zatvoreno (Hrast)", "construction": "stringers", "stringer_width": 55, "stringer_depth": 280, "tread_thickness": 45, "riser_thickness": 22, "nosing": 20, "material_id": "parquet_oak" },
+    { "id": "SP-07", "name": "RS SP-07 Drveno Otvoreno (Potkrovlje)", "construction": "stringers", "stringer_width": 55, "stringer_depth": 260, "tread_thickness": 45, "riser_thickness": 0, "nosing": 20, "material_id": "softwood_timber" },
+    { "id": "SP-08", "name": "RS SP-08 Konzolno Moderno (Hrast 80)", "construction": "treads", "tread_thickness": 80, "material_id": "parquet_oak" },
+    { "id": "SP-09", "name": "RS SP-09 Celicno Industrijsko / Pozarno", "construction": "stringers", "stringer_width": 60, "stringer_depth": 260, "tread_thickness": 40, "riser_thickness": 0, "material_id": "structural_steel_s235" }
+  ],
+  "ramps": [
+    { "id": "RP-01", "name": "RS RP-01 Pristupna Rampa AB 200", "thickness_mm": 200, "material_id": "ab_c25_30" },
+    { "id": "RP-02", "name": "RS RP-02 Garazna Rampa AB 250", "thickness_mm": 250, "material_id": "ab_c25_30" }
+  ]
+}

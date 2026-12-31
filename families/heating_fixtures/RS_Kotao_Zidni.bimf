@@ -1,0 +1,361 @@
+{
+  "category": "equipment",
+  "connectors": [
+    {
+      "at": [
+        -100.0,
+        -170.0,
+        "Mounting Height"
+      ],
+      "direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "domain": "hot",
+      "flow": "out",
+      "guid": "85c79cdc-c606-4e6d-96bc-7222b313813f",
+      "id": 998301,
+      "kind": "pipe",
+      "load_va": 0.0,
+      "poles": 1,
+      "power_factor": 1.0,
+      "size": 22.0,
+      "voltage": 0.0
+    },
+    {
+      "at": [
+        100.0,
+        -170.0,
+        "Mounting Height"
+      ],
+      "direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "domain": "cold",
+      "flow": "in",
+      "guid": "38db5f32-f06f-45ac-bf0e-3bae4f37aabc",
+      "id": 998300,
+      "kind": "pipe",
+      "load_va": 0.0,
+      "poles": 1,
+      "power_factor": 1.0,
+      "size": 22.0,
+      "voltage": 0.0
+    },
+    {
+      "at": [
+        0.0,
+        -170.0,
+        "Mounting Height"
+      ],
+      "direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "domain": "waste",
+      "flow": "out",
+      "guid": "faa2f6bd-8f2f-4de1-907d-a2aeb8acc176",
+      "id": 998299,
+      "kind": "pipe",
+      "load_va": 0.0,
+      "poles": 1,
+      "power_factor": 1.0,
+      "size": 20.0,
+      "voltage": 0.0
+    }
+  ],
+  "forms": [
+    {
+      "from": "Mounting Height",
+      "guid": "a918e4a6-7812-4d61-a54d-c26663cb29c3",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998314,
+      "material": "RS PVC Profil Beli",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2",
+            "-Depth"
+          ],
+          "guid": "9cc1a95c-41f1-4ae0-9870-2a61699a6c07",
+          "id": 998312,
+          "start": [
+            "-Width / 2",
+            "-Depth"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2",
+            0.0
+          ],
+          "guid": "0bc8191c-82df-4925-bd2e-61281cc0ebcd",
+          "id": 998311,
+          "start": [
+            "Width / 2",
+            "-Depth"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2",
+            0.0
+          ],
+          "guid": "4b3907bb-fedb-4bed-8105-96e18fc97c69",
+          "id": 998310,
+          "start": [
+            "Width / 2",
+            0.0
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2",
+            "-Depth"
+          ],
+          "guid": "f3dff9aa-c8f0-4a94-85a2-81b4693ef9d6",
+          "id": 998309,
+          "start": [
+            "-Width / 2",
+            0.0
+          ]
+        }
+      ],
+      "to": "Mounting Height + Height"
+    },
+    {
+      "from": "Mounting Height + 110",
+      "guid": "a45963ba-f250-428c-92a7-e74a8cd81a30",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998313,
+      "material": "RS Alu Profil Antracit RAL 7016",
+      "sketch": [
+        {
+          "end": [
+            105.0,
+            "-Depth - 6"
+          ],
+          "guid": "5ed8cba4-23ff-4223-aca0-a99d8998f92c",
+          "id": 998308,
+          "start": [
+            -105.0,
+            "-Depth - 6"
+          ]
+        },
+        {
+          "end": [
+            105.0,
+            "-Depth"
+          ],
+          "guid": "46083afd-8f5e-4f6b-a34c-322851a594b3",
+          "id": 998307,
+          "start": [
+            105.0,
+            "-Depth - 6"
+          ]
+        },
+        {
+          "end": [
+            -105.0,
+            "-Depth"
+          ],
+          "guid": "76d97ba5-2dd7-440e-9b4b-515758c69a7d",
+          "id": 998306,
+          "start": [
+            105.0,
+            "-Depth"
+          ]
+        },
+        {
+          "end": [
+            -105.0,
+            "-Depth - 6"
+          ],
+          "guid": "7480ccfc-8313-4d31-a382-ecd1f96b9920",
+          "id": 998305,
+          "start": [
+            -105.0,
+            "-Depth"
+          ]
+        }
+      ],
+      "to": "Mounting Height + 235"
+    }
+  ],
+  "name": "RS_Kotao_Zidni",
+  "parameters": [
+    {
+      "kind": "length",
+      "name": "Width",
+      "value": 440.0
+    },
+    {
+      "kind": "length",
+      "name": "Height",
+      "value": 740.0
+    },
+    {
+      "kind": "length",
+      "name": "Depth",
+      "value": 340.0
+    },
+    {
+      "kind": "length",
+      "name": "Mounting Height",
+      "value": 1200.0
+    },
+    {
+      "kind": "number",
+      "name": "Power_kW",
+      "value": 24.0
+    }
+  ],
+  "planes": [
+    {
+      "defines_origin": true,
+      "end": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1",
+      "level": true,
+      "name": "Ref. Level",
+      "reference": "bottom",
+      "start": [
+        -1000.0,
+        -0.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        1000.0,
+        0.0
+      ]
+    },
+    {
+      "defines_origin": true,
+      "end": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a2",
+      "name": "Center (Front/Back)",
+      "reference": "center_front_back",
+      "start": [
+        -1000.0,
+        -0.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1000.0
+      ]
+    },
+    {
+      "defines_origin": true,
+      "end": [
+        0.0,
+        1000.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a3",
+      "name": "Center (Left/Right)",
+      "reference": "center_left_right",
+      "start": [
+        -0.0,
+        -1000.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1000.0
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "guid": "af2bad40-1128-407e-b54c-307e125dd435",
+      "id": 998304,
+      "line": [
+        [
+          "-Width / 2",
+          "-Depth"
+        ],
+        [
+          "Width / 2",
+          "-Depth"
+        ],
+        [
+          "Width / 2",
+          0.0
+        ],
+        [
+          "-Width / 2",
+          0.0
+        ],
+        [
+          "-Width / 2",
+          "-Depth"
+        ]
+      ]
+    },
+    {
+      "arc": {
+        "centre": [
+          0.0,
+          "-Depth / 2"
+        ],
+        "from": 0.0,
+        "radius": 80.0,
+        "to": 360.0
+      },
+      "guid": "04c3667c-a37b-4bf4-9bfd-0a315f6f1fdf",
+      "id": 998303
+    },
+    {
+      "guid": "fd9effdb-fda3-47e9-94f7-12eeb26704fc",
+      "id": 998302,
+      "text": {
+        "align": "center",
+        "at": [
+          0.0,
+          "-Depth - 110"
+        ],
+        "height": 85.0,
+        "value": "K"
+      }
+    }
+  ],
+  "types": {
+    "Zidni 12 kW": {
+      "Depth": 320.0,
+      "Height": 700.0,
+      "Power_kW": 12.0,
+      "Width": 400.0
+    },
+    "Zidni 18 kW": {
+      "Depth": 340.0,
+      "Height": 740.0,
+      "Power_kW": 18.0,
+      "Width": 440.0
+    },
+    "Zidni 24 kW": {
+      "Depth": 340.0,
+      "Height": 740.0,
+      "Power_kW": 24.0,
+      "Width": 440.0
+    }
+  }
+}

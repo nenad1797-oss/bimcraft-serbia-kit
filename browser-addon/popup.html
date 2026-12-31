@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BIMCraft Serbia Kit</title>
+<style>
+  body { width: 315px; margin: 0; padding: 12px; font-family: system-ui, -apple-system, sans-serif; background: #14181f; color: #e8edf3; font-size: 12px; }
+  h1 { font-size: 14px; margin: 0 0 8px 0; }
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+  .pill { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; border: 1px solid #303b4d; }
+  .pill.ok { color: #7ee2a8; border-color: #2c7a4b; }
+  .pill.err { color: #f2cc60; border-color: #9e6a03; }
+  label { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin: 8px 0; }
+  label.check { justify-content: flex-start; }
+  select { background: #1c222d; color: #e8edf3; border: 1px solid #303b4d; border-radius: 4px; padding: 3px 6px; font-size: 11px; }
+  .hint { font-size: 11px; color: #8fa0b8; margin-top: 6px; line-height: 1.35; }
+  .list { margin-top: 8px; border-top: 1px solid #262e3b; padding-top: 8px; max-height: 170px; overflow-y: auto; }
+  .row { margin-bottom: 6px; font-size: 11px; color: #a8b7cc; }
+  .row strong { color: #e8edf3; display: block; }
+</style>
+</head>
+<body>
+  <h1>BIMCraft Serbia Kit Bridge</h1>
+  <div class="pills">
+    <span id="bridgeStatus" class="pill">Checking bridge…</span>
+    <span id="rvtioStatus" class="pill">RvtIO: …</span>
+    <span id="trimeshStatus" class="pill">trimesh: …</span>
+  </div>
+  <label class="check"><input type="checkbox" id="autoSend"> Auto-send BIMobject downloads</label>
+  <label>
+    <span>Convert <code>.rfa</code> to:</span>
+    <select id="rfaOutputFormat">
+      <option value="glb">GLB (Recommended)</option>
+      <option value="ifc">IFC4</option>
+    </select>
+  </label>
+  <div class="hint">
+    Open any product's <strong>Select files and download</strong> panel to see color-coded 1-click import buttons on each real file. Use <strong>RS Save Asset</strong> inside BIMCraft to keep favorites permanently.
+  </div>
+  <div class="list" id="recentList"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

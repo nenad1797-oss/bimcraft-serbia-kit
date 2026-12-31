@@ -1,0 +1,107 @@
+{
+  "code": "srps-hd-60364",
+  "discipline": "electrical",
+  "name": "Serbia — SRPS HD 60364 (230/400 V, 50 Hz)",
+  "region": "Serbia",
+  "edition": "SRPS HD 60364-5-52 (harmonized with IEC 60364-5-52)",
+  "checked": false,
+  "references": [
+    "SRPS HD 60364-5-52 (Low-voltage electrical installations — current-carrying capacities)",
+    "Grid: 230 V (single-phase) / 400 V (three-phase), 50 Hz, TN-C-S or TN-S"
+  ],
+  "note": "Loaded natively into BIMCraft Electrical Settings via `voltage`, `distribution_system`, and `wire_type` commands. Ampacities are standard IEC 60364-5-52 reference values at 30 C ambient (design helper — verify with project electrical engineer).",
+  "voltages": {
+    "230 V": { "nominal": 230.0, "min": 207.0, "max": 253.0 },
+    "400 V": { "nominal": 400.0, "min": 360.0, "max": 440.0 }
+  },
+  "distribution_systems": {
+    "230/400 V": {
+      "phases": 3,
+      "wires": 4,
+      "l_l": "400 V",
+      "l_n": "230 V",
+      "l_g": "230 V",
+      "ground": "TN-S"
+    },
+    "230/400 V (TN-C-S)": {
+      "phases": 3,
+      "wires": 4,
+      "l_l": "400 V",
+      "l_n": "230 V",
+      "l_g": "230 V",
+      "ground": "TN-C-S"
+    }
+  },
+  "wire_types": {
+    "RS PP-Y / NYM-J Cu PVC 70 C (B1)": {
+      "material": "copper",
+      "temperature": 70.0,
+      "insulation": "PVC",
+      "note": "SRPS HD 60364-5-52 / IEC 60364-5-52, method B1 (in conduit in/on masonry wall), 2 loaded conductors, 30 C ambient.",
+      "sizes": [
+        { "section": 1.5, "ampacity": 17.5 },
+        { "section": 2.5, "ampacity": 24.0 },
+        { "section": 4.0, "ampacity": 32.0 },
+        { "section": 6.0, "ampacity": 41.0 },
+        { "section": 10.0, "ampacity": 57.0 },
+        { "section": 16.0, "ampacity": 76.0 },
+        { "section": 25.0, "ampacity": 101.0 },
+        { "section": 35.0, "ampacity": 125.0 },
+        { "section": 50.0, "ampacity": 151.0 },
+        { "section": 70.0, "ampacity": 192.0 },
+        { "section": 95.0, "ampacity": 232.0 },
+        { "section": 120.0, "ampacity": 269.0 }
+      ]
+    },
+    "RS PP-Y / NYM-J Cu PVC 70 C (C)": {
+      "material": "copper",
+      "temperature": 70.0,
+      "insulation": "PVC",
+      "note": "SRPS HD 60364-5-52, method C (fixed directly on wall / under plaster), 2 loaded conductors, 30 C ambient.",
+      "sizes": [
+        { "section": 1.5, "ampacity": 19.5 },
+        { "section": 2.5, "ampacity": 27.0 },
+        { "section": 4.0, "ampacity": 36.0 },
+        { "section": 6.0, "ampacity": 46.0 },
+        { "section": 10.0, "ampacity": 63.0 },
+        { "section": 16.0, "ampacity": 85.0 },
+        { "section": 25.0, "ampacity": 112.0 },
+        { "section": 35.0, "ampacity": 138.0 },
+        { "section": 50.0, "ampacity": 168.0 },
+        { "section": 70.0, "ampacity": 213.0 },
+        { "section": 95.0, "ampacity": 258.0 },
+        { "section": 120.0, "ampacity": 299.0 }
+      ]
+    },
+    "RS PP00 / N2XY Cu XLPE 90 C (B1)": {
+      "material": "copper",
+      "temperature": 90.0,
+      "insulation": "XLPE",
+      "note": "SRPS HD 60364-5-52, method B1, XLPE 90 C, 2 loaded conductors, 30 C ambient.",
+      "sizes": [
+        { "section": 1.5, "ampacity": 23.0 },
+        { "section": 2.5, "ampacity": 31.0 },
+        { "section": 4.0, "ampacity": 42.0 },
+        { "section": 6.0, "ampacity": 54.0 },
+        { "section": 10.0, "ampacity": 75.0 },
+        { "section": 16.0, "ampacity": 100.0 },
+        { "section": 25.0, "ampacity": 133.0 },
+        { "section": 35.0, "ampacity": 164.0 },
+        { "section": 50.0, "ampacity": 198.0 },
+        { "section": 70.0, "ampacity": 253.0 },
+        { "section": 95.0, "ampacity": 306.0 },
+        { "section": 120.0, "ampacity": 354.0 }
+      ]
+    }
+  },
+  "remove_default_systems": ["127/220 V", "220/380 V", "277/480 V"],
+  "remove_default_voltages": ["127 V", "220 V", "277 V", "380 V", "480 V"],
+  "remove_default_wires": ["Cu THHN 90 °C", "Cu THW 75 °C", "Cu PVC 70 °C", "Cu XLPE/EPR 90 °C"],
+  "standard_mounting_heights_mm": {
+    "schuko_outlet_general": 300,
+    "light_switch": 1050,
+    "kitchen_countertop_outlet": 1100,
+    "bathroom_ip44_outlet": 1150,
+    "distribution_board_rt": 1600
+  }
+}

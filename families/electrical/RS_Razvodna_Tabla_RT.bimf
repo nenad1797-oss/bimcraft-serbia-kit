@@ -1,0 +1,316 @@
+{
+  "category": "equipment",
+  "forms": [
+    {
+      "from": "Mounting Height + (-Height / 2)",
+      "guid": "9467222a-2198-4790-a511-93dce23e2744",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998376,
+      "material": "RS PVC Profil Beli",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2",
+            "-Depth"
+          ],
+          "guid": "0980501a-0f38-42d8-8b86-36f3ca4fa25d",
+          "id": 998374,
+          "start": [
+            "-Width / 2",
+            "-Depth"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2",
+            0.0
+          ],
+          "guid": "23870e5d-2095-4f9a-9296-d8147574f1aa",
+          "id": 998373,
+          "start": [
+            "Width / 2",
+            "-Depth"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2",
+            0.0
+          ],
+          "guid": "d7a7dfb4-a94d-439b-8209-123daff6134c",
+          "id": 998372,
+          "start": [
+            "Width / 2",
+            0.0
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2",
+            "-Depth"
+          ],
+          "guid": "ecd69129-ce6f-4083-83a1-cdf34f299216",
+          "id": 998371,
+          "start": [
+            "-Width / 2",
+            0.0
+          ]
+        }
+      ],
+      "to": "Mounting Height + Height / 2"
+    },
+    {
+      "from": "Mounting Height + (-Height / 2 + 24)",
+      "guid": "8d1505b9-6ea3-4edc-a60e-6b74bca7b3de",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998375,
+      "material": "RS Okapnica Aluminijum",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 - 24",
+            "-Depth - 8"
+          ],
+          "guid": "c4c20338-a538-4af0-88c5-8e2f8cd467c9",
+          "id": 998370,
+          "start": [
+            "-Width / 2 + 24",
+            "-Depth - 8"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - 24",
+            "-Depth"
+          ],
+          "guid": "c05b3320-0c4a-4c21-9ae3-6fa59f2c53a4",
+          "id": 998369,
+          "start": [
+            "Width / 2 - 24",
+            "-Depth - 8"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + 24",
+            "-Depth"
+          ],
+          "guid": "8eac4895-e491-46da-a240-6bf000278023",
+          "id": 998368,
+          "start": [
+            "Width / 2 - 24",
+            "-Depth"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + 24",
+            "-Depth - 8"
+          ],
+          "guid": "dfd9d2fc-ad33-4b9f-b4e3-c6be240b900b",
+          "id": 998367,
+          "start": [
+            "-Width / 2 + 24",
+            "-Depth"
+          ]
+        }
+      ],
+      "to": "Mounting Height + Height / 2 - 24"
+    }
+  ],
+  "name": "RS_Razvodna_Tabla_RT",
+  "parameters": [
+    {
+      "kind": "length",
+      "name": "Width",
+      "value": 360.0
+    },
+    {
+      "kind": "length",
+      "name": "Height",
+      "value": 480.0
+    },
+    {
+      "kind": "length",
+      "name": "Depth",
+      "value": 120.0
+    },
+    {
+      "kind": "length",
+      "name": "Mounting Height",
+      "value": 1600.0
+    },
+    {
+      "kind": "integer",
+      "name": "Modules",
+      "value": 24
+    }
+  ],
+  "planes": [
+    {
+      "defines_origin": true,
+      "end": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1",
+      "level": true,
+      "name": "Ref. Level",
+      "reference": "bottom",
+      "start": [
+        -1000.0,
+        -0.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        1000.0,
+        0.0
+      ]
+    },
+    {
+      "defines_origin": true,
+      "end": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a2",
+      "name": "Center (Front/Back)",
+      "reference": "center_front_back",
+      "start": [
+        -1000.0,
+        -0.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1000.0
+      ]
+    },
+    {
+      "defines_origin": true,
+      "end": [
+        0.0,
+        1000.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a3",
+      "name": "Center (Left/Right)",
+      "reference": "center_left_right",
+      "start": [
+        -0.0,
+        -1000.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1000.0
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "guid": "824f8108-87d7-4384-9594-bcb371a5be7f",
+      "id": 998366,
+      "line": [
+        [
+          -200.0,
+          -120.0
+        ],
+        [
+          200.0,
+          -120.0
+        ],
+        [
+          200.0,
+          0.0
+        ],
+        [
+          -200.0,
+          0.0
+        ],
+        [
+          -200.0,
+          -120.0
+        ]
+      ]
+    },
+    {
+      "guid": "754ed13f-52a1-4318-b94c-56ebb06e4769",
+      "id": 998365,
+      "line": [
+        [
+          -200.0,
+          -120.0
+        ],
+        [
+          200.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "fill": {
+        "rings": [
+          [
+            [
+              -200.0,
+              -120.0
+            ],
+            [
+              200.0,
+              -120.0
+            ],
+            [
+              200.0,
+              0.0
+            ]
+          ]
+        ]
+      },
+      "guid": "5678d28c-1334-4ae6-97e7-c273599e01d7",
+      "id": 998364
+    },
+    {
+      "guid": "d6c07c2f-b051-4e89-ae8f-eb7204ab4a8d",
+      "id": 998363,
+      "text": {
+        "align": "center",
+        "at": [
+          0.0,
+          -220.0
+        ],
+        "height": 100.0,
+        "value": "RT"
+      }
+    }
+  ],
+  "types": {
+    "RT-12 modula": {
+      "Depth": 110.0,
+      "Height": 360.0,
+      "Modules": 12,
+      "Width": 280.0
+    },
+    "RT-24 modula": {
+      "Depth": 120.0,
+      "Height": 480.0,
+      "Modules": 24,
+      "Width": 360.0
+    },
+    "RT-36 modula": {
+      "Depth": 130.0,
+      "Height": 640.0,
+      "Modules": 36,
+      "Width": 380.0
+    }
+  }
+}

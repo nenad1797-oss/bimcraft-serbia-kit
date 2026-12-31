@@ -1,0 +1,934 @@
+{
+  "category": "window",
+  "forms": [
+    {
+      "from": 0.0,
+      "guid": "cc6d60c2-f3a7-4a60-9e78-8885215ea403",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998663,
+      "material": "RS PVC Profil Beli",
+      "sketch": [
+        {
+          "end": [
+            "-Width / 2 + Frame Width",
+            "-min(Frame Depth, Wall Thickness) / 2"
+          ],
+          "guid": "7bdea373-2c69-417e-b365-35d70a849ca4",
+          "id": 998651,
+          "start": [
+            "-Width / 2",
+            "-min(Frame Depth, Wall Thickness) / 2"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width",
+            "min(Frame Depth, Wall Thickness) / 2"
+          ],
+          "guid": "7603b00e-cff0-4d54-9242-7880e4608a0b",
+          "id": 998650,
+          "start": [
+            "-Width / 2 + Frame Width",
+            "-min(Frame Depth, Wall Thickness) / 2"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2",
+            "min(Frame Depth, Wall Thickness) / 2"
+          ],
+          "guid": "1674bc8b-4917-4152-a5ce-92f7830d758a",
+          "id": 998649,
+          "start": [
+            "-Width / 2 + Frame Width",
+            "min(Frame Depth, Wall Thickness) / 2"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2",
+            "-min(Frame Depth, Wall Thickness) / 2"
+          ],
+          "guid": "41e79498-d8bf-4380-9249-336f262a8de4",
+          "id": 998648,
+          "start": [
+            "-Width / 2",
+            "min(Frame Depth, Wall Thickness) / 2"
+          ]
+        }
+      ],
+      "to": "Height"
+    },
+    {
+      "from": 0.0,
+      "guid": "afd369b4-77a8-4635-8d33-e0336646338f",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998662,
+      "material": "RS PVC Profil Beli",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2",
+            "-min(Frame Depth, Wall Thickness) / 2"
+          ],
+          "guid": "fef5edcb-fcda-40e0-9bf1-f71948bdcb81",
+          "id": 998647,
+          "start": [
+            "Width / 2 - Frame Width",
+            "-min(Frame Depth, Wall Thickness) / 2"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2",
+            "min(Frame Depth, Wall Thickness) / 2"
+          ],
+          "guid": "956bd659-8b22-4462-940c-e7f70918f5bb",
+          "id": 998646,
+          "start": [
+            "Width / 2",
+            "-min(Frame Depth, Wall Thickness) / 2"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width",
+            "min(Frame Depth, Wall Thickness) / 2"
+          ],
+          "guid": "bef816e1-2c5b-4bb3-8f05-f7ba40883f74",
+          "id": 998645,
+          "start": [
+            "Width / 2",
+            "min(Frame Depth, Wall Thickness) / 2"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width",
+            "-min(Frame Depth, Wall Thickness) / 2"
+          ],
+          "guid": "0d4bbeac-1df4-4cd7-9242-55a8d62c7bf8",
+          "id": 998644,
+          "start": [
+            "Width / 2 - Frame Width",
+            "min(Frame Depth, Wall Thickness) / 2"
+          ]
+        }
+      ],
+      "to": "Height"
+    },
+    {
+      "from": "Height - Frame Width",
+      "guid": "bb15f7cf-6bdc-49b7-8785-df1ae2190a26",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998661,
+      "material": "RS PVC Profil Beli",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 - Frame Width",
+            "-min(Frame Depth, Wall Thickness) / 2"
+          ],
+          "guid": "d07fab38-58ed-4c62-9a48-b4b56bd97ee9",
+          "id": 998643,
+          "start": [
+            "-Width / 2 + Frame Width",
+            "-min(Frame Depth, Wall Thickness) / 2"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width",
+            "min(Frame Depth, Wall Thickness) / 2"
+          ],
+          "guid": "0d28f64a-8a49-4bb3-b3cf-fda79fdd0305",
+          "id": 998642,
+          "start": [
+            "Width / 2 - Frame Width",
+            "-min(Frame Depth, Wall Thickness) / 2"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width",
+            "min(Frame Depth, Wall Thickness) / 2"
+          ],
+          "guid": "9f957a54-9a9b-499a-9b5b-d9d9d1ff4b53",
+          "id": 998641,
+          "start": [
+            "Width / 2 - Frame Width",
+            "min(Frame Depth, Wall Thickness) / 2"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width",
+            "-min(Frame Depth, Wall Thickness) / 2"
+          ],
+          "guid": "3d951a9d-9fa6-4414-b2dc-c8620aed5c4f",
+          "id": 998640,
+          "start": [
+            "-Width / 2 + Frame Width",
+            "min(Frame Depth, Wall Thickness) / 2"
+          ]
+        }
+      ],
+      "to": "Height"
+    },
+    {
+      "from": 0.0,
+      "guid": "2163e69d-025a-41c1-a73a-6dced597fa90",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998660,
+      "material": "RS PVC Profil Beli",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 - Frame Width",
+            "-min(Frame Depth, Wall Thickness) / 2"
+          ],
+          "guid": "16c48787-7cc1-4f08-8827-3efcd1dc6217",
+          "id": 998639,
+          "start": [
+            "-Width / 2 + Frame Width",
+            "-min(Frame Depth, Wall Thickness) / 2"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width",
+            "min(Frame Depth, Wall Thickness) / 2"
+          ],
+          "guid": "4c3118f9-fb44-40a2-8101-9e76af329cea",
+          "id": 998638,
+          "start": [
+            "Width / 2 - Frame Width",
+            "-min(Frame Depth, Wall Thickness) / 2"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width",
+            "min(Frame Depth, Wall Thickness) / 2"
+          ],
+          "guid": "7543dfba-2b8d-40fe-938e-780501612333",
+          "id": 998637,
+          "start": [
+            "Width / 2 - Frame Width",
+            "min(Frame Depth, Wall Thickness) / 2"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width",
+            "-min(Frame Depth, Wall Thickness) / 2"
+          ],
+          "guid": "2b3ccd44-f283-47b9-bacd-fcef8125577c",
+          "id": 998636,
+          "start": [
+            "-Width / 2 + Frame Width",
+            "min(Frame Depth, Wall Thickness) / 2"
+          ]
+        }
+      ],
+      "to": "Frame Width"
+    },
+    {
+      "from": -22.0,
+      "guid": "77161dfe-2414-495f-ad50-65ca36603260",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998659,
+      "material": "RS Okapnica Aluminijum",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 + 20",
+            "min(Frame Depth, Wall Thickness) / 2 - 10"
+          ],
+          "guid": "366e4d7b-450d-41ce-ac6d-b49b2e23c3ac",
+          "id": 998635,
+          "start": [
+            "-Width / 2 - 20",
+            "min(Frame Depth, Wall Thickness) / 2 - 10"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 + 20",
+            "Wall Thickness / 2 + 45"
+          ],
+          "guid": "36825677-4076-4c8f-ac63-905858f28537",
+          "id": 998634,
+          "start": [
+            "Width / 2 + 20",
+            "min(Frame Depth, Wall Thickness) / 2 - 10"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 - 20",
+            "Wall Thickness / 2 + 45"
+          ],
+          "guid": "f995210e-168c-41e4-80ad-27afdb56ba2d",
+          "id": 998633,
+          "start": [
+            "Width / 2 + 20",
+            "Wall Thickness / 2 + 45"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 - 20",
+            "min(Frame Depth, Wall Thickness) / 2 - 10"
+          ],
+          "guid": "0b45312c-0c55-44e3-b46c-b6aec08bcb72",
+          "id": 998632,
+          "start": [
+            "-Width / 2 - 20",
+            "Wall Thickness / 2 + 45"
+          ]
+        }
+      ],
+      "to": 0.0
+    },
+    {
+      "from": -24.0,
+      "guid": "7b30abb6-26b5-4d70-b7a7-c122e58e4a2f",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998658,
+      "material": "RS PVC Profil Beli",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 + 20",
+            "-Wall Thickness / 2 - 35"
+          ],
+          "guid": "95d22838-a284-4476-ba3f-d329e677a26a",
+          "id": 998631,
+          "start": [
+            "-Width / 2 - 20",
+            "-Wall Thickness / 2 - 35"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 + 20",
+            "-min(Frame Depth, Wall Thickness) / 2 + 10"
+          ],
+          "guid": "9a2a35ad-01ed-43e5-bfba-c12dba29fa95",
+          "id": 998630,
+          "start": [
+            "Width / 2 + 20",
+            "-Wall Thickness / 2 - 35"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 - 20",
+            "-min(Frame Depth, Wall Thickness) / 2 + 10"
+          ],
+          "guid": "1aae2093-566e-4a41-9902-f5a7f22a06ac",
+          "id": 998629,
+          "start": [
+            "Width / 2 + 20",
+            "-min(Frame Depth, Wall Thickness) / 2 + 10"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 - 20",
+            "-Wall Thickness / 2 - 35"
+          ],
+          "guid": "4e5fda0c-e2e2-47fd-9ae3-e1d653685e82",
+          "id": 998628,
+          "start": [
+            "-Width / 2 - 20",
+            "-min(Frame Depth, Wall Thickness) / 2 + 10"
+          ]
+        }
+      ],
+      "to": 0.0
+    },
+    {
+      "from": "Frame Width",
+      "guid": "2414c88f-f9a5-469f-b069-05617dade299",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998657,
+      "material": "RS PVC Profil Beli",
+      "sketch": [
+        {
+          "end": [
+            "-Width / 2 + Frame Width + 45",
+            "-24"
+          ],
+          "guid": "f76d89f5-7915-4631-9a2c-f598fe10b00f",
+          "id": 998627,
+          "start": [
+            "-Width / 2 + Frame Width",
+            "-24"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width + 45",
+            "24"
+          ],
+          "guid": "c2e67a82-fb52-44b9-80cc-e0f17d93d508",
+          "id": 998626,
+          "start": [
+            "-Width / 2 + Frame Width + 45",
+            "-24"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width",
+            "24"
+          ],
+          "guid": "e707d0e0-c32b-4ec5-b305-313463a46664",
+          "id": 998625,
+          "start": [
+            "-Width / 2 + Frame Width + 45",
+            "24"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width",
+            "-24"
+          ],
+          "guid": "68f6a5b5-0011-41ff-9c84-6f8dc7896c51",
+          "id": 998624,
+          "start": [
+            "-Width / 2 + Frame Width",
+            "24"
+          ]
+        }
+      ],
+      "to": "Height - Frame Width"
+    },
+    {
+      "from": "Frame Width",
+      "guid": "739502b9-c45a-4f71-b3e6-29e7f90a9131",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998656,
+      "material": "RS PVC Profil Beli",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 - Frame Width",
+            "-24"
+          ],
+          "guid": "e06a6bc3-58d3-47f9-b451-8e3d7236a125",
+          "id": 998623,
+          "start": [
+            "Width / 2 - Frame Width - 45",
+            "-24"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width",
+            "24"
+          ],
+          "guid": "c629b68b-9263-41ac-b4ef-0e8db236723e",
+          "id": 998622,
+          "start": [
+            "Width / 2 - Frame Width",
+            "-24"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 45",
+            "24"
+          ],
+          "guid": "9c329b7b-a875-40c6-bad2-b985f5c14617",
+          "id": 998621,
+          "start": [
+            "Width / 2 - Frame Width",
+            "24"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 45",
+            "-24"
+          ],
+          "guid": "be272be3-fa0f-439e-bd69-cf90f00a6833",
+          "id": 998620,
+          "start": [
+            "Width / 2 - Frame Width - 45",
+            "24"
+          ]
+        }
+      ],
+      "to": "Height - Frame Width"
+    },
+    {
+      "from": "Height - Frame Width - 45",
+      "guid": "fc05f5ce-de54-45d7-8bab-c3b82363c0af",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998655,
+      "material": "RS PVC Profil Beli",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 - Frame Width - 45",
+            "-24"
+          ],
+          "guid": "592606b4-8387-457c-b372-3a97829bc2e8",
+          "id": 998619,
+          "start": [
+            "-Width / 2 + Frame Width + 45",
+            "-24"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 45",
+            "24"
+          ],
+          "guid": "8627d4b7-d37f-4da9-8d65-cdff6e32ca73",
+          "id": 998618,
+          "start": [
+            "Width / 2 - Frame Width - 45",
+            "-24"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width + 45",
+            "24"
+          ],
+          "guid": "a03217ba-55c9-4339-831d-bf2a1d9a3fae",
+          "id": 998617,
+          "start": [
+            "Width / 2 - Frame Width - 45",
+            "24"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width + 45",
+            "-24"
+          ],
+          "guid": "a2508e08-b089-4e28-bcd6-c653bacc3b02",
+          "id": 998616,
+          "start": [
+            "-Width / 2 + Frame Width + 45",
+            "24"
+          ]
+        }
+      ],
+      "to": "Height - Frame Width"
+    },
+    {
+      "from": "Frame Width",
+      "guid": "35acac51-fe07-467b-81dc-1ce55f712d59",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998654,
+      "material": "RS PVC Profil Beli",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 - Frame Width - 45",
+            "-24"
+          ],
+          "guid": "9a0a549f-5602-4d03-bfca-14b92e95300c",
+          "id": 998615,
+          "start": [
+            "-Width / 2 + Frame Width + 45",
+            "-24"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 45",
+            "24"
+          ],
+          "guid": "c318a1f9-d906-4055-8d41-79a842fa6b2c",
+          "id": 998614,
+          "start": [
+            "Width / 2 - Frame Width - 45",
+            "-24"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width + 45",
+            "24"
+          ],
+          "guid": "55406b2d-2958-4861-b0ce-8f457b9938dc",
+          "id": 998613,
+          "start": [
+            "Width / 2 - Frame Width - 45",
+            "24"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width + 45",
+            "-24"
+          ],
+          "guid": "76d1abbd-48a1-4d58-91ca-b2af419dd8d7",
+          "id": 998612,
+          "start": [
+            "-Width / 2 + Frame Width + 45",
+            "24"
+          ]
+        }
+      ],
+      "to": "Frame Width + 45"
+    },
+    {
+      "from": "Frame Width + 45",
+      "guid": "9dd8536e-3699-4a95-8a41-a52abe49b305",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998653,
+      "material": "Glass",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 - Frame Width - 45",
+            "-8"
+          ],
+          "guid": "2bcf792a-f68a-4f8c-8c80-d25cc41a5189",
+          "id": 998611,
+          "start": [
+            "-Width / 2 + Frame Width + 45",
+            "-8"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 45",
+            "8"
+          ],
+          "guid": "fcbb845f-d0ef-4748-be2e-852965215281",
+          "id": 998610,
+          "start": [
+            "Width / 2 - Frame Width - 45",
+            "-8"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width + 45",
+            "8"
+          ],
+          "guid": "823e1b42-3cde-4336-abb8-106d92e74987",
+          "id": 998609,
+          "start": [
+            "Width / 2 - Frame Width - 45",
+            "8"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + Frame Width + 45",
+            "-8"
+          ],
+          "guid": "52ce647e-c302-4ff6-986b-f0a17f101cc8",
+          "id": 998608,
+          "start": [
+            "-Width / 2 + Frame Width + 45",
+            "8"
+          ]
+        }
+      ],
+      "to": "Height - Frame Width - 45"
+    },
+    {
+      "from": "Height / 2 - 60",
+      "guid": "68edc492-8ba2-4ee8-9bbd-91c8d6d0e111",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998652,
+      "material": "Metal",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 - Frame Width - 12",
+            "-56"
+          ],
+          "guid": "f880cd27-5d64-4e1f-abe7-e34f0aa8b6ab",
+          "id": 998607,
+          "start": [
+            "Width / 2 - Frame Width - 32",
+            "-56"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 12",
+            "-24"
+          ],
+          "guid": "ab20f47f-ffb6-451c-b210-3cb4318dced8",
+          "id": 998606,
+          "start": [
+            "Width / 2 - Frame Width - 12",
+            "-56"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 32",
+            "-24"
+          ],
+          "guid": "879caf5e-34e4-4328-beb0-f8c86eb0bd80",
+          "id": 998605,
+          "start": [
+            "Width / 2 - Frame Width - 12",
+            "-24"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - Frame Width - 32",
+            "-56"
+          ],
+          "guid": "17dd4a11-a6c5-4686-8f91-9eb0e3fd1350",
+          "id": 998604,
+          "start": [
+            "Width / 2 - Frame Width - 32",
+            "-24"
+          ]
+        }
+      ],
+      "to": "Height / 2 + 20"
+    }
+  ],
+  "name": "RS_Prozor_Jednokrilni_PVC",
+  "operation": "swing",
+  "parameters": [
+    {
+      "kind": "length",
+      "name": "Width",
+      "value": 1200.0
+    },
+    {
+      "kind": "length",
+      "name": "Height",
+      "value": 1400.0
+    },
+    {
+      "kind": "length",
+      "name": "Sill Height",
+      "value": 900.0
+    },
+    {
+      "kind": "length",
+      "name": "Frame Width",
+      "value": 65.0
+    },
+    {
+      "kind": "length",
+      "name": "Frame Depth",
+      "value": 82.0
+    },
+    {
+      "kind": "number",
+      "name": "U_Value",
+      "value": 1.1
+    },
+    {
+      "kind": "text",
+      "name": "Glazing_Type",
+      "value": "Triple Low-E Argon"
+    }
+  ],
+  "planes": [
+    {
+      "defines_origin": true,
+      "end": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1",
+      "level": true,
+      "name": "Ref. Level",
+      "reference": "bottom",
+      "start": [
+        -1000.0,
+        -0.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        1000.0,
+        0.0
+      ]
+    },
+    {
+      "defines_origin": true,
+      "end": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a2",
+      "name": "Center (Front/Back)",
+      "reference": "center_front_back",
+      "start": [
+        -1000.0,
+        -0.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1000.0
+      ]
+    },
+    {
+      "defines_origin": true,
+      "end": [
+        0.0,
+        1000.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a3",
+      "name": "Center (Left/Right)",
+      "reference": "center_left_right",
+      "start": [
+        -0.0,
+        -1000.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1000.0
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "guid": "114e4046-1b63-402a-8b21-be85cb458109",
+      "id": 998603,
+      "line": [
+        [
+          "-Width / 2",
+          -41.0
+        ],
+        [
+          "Width / 2",
+          -41.0
+        ]
+      ]
+    },
+    {
+      "guid": "e10a25a4-3ee8-4dde-b131-12996f2f98f2",
+      "id": 998602,
+      "line": [
+        [
+          "-Width / 2",
+          0.0
+        ],
+        [
+          "Width / 2",
+          0.0
+        ]
+      ]
+    },
+    {
+      "guid": "3fb01335-6509-4224-b6c3-7e3787144e9b",
+      "id": 998601,
+      "line": [
+        [
+          "-Width / 2",
+          41.0
+        ],
+        [
+          "Width / 2",
+          41.0
+        ]
+      ]
+    },
+    {
+      "guid": "f7097f10-5286-4534-8a2a-9e109e7ab502",
+      "id": 998600,
+      "line": [
+        [
+          "-Width / 2",
+          -41.0
+        ],
+        [
+          "-Width / 2",
+          41.0
+        ]
+      ]
+    },
+    {
+      "guid": "0da305dc-325d-4c78-ae4d-ed3bd077ecd0",
+      "id": 998599,
+      "line": [
+        [
+          "Width / 2",
+          -41.0
+        ],
+        [
+          "Width / 2",
+          41.0
+        ]
+      ]
+    }
+  ],
+  "types": {
+    "100 x 120 (Soba)": {
+      "Height": 1200.0,
+      "Sill Height": 900.0,
+      "U_Value": 1.1,
+      "Width": 1000.0
+    },
+    "120 x 140 (Standard)": {
+      "Height": 1400.0,
+      "Sill Height": 900.0,
+      "U_Value": 1.1,
+      "Width": 1200.0
+    },
+    "60 x 60 (Ostava)": {
+      "Height": 600.0,
+      "Sill Height": 1500.0,
+      "U_Value": 1.2,
+      "Width": 600.0
+    },
+    "60 x 90 (Kupatilo)": {
+      "Height": 900.0,
+      "Sill Height": 1300.0,
+      "U_Value": 1.2,
+      "Width": 600.0
+    },
+    "80 x 120 (Soba)": {
+      "Height": 1200.0,
+      "Sill Height": 900.0,
+      "U_Value": 1.1,
+      "Width": 800.0
+    }
+  }
+}

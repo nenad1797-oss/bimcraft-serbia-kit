@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "BIMCraft Serbia Kit — BIMobject Bridge",
+  "version": "1.3.0",
+  "description": "Adds color-coded 1-click import buttons directly onto each real file row inside BIMobject's 'Select files and download' panel, routing downloads via your silent local Serbia Kit bridge (127.0.0.1:41735).",
+  "permissions": ["storage", "downloads", "activeTab", "tabs"],
+  "host_permissions": [
+    "https://*.bimobject.com/*",
+    "http://127.0.0.1:41735/*",
+    "http://localhost:41735/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "BIMCraft Serbia Kit Bridge",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.bimobject.com/*"],
+      "css": ["styles.css"],
+      "js": ["formats_config.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

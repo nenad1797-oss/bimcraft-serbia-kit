@@ -1,0 +1,389 @@
+================================================================================
+BIMCRAFT SERBIA KIT — VERIFIED SERBIAN BUILDING DATA & STANDARDS REFERENCE
+================================================================================
+Compiled: December 2026
+Purpose:  Drop-in technical reference for Antigravity / BIMCraft Serbia Kit
+          so the agent does not need to spend quota researching Serbian codes,
+          local material lambda values, or standard Serbian construction stacks.
+
+IMPORTANT ACCURACY NOTE:
+- Statutory limits below are verified against official Serbian regulations
+  (Sluzbeni glasnik RS / mgsi.gov.rs / paragraf.rs).
+- Manufacturer material properties are verified against official Serbian
+  datasheets (wienerberger.rs, xella.rs, austrotherm.rs, knauf.com/sr-RS).
+- Typical assembly thicknesses & foundation/slab stacks reflect standard
+  Serbian architectural & structural practice (houses, multi-family, commercial).
+  Structural dimensions (footings, slab thicknesses, rebar) ALWAYS depend on
+  the geotechnical report and structural Eurocode calculation for each site.
+================================================================================
+
+
+--------------------------------------------------------------------------------
+1. CURRENT SERBIAN BUILDING CODES & RECENT REGULATORY SWITCHES
+--------------------------------------------------------------------------------
+
+1.1 STRUCTURAL CODES — THE EUROCODE SWITCH (CRITICAL)
+- Regulation: Pravilnik za gradjevinske konstrukcije
+  ("Sl. glasnik RS", br. 89/2019, 52/2020, 122/2020)
+- What changed: Serbia officially retired legacy JUS / BAB 87 / PBAB structural
+  codes and adopted European structural standards (Eurocodes) with Serbian
+  National Annexes (SRPS EN 1990 through SRPS EN 1999):
+    * SRPS EN 1990 — Basis of structural design
+    * SRPS EN 1991 — Actions on structures (dead, live, snow, wind)
+    * SRPS EN 1992 — Concrete structures (replaces old PBAB 87; execution: SRPS EN 13670)
+    * SRPS EN 1993 — Steel structures
+    * SRPS EN 1994 — Composite steel and concrete structures
+    * SRPS EN 1995 — Timber structures
+    * SRPS EN 1996 — Masonry structures (critical for Porotherm/Giter/Ytong walls)
+    * SRPS EN 1997 — Geotechnical design (foundations)
+    * SRPS EN 1998 — Seismic design (ALL of Serbia is seismic; mandatory AB
+                     vertical & horizontal tie-columns/cerclages - serklazi!)
+- Concrete strength classes now use Eurocode notation:
+    * C12/15 (lean/blinding concrete — mrsavi beton, replaces old MB15)
+    * C20/25 (light foundations/slabs — replaces old MB25)
+    * C25/30 (standard Serbian residential/commercial structure — replaces old MB30)
+    * C30/37 (heavy commercial, garages, columns — replaces old MB35/40)
+- Rebar steel class: B500B (replaces old RA 400/500 and GA 240/360).
+
+1.2 ENERGY EFFICIENCY & THERMAL PROTECTION
+- Primary Technical Regulation:
+  Pravilnik o energetskoj efikasnosti zgrada ("Sl. glasnik RS", br. 61/2011;
+  in force since Sept 30, 2012 — still the core technical calculation rulebook).
+- Energy Certificates & CREP Update (RECENT — NOV 2025):
+  Pravilnik o uslovima, sadrzini i nacinu izdavanja sertifikata o energetskim
+  svojstvima zgrada ("Sl. glasnik RS", br. 102/2025, effective Nov 27, 2025):
+    * Electronic issuance mandatory through CREP (Centralni registar energetskih pasosa).
+    * Valid for 10 years.
+    * Mandatory immediately for all NEW buildings and existing buildings undergoing
+      reconstruction/adaptation/energy renovation.
+    * Existing commercial buildings deadline for sale/lease: August 4, 2028.
+    * Existing residential buildings deadline for sale/lease: August 4, 2033.
+    * Minimum energy class for NEW buildings: Class C.
+    * Renovated existing buildings must improve by at least 1 energy class.
+    * Class C upper limit (Q_H,nd):
+        - New single-family house: <= 65 kWh/(m2*a)  (existing: <= 75 kWh/(m2*a))
+        - New multi-family building: <= 60 kWh/(m2*a) (existing: <= 70 kWh/(m2*a))
+        - Passive house definition: <= 15 kWh/(m2*a)
+
+- MAXIMUM ALLOWED U-VALUES — Umax [W/(m2*K)] (Pravilnik 61/2011, Prilog 4):
+  Element / Building Envelope Component               | New Bldg | Existing Bldg
+  ----------------------------------------------------|----------|--------------
+  Exterior wall (Spoljni zid)                         |   0.30   |     0.40
+  Wall at expansion joint (Zid na dilataciji)         |   0.35   |     0.50
+  Flat roof over heated space (Ravan krov)            |   0.15   |     0.20
+  Pitched roof over heated space (Kosi krov)          |   0.15   |     0.20
+  Floor/slab over unheated space / garage             |   0.25   |     0.35
+  Floor/slab over open passage / cantilever           |   0.20   |     0.30
+  Floor on ground (Pod na tlu)                        |   0.30   |     0.40
+  Wall against ground / basement (Zid prema tlu)      |   0.35   |     0.45
+  Wall toward unheated space (Zid prema negrejanom)   |   0.40   |     0.55
+  Windows & balcony doors (Prozori i balkonska vrata) |   1.50   |     1.50
+  Exterior entrance doors (Spoljna ulazna vrata)      |   1.60   |     1.60
+  Curtain wall / facade glazing (Zid zavesa)          |   1.40   |     1.40
+
+  Surface thermal resistances (Rsi / Rse) per Pravilnik:
+    * Exterior wall (non-ventilated): Rsi = 0.13, Rse = 0.04  (Sum = 0.17 m2K/W)
+    * Exterior wall (ventilated):     Rsi = 0.13, Rse = 0.13  (Sum = 0.26 m2K/W)
+    * Roof / upward heat flow:        Rsi = 0.10, Rse = 0.04  (Sum = 0.14 m2K/W)
+    * Floor / downward heat flow:     Rsi = 0.17, Rse = 0.04  (Sum = 0.21 m2K/W)
+    * Floor on ground (to soil):      Rsi = 0.17, Rse = 0.00  (Sum = 0.17 m2K/W)
+
+  Gross Floor Area (BRGP) insulation bonus rule (Art. 2, item 3 of Pravilnik):
+    * For heterogeneous walls, thermal insulation thickness ABOVE 5 cm is NOT
+      counted into BRGP (gross developed building area).
+    * For homogeneous walls, wall thickness ABOVE 30 cm is NOT counted into BRGP.
+
+1.3 RESIDENTIAL DESIGN STANDARDS
+- Regulation: Pravilnik o uslovima i normativima za projektovanje stambenih
+  zgrada i stanova ("Sl. glasnik RS", br. 58/2012, 74/2015, 82/2015)
+- Key architectural dimensions (verify against latest amendments before permit):
+    * Minimum clear ceiling height (svetla visina) in habitable rooms: 260 cm (2600 mm)
+      (in attics/potkrovlje: min 260 cm over at least 2/3 of floor area;
+       knee wall / nadzid min 150 cm for counted area).
+    * Typical finished floor-to-floor height:
+        - Single-family house: 290 - 305 cm (260-275 cm clear + 16-20 cm slab + 10-12 cm floor stack)
+        - Multi-family residential: 295 - 310 cm
+        - Commercial / office: 330 - 380 cm (clear 280 - 320 cm + suspended ceiling)
+    * Standard Serbian door openings (structural rough opening / svetli otvor):
+        - Apartment entrance door: 100 x 210 cm (clear width >= 90 cm)
+        - Room interior doors: 90 x 205 cm (leaf ~80-85 cm)
+        - Bathroom / WC doors: 70 x 205 cm or 80 x 205 cm
+        - Balcony door: 90 x 220 cm (or 160-180 x 220 cm double)
+    * Standard stair geometry (residential):
+        - Multi-family common stairs: min width 120 cm, riser <= 17.5 cm, tread >= 28 cm
+        - Single-family house interior stairs: min width 90-100 cm, riser <= 18 cm, tread >= 27 cm
+        - Guardrail / railing height: >= 100 cm (110 cm for drop > 12 m)
+
+1.4 ELECTRICAL STANDARDS (SERBIA)
+- Grid: 230 V (single-phase) / 400 V (three-phase), 50 Hz, TN-C-S or TN-S.
+- Wiring & protection standard: SRPS HD 60364 (harmonized with IEC 60364).
+- Standard Serbian mounting heights (from finished floor - FFL):
+    * General power outlets (Schuko 230V): 300 mm (30 cm)
+    * Light switches: 1050 - 1100 mm (105 - 110 cm)
+    * Kitchen countertop outlets: 1100 - 1150 mm
+    * Bathroom outlets (IP44, outside Zone 0/1/2): 1100 - 1200 mm
+    * Distribution board (razvodna tabla - RT): 1500 - 1700 mm (center/top)
+
+
+--------------------------------------------------------------------------------
+2. VERIFIED SERBIAN MATERIAL DATABASE (FOR catalogs/materials_rs.json)
+--------------------------------------------------------------------------------
+Format: Material Name | Thicknesses (mm) | Lambda [W/(m*K)] | Density [kg/m3] | Source / Notes
+
+2.1 MASONRY & STRUCTURAL BLOCKS (SERBIAN MARKET)
+- Wienerberger Porotherm 25 S (standard mortar)
+  * Width: 250 mm | Lambda: ~0.18 - 0.22 W/mK (with thermal mortar) | Clay block
+- Wienerberger Porotherm 30 S (standard mortar)
+  * Width: 300 mm | Lambda: ~0.17 - 0.21 W/mK | Clay block
+- Wienerberger Porotherm 25-38 IZO Profi (rockwool-filled, Dryfix glue)
+  * Width: 375 mm (or 250 mm) | Lambda: 0.072 W/mK | Compressive: 10 N/mm2
+  * Source: wienerberger.rs (verified 2025/2026 datasheet)
+- Classic Serbian Giter Blok (Zorka / Nexe / Mladost Leskovac, 19x25x19 cm)
+  * Laid at 250 mm (exterior) or 190 mm (interior load-bearing)
+  * Lambda: 0.52 - 0.64 W/mK (typical Pravilnik calculation value: 0.58 - 0.61 W/mK)
+  * Density: ~1200 - 1400 kg/m3
+- Classic Serbian Partition Hollow Block (Pregradni blok 12x25x19 / 10x25x19)
+  * Width: 100 or 120 mm | Lambda: ~0.58 W/mK | Density: ~1200 kg/m3
+- Full Clay Brick (Puna opeka 250x120x65 mm)
+  * Lambda: 0.76 W/mK | Density: 1800 kg/m3 (Pravilnik standard)
+- Ytong Termo blok TB 30 / TB 37.5 (Xella Srbija, autoclaved aerated concrete)
+  * Width: 300 mm or 375 mm
+  * Declared Lambda: 0.084 W/mK | Design Lambda (lambda_design): 0.088 W/mK
+  * Note: Ytong TB 30 alone achieves U = 0.278 W/(m2*K) < 0.30 without ETICS!
+  * Source: xella.rs (verified)
+- Ytong Classic / Standard Block (200 / 250 mm) & Partition (100 / 120 / 150 mm)
+  * Design Lambda: 0.118 - 0.13 W/mK | Density: ~400 - 500 kg/m3
+
+2.2 CONCRETE & MORTARS (SERBIAN PRAVILNIK VALUES)
+- Reinforced Concrete (Armirani beton - AB, C25/30)
+  * Lambda: 2.04 W/mK (1% steel) to 2.33 W/mK (2% steel)
+  * Density: 2400 - 2500 kg/m3 | Specific heat c: 960 J/(kg*K)
+- Unreinforced / Lean Concrete (Nearmirani / mrsavi beton, C12/15)
+  * Lambda: 1.16 - 1.40 W/mK (lightweight/porous: 0.93) | Density: 2000 - 2200 kg/m3
+- Cement Screed (Cementna kosuljica / estrih)
+  * Typical thickness: 40 - 60 mm (underfloor heating: 60 - 70 mm)
+  * Lambda: 1.40 W/mK | Density: 2000 - 2200 kg/m3
+- Lime-Cement Plaster (Produzni malter — interior/exterior)
+  * Typical thickness: 15 - 20 mm
+  * Lambda: 0.85 W/mK | Density: 1800 kg/m3
+- Lime Plaster (Krecni malter)
+  * Lambda: 0.81 W/mK | Density: 1600 kg/m3
+- Gypsum Machine Plaster (Gipsani masinski malter, e.g. Knauf MP 75)
+  * Typical thickness: 10 - 15 mm
+  * Lambda: 0.35 - 0.51 W/mK | Density: 1000 - 1200 kg/m3
+- Thin-coat Facade Render + Adhesive Mesh (Lepak + mrezica + bavalit/silikat/akril)
+  * Typical thickness: 5 - 8 mm (combined)
+  * Lambda: 0.80 - 0.90 W/mK
+
+2.3 THERMAL INSULATION (SERBIAN MARKET — VERIFIED)
+- Austrotherm EPS AF (White facade styrofoam — "beli stiropor")
+  * Lambda: 0.039 W/mK | Density: ~15-17 kg/m3 | Fire class: E
+  * Source: austrotherm.rs (verified)
+- Austrotherm EPS AF PLUS (Graphite facade styrofoam — "sivi/grafitni stiropor")
+  * Lambda: 0.031 W/mK | Fire class: E
+  * Source: austrotherm.rs (verified)
+- Austrotherm EPS A100 / A120 / A150 (Floor / flat roof EPS)
+  * Lambda: 0.035 - 0.038 W/mK | Compressive: 100 / 120 / 150 kPa
+- Austrotherm EPS T650 (Impact sound insulation under floor screed)
+  * Typical thickness: 20 - 30 mm | Lambda: 0.044 W/mK
+- Austrotherm XPS TOP 30 (Extruded polystyrene — "stirodur", foundations/sokla/roofs)
+  * Compressive: 300 kPa | Density: 30 - 35 kg/m3 | Fire class: E | mu = 100
+  * Declared Lambda (LE_05-XPS-TOP-30-SRB-2025.pdf):
+      - 30 mm:        0.033 W/mK
+      - 40 - 50 mm:   0.032 W/mK
+      - 60 mm:        0.033 W/mK
+      - 70 - 100 mm:  0.034 W/mK
+      - 120 mm:       0.035 W/mK
+  * Source: austrotherm.rs (verified 2025/2026 DoP)
+- Knauf Insulation FKD-S Thermal (Stone mineral wool for ETICS contact facade)
+  * Lambda_D: 0.035 W/mK | Fire class: A1 (non-combustible) | Vapor open (mu = 1)
+  * Source: knauf.com/sr-RS (verified 2024/2025 datasheet)
+- Knauf Insulation Stone Wool (General / FKD-N / NaturBoard)
+  * Lambda_D: 0.035 - 0.039 W/mK | Fire class: A1
+- Knauf Insulation Unifit 035 / URSA Glass Wool (Pitched roof / drywall cavity)
+  * Lambda_D: 0.035 W/mK (budget rolls: 0.039 - 0.040 W/mK) | Fire class: A1
+- PIR / PUR Rigid Foam Boards (Flat roofs / commercial)
+  * Lambda_D: 0.022 - 0.025 W/mK
+
+2.4 DRYWALL, TIMBER, WATERPROOFING & FINISHES
+- Knauf Gypsum Plasterboard (GKB standard / GKBI moisture / GKF fire — 12.5 mm)
+  * Lambda: 0.21 - 0.25 W/mK | Density: ~800 - 900 kg/m3
+- Softwood Structural Timber (Camovina / smreka / jela — roof rafters & battens)
+  * Lambda: 0.13 - 0.14 W/mK | Density: 500 - 600 kg/m3
+- OSB-3 Board (15 - 22 mm)
+  * Lambda: 0.13 W/mK | Density: 600 - 650 kg/m3
+- Bituminous Waterproofing Membrane (Kondor / bitumen traka, 4-5 mm)
+  * Lambda: 0.19 W/mK | Density: 1100 kg/m3
+- Ceramic Tiles / Parquet / Laminate:
+  * Ceramic tiles (10 mm): Lambda ~1.05 - 1.30 W/mK
+  * Hardwood parquet (14-22 mm): Lambda ~0.18 - 0.21 W/mK
+
+
+--------------------------------------------------------------------------------
+3. STANDARD SERBIAN BUILDING ASSEMBLIES (FOR Serbia.bimt — EVERYDAY DEFAULTS)
+--------------------------------------------------------------------------------
+Note: Serbia builds almost exclusively ON-SITE (masonry + AB frame/cerclages,
+contact "demit" facades, monolithic AB or Fert slabs). Pre-fab panels are rare
+except in industrial halls.
+
+3.1 EXTERIOR WALLS (SPOLJNI ZIDOVI — Must achieve U <= 0.30 W/m2K)
+
+[EW-01] Classic Serbian House Wall — Giter Blok 25 + 12 cm EPS (MOST COMMON)
+  Layers (Interior -> Exterior):
+    1. Produzni / gipsani malter               15 mm  (lambda 0.85)
+    2. Giter blok (19x25x19)                  250 mm  (lambda 0.58)
+    3. Lepak za stiropor                        5 mm  (lambda 0.85)
+    4. Austrotherm EPS AF (beli stiropor)     120 mm  (lambda 0.039)
+    5. Lepak + mrezica + fasadni malter         7 mm  (lambda 0.85)
+  Total thickness: ~397 mm (~40 cm) | Approx U: ~0.27 W/(m2*K) [PASS <= 0.30]
+
+[EW-02] Modern Serbian House Wall — Porotherm 25 S + 12 cm EPS (or 10 cm Graphite)
+  Layers (Interior -> Exterior):
+    1. Gipsani malter (MP 75)                  15 mm
+    2. Wienerberger Porotherm 25 S            250 mm  (lambda ~0.20)
+    3. Lepak                                    5 mm
+    4. Austrotherm EPS AF 120 mm (or AF Plus 100 mm)
+    5. Zavrsni fasadni sloj (bavalit/silikat)   7 mm
+  Total thickness: ~377 - 397 mm | Approx U: ~0.22 W/(m2*K) [PASS]
+
+[EW-03] Multi-Family Residential Building — AB / Giter 25 + 12-15 cm Stone Wool
+  (Required for taller buildings / fire safety — non-combustible A1 facade!)
+  Layers (Interior -> Exterior):
+    1. Gipsani / produzni malter               15 mm
+    2. Giter blok / Porotherm 25 (or AB 20-25) 250 mm
+    3. Lepak                                    5 mm
+    4. Knauf FKD-S Thermal kamena vuna        120 mm  (lambda 0.035) [or 150 mm]
+    5. Paropropusni silikatni/silikonski sloj   7 mm
+  Total thickness: ~397 - 427 mm | Approx U: ~0.25 W/(m2*K) [PASS]
+
+[EW-04] Monolithic Ytong Wall — Ytong Termo TB 30 (No Extra Insulation)
+  Layers (Interior -> Exterior):
+    1. Unutrasnji tankoslojni gipsani malter   10 mm
+    2. Ytong Termo blok TB 30                 300 mm  (lambda_design 0.088)
+    3. Spoljni paropropusni malter / fasada    15 mm
+  Total thickness: ~325 mm | Declared U: 0.278 W/(m2*K) [PASS <= 0.30]
+
+[EW-05] Commercial / Office — AB 20 cm + Ventilated Facade (Alubond / Fundermax)
+  Layers (Interior -> Exterior):
+    1. Gipsani malter / GK obloga              15 mm
+    2. Armirani beton C25/30                  200 mm  (lambda 2.04)
+    3. Kamena vuna za vent. fasade (FKD/TP)   140 mm  (lambda 0.035)
+    4. Ventilisani vazdusni sloj               40 mm
+    5. Fasadna obloga (Alubond / keramika)     10 mm
+  Total thickness: ~405 mm | Approx U: ~0.23 W/(m2*K) [PASS]
+
+[EW-06] Basement / Retaining Wall Against Soil (Ukopani AB zid)
+  Layers (Interior -> Exterior):
+    1. Malter                                  15 mm
+    2. Armirani beton C25/30 (vodoneprop.)    250 mm
+    3. Hidroizolacija (bitumen / Kondor)        5 mm
+    4. Austrotherm XPS TOP 30                 100 mm  (lambda 0.034)
+    5. Cepasta folija (drenazna zastita)        8 mm
+  Total thickness: ~378 mm | Approx U: ~0.31 W/(m2*K) [PASS <= 0.35]
+
+3.2 INTERIOR WALLS (UNUTRASNJI ZIDOVI)
+
+[IW-01] Interior Load-Bearing Masonry (Nosivi unutrasnji zid — houses)
+  * 15 mm malter + 200 mm (or 190/250 mm) Giter/Porotherm + 15 mm malter = 230 mm
+[IW-02] Interior Structural AB Wall (Multi-family / Commercial core & shear walls)
+  * 15 mm malter + 200 mm (or 250 mm) AB C25/30 + 15 mm malter = 230 - 280 mm
+[IW-03] Standard Brick Partition (Pregradni zid — houses & apartments)
+  * 15 mm malter + 120 mm pregradni blok (or 100 mm Ytong) + 15 mm malter = 150 mm
+[IW-04] Knauf W112 Drywall Partition (Offices & modern apartments)
+  * 2x12.5 mm GKB + 75 mm CW profile w/ mineral wool + 2x12.5 mm GKB = 125 mm
+[IW-05] Apartment-to-Apartment Acoustic Wall (Zid izmedju dva stana)
+  * 15 mm malter + 200-250 mm AB (or Silka / Porotherm Aku / Ytong Fono) + 15 mm malter
+  * (Must meet Serbian acoustic requirement R'w >= 52 dB between apartments!)
+
+3.3 FOUNDATIONS (TEMELJI — STANDARD SERBIAN PRACTICE)
+Note: Frost depth in Serbia is typically 80 - 100 cm (800 - 1000 mm) below grade.
+
+[FD-01] Strip Foundation (Trakasti temelj — standard Serbian family house)
+  * Footing (temeljna stopa): AB C20/25 or C25/30, width 500-700 mm, height 300-400 mm
+  * Stem wall (temeljni zid): AB 250-300 mm, height to frost depth + sokla (total ~1000-1300 mm)
+  * Blinding layer (podlozni mrsavi beton C12/15): 50 - 100 mm over compacted gravel (tampon 150-200 mm)
+  * Plinth insulation (sokla): 80 - 100 mm Austrotherm XPS TOP 30 (min 30 cm above grade!)
+
+[FD-02] Foundation Raft Slab (Temeljna AB ploca — multi-family, commercial, poor soil)
+  * Compacted gravel (tampon sljunak): 200 - 300 mm
+  * Blinding concrete (mrsavi beton C12/15): 100 mm
+  * Waterproofing (Kondor 2x4 mm) + protective screed 40 mm
+  * AB Raft Slab (C25/30 or C30/37): 300 - 600 mm (houses: 250-300 mm; buildings: 400-600+ mm)
+
+3.4 FLOORS & INTERMEDIATE SLABS (PODOVI I MEDJUSPRATNE KONSTRUKCIJE)
+
+[FL-01] Ground Floor Slab on Soil (Pod na tlu — Umax <= 0.30)
+  Layers (Top -> Bottom):
+    1. Zavrsna obloga (parket / keramika)      15 mm
+    2. Cementna kosuljica (estrih)             50 mm  (65 mm if floor heating)
+    3. PE folija                                1 mm
+    4. Austrotherm EPS A100 / XPS             100 mm  (lambda 0.035)
+    5. Hidroizolacija (bitumen / Kondor)        5 mm
+    6. AB ploca na tlu (C25/30)               120 mm  (12 - 15 cm)
+    7. Tampon sljunak                         150 mm
+  Approx U: ~0.29 W/(m2*K) [PASS <= 0.30]
+
+[FL-02] Standard Intermediate Slab (Medjuspratna AB ploca — heated to heated)
+  Layers (Top -> Bottom):
+    1. Parket / keramika                       15 mm
+    2. Cementna kosuljica (estrih)             50 mm
+    3. PE folija                                1 mm
+    4. Zvucna izolacija (EPS T650 / kamena vuna) 20 - 30 mm
+    5. Monolitna AB ploca C25/30              160 - 200 mm (houses: 16 cm; bldgs: 18-20 cm)
+    6. Plafonski malter / glet                 15 mm
+  Total thickness: ~260 - 310 mm
+  (Note: Older/budget Serbian houses also use FERT tavanica: 16 cm clay infill + 4 cm AB topping = 20 cm structural.)
+
+[FL-03] Slab Over Unheated Garage / Basement (Tavanica iznad negrejane garaze — Umax <= 0.25)
+  * Same top stack as FL-02 + 120 - 140 mm Knauf FKD-S stone wool (A1 fire!) fixed to garage ceiling.
+
+3.5 ROOFS (KROVOVI — Must achieve U <= 0.15 W/m2K)
+
+[RF-01] Classic Serbian Pitched Timber Roof — Heated Attic (Kosi krov — najcesci na kucama)
+  Layers (Exterior -> Interior):
+    1. Crep (Tondach / Mladost)                30 mm
+    2. Letva + kontraletva (vent. sloj)        30 + 50 mm
+    3. Paropropusna-vodonepropusna folija       1 mm
+    4. Dascana oplata / OSB-3                  22 mm
+    5. Rogovi (10x16 cm) + mineralna vuna     160 mm  (Knauf Unifit 035, lambda 0.035)
+    6. Poprecna potkonstrukcija + vuna         80 - 100 mm (total wool: 240 - 260 mm!)
+    7. Parna brana (PE / aktivna folija)        1 mm
+    8. Gips-kartonska ploca (GKB / GKF)        12.5 mm
+  Approx U: ~0.14 W/(m2*K) [PASS <= 0.15]
+
+[RF-02] Modern Flat Roof — Non-Walkable (Ravan krov — multi-family & commercial)
+  Layers (Exterior -> Interior):
+    1. Sljunak (balast 50 mm) or UV TPO/PVC membrana
+    2. Geotekstil
+    3. Hidroizolacija (TPO / PVC / 2x bitumen)  4 mm
+    4. Austrotherm EPS A150 / kamena vuna     220 - 240 mm (or 160 mm PIR)
+    5. Parna brana (bitumen sa Al uloskom)      4 mm
+    6. Beton za pad (sloping concrete)         40 - 120 mm (min 1.5 - 2% slope)
+    7. Monolitna AB ploca C25/30              180 - 200 mm
+    8. Malter / spusten plafon                 15 mm
+  Approx U: ~0.14 W/(m2*K) [PASS <= 0.15]
+
+
+--------------------------------------------------------------------------------
+4. NICHE / RARE ASSEMBLIES (FOR Serbia_Niche.bimc — OUT OF DAILY DROPDOWNS)
+--------------------------------------------------------------------------------
+Keep these out of Serbia.bimt so daily menus stay clean:
+- [NW-01] Acoustic Studio / Cinema Wall (Double Knauf W115: 2x12.5 GK + 75 wool + air gap + 75 wool + 2x12.5 GK)
+- [NW-02] Fire-Rated Shaft / Elevator Wall (REI 120: 200-250 mm AB or Knauf Fireboard system)
+- [NW-03] Passive House Wall (Porotherm 25 + 20 cm Graphite EPS / 22 cm Stone Wool -> U ~0.13)
+- [NW-04] Industrial Sandwich Panel Wall (Commercial halls: 100-120 mm PIR metal sandwich panel, U ~0.20)
+- [NR-01] Extensive Green Roof (Zeleni krov: substrate 100 mm + filter + drainage + root barrier + 240 mm XPS/EPS + AB)
+- [NR-02] Inverted Walkable Terrace Roof (Obrnuti ravan krov: pavers on pedestals + XPS 220 mm + waterproofing + AB)
+
+
+--------------------------------------------------------------------------------
+5. QUICK SERBIAN CLIMATE REFERENCE (FOR ENERGY PRE-CHECK SCRIPT)
+--------------------------------------------------------------------------------
+Winter design outdoor temperatures (theta_H,e) per Pravilnik Prilog 3:
+- Beograd:  -12.1 C (commonly -12 to -15 C in practice)
+- Novi Sad: -15.0 C
+- Nis:      -14.5 C
+- Kragujevac: -15.0 C
+- Zlatibor / Kopaonik (mountain): -18.0 C to -20.0 C
+Indoor winter design temperature (theta_i) for residential: +20.0 C (bathrooms: +24.0 C).
+================================================================================

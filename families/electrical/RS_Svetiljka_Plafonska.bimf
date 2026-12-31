@@ -1,0 +1,248 @@
+{
+  "category": "lighting",
+  "connectors": [
+    {
+      "classification": "lighting",
+      "guid": "a90b9ca4-22c9-4d8f-b29b-ef6e6ab33720",
+      "id": 998386,
+      "kind": "power",
+      "load_va": "Load",
+      "poles": 1,
+      "power_factor": 0.9,
+      "system": "power-balanced",
+      "voltage": 230.0
+    }
+  ],
+  "forms": [
+    {
+      "from": "Mounting Height + (-25)",
+      "guid": "3ed96ed9-0f4f-4995-9ebb-0343b894c5cf",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998394,
+      "material": "RS Alu Profil Antracit RAL 7016",
+      "sketch": [
+        {
+          "centre": [
+            0.0,
+            0.0
+          ],
+          "guid": "6b1da1d9-6965-46e1-b7f6-d342684db61e",
+          "id": 998392,
+          "radius": "Diameter / 2"
+        }
+      ],
+      "to": "Mounting Height"
+    },
+    {
+      "from": "Mounting Height + (-55)",
+      "guid": "58bb2fb6-4760-4348-a7db-ea5cc03106d5",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998393,
+      "material": "RS PVC Profil Beli",
+      "sketch": [
+        {
+          "centre": [
+            0.0,
+            0.0
+          ],
+          "guid": "39180270-d2d5-44cc-a33b-82d53f5f7d49",
+          "id": 998391,
+          "radius": "Diameter / 2 - 18"
+        }
+      ],
+      "to": "Mounting Height + (-25)"
+    }
+  ],
+  "name": "RS_Svetiljka_Plafonska",
+  "parameters": [
+    {
+      "kind": "length",
+      "name": "Diameter",
+      "value": 300.0
+    },
+    {
+      "kind": "length",
+      "name": "Mounting Height",
+      "value": 2600.0
+    },
+    {
+      "kind": "number",
+      "name": "Load",
+      "value": 24.0
+    },
+    {
+      "instance": true,
+      "kind": "text",
+      "name": "Circuit",
+      "value": "-"
+    },
+    {
+      "instance": true,
+      "kind": "yesno",
+      "name": "Show Circuit",
+      "value": false
+    },
+    {
+      "instance": true,
+      "kind": "integer",
+      "name": "Label Position",
+      "value": 0
+    },
+    {
+      "instance": true,
+      "kind": "length",
+      "name": "Symbol Offset X",
+      "value": 0.0
+    },
+    {
+      "instance": true,
+      "kind": "length",
+      "name": "Symbol Offset Y",
+      "value": 0.0
+    }
+  ],
+  "planes": [
+    {
+      "defines_origin": true,
+      "end": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1",
+      "level": true,
+      "name": "Ref. Level",
+      "reference": "bottom",
+      "start": [
+        -1000.0,
+        -0.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        1000.0,
+        0.0
+      ]
+    },
+    {
+      "defines_origin": true,
+      "end": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a2",
+      "name": "Center (Front/Back)",
+      "reference": "center_front_back",
+      "start": [
+        -1000.0,
+        -0.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1000.0
+      ]
+    },
+    {
+      "defines_origin": true,
+      "end": [
+        0.0,
+        1000.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a3",
+      "name": "Center (Left/Right)",
+      "reference": "center_left_right",
+      "start": [
+        -0.0,
+        -1000.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1000.0
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "arc": {
+        "centre": [
+          0.0,
+          0.0
+        ],
+        "from": 0.0,
+        "radius": 110.0,
+        "to": 360.0
+      },
+      "guid": "078ba667-4618-428c-bd4e-aa2686102a5c",
+      "id": 998390
+    },
+    {
+      "guid": "c2894cb3-b6b7-4680-b5c1-34801f3507db",
+      "id": 998389,
+      "line": [
+        [
+          -78.0,
+          -78.0
+        ],
+        [
+          78.0,
+          78.0
+        ]
+      ]
+    },
+    {
+      "guid": "a4b1b98b-7597-4483-a4eb-71f5af1118d5",
+      "id": 998388,
+      "line": [
+        [
+          -78.0,
+          78.0
+        ],
+        [
+          78.0,
+          -78.0
+        ]
+      ]
+    },
+    {
+      "guid": "b5ac0bc0-5cab-4c33-9d65-fd134bb0418d",
+      "id": 998387,
+      "text": {
+        "align": "center",
+        "at": [
+          0.0,
+          -210.0
+        ],
+        "height": 90.0,
+        "value": "{Circuit}"
+      },
+      "visible": "Show Circuit"
+    }
+  ],
+  "types": {
+    "LED 300mm (18 VA)": {
+      "Diameter": 300.0,
+      "Load": 18.0,
+      "Mounting Height": 2600.0
+    },
+    "LED 400mm (24 VA)": {
+      "Diameter": 400.0,
+      "Load": 24.0,
+      "Mounting Height": 2600.0
+    },
+    "LED 600mm (40 VA)": {
+      "Diameter": 600.0,
+      "Load": 40.0,
+      "Mounting Height": 2600.0
+    }
+  }
+}

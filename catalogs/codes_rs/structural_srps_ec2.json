@@ -1,0 +1,33 @@
+{
+  "code": "srps-en-1992-na",
+  "discipline": "structural",
+  "base_code": "eurocode",
+  "name": "Serbia — SRPS EN 1992-1-1 (Pravilnik za gradjevinske konstrukcije)",
+  "region": "Serbia",
+  "edition": "Sl. glasnik RS br. 89/2019, 52/2020, 122/2020",
+  "checked": false,
+  "references": [
+    "Pravilnik za gradjevinske konstrukcije (Sl. glasnik RS, br. 89/2019, 52/2020, 122/2020)",
+    "SRPS EN 1992-1-1 (Concrete structures — replaces legacy PBAB 87)",
+    "SRPS EN 1996 (Masonry structures — Porotherm/Giter/Ytong)",
+    "SRPS EN 1998 (Seismic design — mandatory vertical & horizontal cerclages/serklazi in Serbia)"
+  ],
+  "note": "Design helper aligned with Serbia's mandatory Eurocode adoption (not permit sign-off). Verify all National Annex parameters against official ISS/SRPS texts.",
+  "bimcraft_rules": {
+    "concrete": {
+      "standard": "SRPS EN 1992-1-1"
+    }
+  },
+  "srps_material_classes": {
+    "concrete": [
+      { "class": "C12/15", "replaces_legacy": "MB15", "use": "Lean / blinding concrete (mrsavi beton)" },
+      { "class": "C20/25", "replaces_legacy": "MB25", "use": "Light foundations and slabs" },
+      { "class": "C25/30", "replaces_legacy": "MB30", "use": "Standard Serbian residential/commercial structure" },
+      { "class": "C30/37", "replaces_legacy": "MB35/MB40", "use": "Heavy commercial, garages, columns, raft slabs" }
+    ],
+    "reinforcement_steel": [
+      { "class": "B500B", "replaces_legacy": "RA 400/500, GA 240/360", "fyk_mpa": 500 }
+    ]
+  },
+  "seismic_note": "All of Serbia lies in seismic zones requiring SRPS EN 1998 compliance (mandatory AB vertical and horizontal tie-columns/beams — serklazi)."
+}

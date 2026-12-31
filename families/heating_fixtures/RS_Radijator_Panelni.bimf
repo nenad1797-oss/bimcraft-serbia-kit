@@ -1,0 +1,513 @@
+{
+  "category": "generic",
+  "connectors": [
+    {
+      "at": [
+        "Width / 2",
+        "-Depth / 2 - 30",
+        "Mounting Height + Height - 50"
+      ],
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "domain": "hot",
+      "flow": "in",
+      "guid": "7f20e70e-bf2c-4c31-8130-6ee01fa83b32",
+      "id": 998325,
+      "kind": "pipe",
+      "load_va": 0.0,
+      "poles": 1,
+      "power_factor": 1.0,
+      "size": 15.0,
+      "voltage": 0.0
+    },
+    {
+      "at": [
+        "Width / 2",
+        "-Depth / 2 - 30",
+        "Mounting Height + 50"
+      ],
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "domain": "cold",
+      "flow": "out",
+      "guid": "6744d906-3243-45c8-95b8-1c672a96ebcf",
+      "id": 998324,
+      "kind": "pipe",
+      "load_va": 0.0,
+      "poles": 1,
+      "power_factor": 1.0,
+      "size": 15.0,
+      "voltage": 0.0
+    }
+  ],
+  "forms": [
+    {
+      "from": "Mounting Height",
+      "guid": "795a698f-b17d-48f2-8515-86508a3fe7f3",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998352,
+      "material": "RS PVC Profil Beli",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2",
+            "-Depth - 30"
+          ],
+          "guid": "06d87400-e1e2-4c26-969f-98ee83184f7a",
+          "id": 998347,
+          "start": [
+            "-Width / 2",
+            "-Depth - 30"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2",
+            "-Depth - 8"
+          ],
+          "guid": "2fa6fd33-bb3b-43d1-8e71-599df6b2e39b",
+          "id": 998346,
+          "start": [
+            "Width / 2",
+            "-Depth - 30"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2",
+            "-Depth - 8"
+          ],
+          "guid": "da99e034-c6f1-4dc7-8292-15e52dfb65b1",
+          "id": 998345,
+          "start": [
+            "Width / 2",
+            "-Depth - 8"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2",
+            "-Depth - 30"
+          ],
+          "guid": "a1f05510-f624-4481-8ca8-f29fc9bb9207",
+          "id": 998344,
+          "start": [
+            "-Width / 2",
+            "-Depth - 8"
+          ]
+        }
+      ],
+      "to": "Mounting Height + Height"
+    },
+    {
+      "from": "Mounting Height",
+      "guid": "947f638a-e622-42de-b55c-0ad39ea043f6",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998351,
+      "material": "RS PVC Profil Beli",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2",
+            -52.0
+          ],
+          "guid": "8ff977cb-ff29-4d1d-9930-ee419519f23c",
+          "id": 998343,
+          "start": [
+            "-Width / 2",
+            -52.0
+          ]
+        },
+        {
+          "end": [
+            "Width / 2",
+            -30.0
+          ],
+          "guid": "31f2555c-1209-4d84-841e-5a2f0d384998",
+          "id": 998342,
+          "start": [
+            "Width / 2",
+            -52.0
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2",
+            -30.0
+          ],
+          "guid": "7bc6c72b-6e84-4feb-9f94-eb0045c8352d",
+          "id": 998341,
+          "start": [
+            "Width / 2",
+            -30.0
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2",
+            -52.0
+          ],
+          "guid": "61a5ed8f-9881-49c3-bee1-fc5f3f166c51",
+          "id": 998340,
+          "start": [
+            "-Width / 2",
+            -30.0
+          ]
+        }
+      ],
+      "to": "Mounting Height + Height"
+    },
+    {
+      "from": "Mounting Height + 15",
+      "guid": "c92d3a06-7aaa-46f5-b1d9-5e02de7893da",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998350,
+      "material": "RS Okapnica Aluminijum",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2 - 8",
+            "-Depth - 8"
+          ],
+          "guid": "87417639-2fc6-4982-9271-17c5d27676b5",
+          "id": 998339,
+          "start": [
+            "-Width / 2 + 8",
+            "-Depth - 8"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - 8",
+            -52.0
+          ],
+          "guid": "f8f46510-64be-4d33-8116-b2fd15bc5128",
+          "id": 998338,
+          "start": [
+            "Width / 2 - 8",
+            "-Depth - 8"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + 8",
+            -52.0
+          ],
+          "guid": "f2b5f63b-1c04-431d-be21-9fc8536ef395",
+          "id": 998337,
+          "start": [
+            "Width / 2 - 8",
+            -52.0
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + 8",
+            "-Depth - 8"
+          ],
+          "guid": "06e2389b-70fe-4d3b-bc8a-05f3f4804f69",
+          "id": 998336,
+          "start": [
+            "-Width / 2 + 8",
+            -52.0
+          ]
+        }
+      ],
+      "to": "Mounting Height + Height - 6"
+    },
+    {
+      "from": "Mounting Height",
+      "guid": "2a167a53-9bbf-4f8f-b4c4-5f93d479e8ee",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998349,
+      "material": "RS PVC Profil Beli",
+      "sketch": [
+        {
+          "end": [
+            "-Width / 2 + 8",
+            "-Depth - 8"
+          ],
+          "guid": "8e35c121-e539-4cd0-a6f1-d85c2821a310",
+          "id": 998335,
+          "start": [
+            "-Width / 2",
+            "-Depth - 8"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2 + 8",
+            -52.0
+          ],
+          "guid": "6fd0b2d7-a7fe-424c-a90c-248073e9db25",
+          "id": 998334,
+          "start": [
+            "-Width / 2 + 8",
+            "-Depth - 8"
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2",
+            -52.0
+          ],
+          "guid": "aaff417c-5344-42bc-a392-b48aa3cc5722",
+          "id": 998333,
+          "start": [
+            "-Width / 2 + 8",
+            -52.0
+          ]
+        },
+        {
+          "end": [
+            "-Width / 2",
+            "-Depth - 8"
+          ],
+          "guid": "3096495e-eb09-41cf-bcc2-5445113f37ba",
+          "id": 998332,
+          "start": [
+            "-Width / 2",
+            -52.0
+          ]
+        }
+      ],
+      "to": "Mounting Height + Height"
+    },
+    {
+      "from": "Mounting Height",
+      "guid": "b2541735-89b4-4bec-b2a9-9e74f01d7777",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998348,
+      "material": "RS PVC Profil Beli",
+      "sketch": [
+        {
+          "end": [
+            "Width / 2",
+            "-Depth - 8"
+          ],
+          "guid": "269a601d-cfca-4d58-82b0-8891a3e0de6a",
+          "id": 998331,
+          "start": [
+            "Width / 2 - 8",
+            "-Depth - 8"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2",
+            -52.0
+          ],
+          "guid": "7a98efcc-f3bf-4cc6-be91-30d401ecfab5",
+          "id": 998330,
+          "start": [
+            "Width / 2",
+            "-Depth - 8"
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - 8",
+            -52.0
+          ],
+          "guid": "65a01564-eb0b-4521-a737-f95d7ac64369",
+          "id": 998329,
+          "start": [
+            "Width / 2",
+            -52.0
+          ]
+        },
+        {
+          "end": [
+            "Width / 2 - 8",
+            "-Depth - 8"
+          ],
+          "guid": "b63f006e-c9e8-4274-8bf1-8d3bd59e8950",
+          "id": 998328,
+          "start": [
+            "Width / 2 - 8",
+            -52.0
+          ]
+        }
+      ],
+      "to": "Mounting Height + Height"
+    }
+  ],
+  "name": "RS_Radijator_Panelni",
+  "parameters": [
+    {
+      "kind": "length",
+      "name": "Width",
+      "value": 1000.0
+    },
+    {
+      "kind": "length",
+      "name": "Height",
+      "value": 600.0
+    },
+    {
+      "kind": "length",
+      "name": "Depth",
+      "value": 102.0
+    },
+    {
+      "kind": "length",
+      "name": "Mounting Height",
+      "value": 120.0
+    },
+    {
+      "kind": "number",
+      "name": "Power_W",
+      "value": 1650.0
+    }
+  ],
+  "planes": [
+    {
+      "defines_origin": true,
+      "end": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1",
+      "level": true,
+      "name": "Ref. Level",
+      "reference": "bottom",
+      "start": [
+        -1000.0,
+        -0.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        1000.0,
+        0.0
+      ]
+    },
+    {
+      "defines_origin": true,
+      "end": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a2",
+      "name": "Center (Front/Back)",
+      "reference": "center_front_back",
+      "start": [
+        -1000.0,
+        -0.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1000.0
+      ]
+    },
+    {
+      "defines_origin": true,
+      "end": [
+        0.0,
+        1000.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a3",
+      "name": "Center (Left/Right)",
+      "reference": "center_left_right",
+      "start": [
+        -0.0,
+        -1000.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1000.0
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "guid": "23235d54-9497-4950-a991-5aea827082e3",
+      "id": 998327,
+      "line": [
+        [
+          "-Width / 2",
+          -132.0
+        ],
+        [
+          "Width / 2",
+          -132.0
+        ],
+        [
+          "Width / 2",
+          -30.0
+        ],
+        [
+          "-Width / 2",
+          -30.0
+        ],
+        [
+          "-Width / 2",
+          -132.0
+        ]
+      ]
+    },
+    {
+      "guid": "d2bb6fc1-4de1-44da-9b45-0cbe5aadfe8e",
+      "id": 998326,
+      "line": [
+        [
+          "-Width / 2",
+          -81.0
+        ],
+        [
+          "Width / 2",
+          -81.0
+        ]
+      ]
+    }
+  ],
+  "types": {
+    "Tip 22 — 1000 x 600 (1650 W)": {
+      "Depth": 102.0,
+      "Height": 600.0,
+      "Power_W": 1650.0,
+      "Width": 1000.0
+    },
+    "Tip 22 — 1200 x 600 (2000 W)": {
+      "Depth": 102.0,
+      "Height": 600.0,
+      "Power_W": 2000.0,
+      "Width": 1200.0
+    },
+    "Tip 22 — 1600 x 600 (2650 W)": {
+      "Depth": 102.0,
+      "Height": 600.0,
+      "Power_W": 2650.0,
+      "Width": 1600.0
+    },
+    "Tip 22 — 600 x 600 (1000 W)": {
+      "Depth": 102.0,
+      "Height": 600.0,
+      "Power_W": 1000.0,
+      "Width": 600.0
+    }
+  }
+}

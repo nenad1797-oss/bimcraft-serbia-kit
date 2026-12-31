@@ -1,0 +1,359 @@
+{
+  "category": "outlet",
+  "connectors": [
+    {
+      "classification": "receptacle",
+      "guid": "8f316b69-fdea-4701-b876-2e853f0961b9",
+      "id": 998436,
+      "kind": "power",
+      "load_va": "Load",
+      "poles": 1,
+      "power_factor": 0.85,
+      "system": "power-balanced",
+      "voltage": 230.0
+    }
+  ],
+  "forms": [
+    {
+      "from": "Mounting Height + (-43)",
+      "guid": "fda339bc-d6ca-4d33-8f60-8f9fbb234008",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998452,
+      "material": "RS PVC Profil Beli",
+      "sketch": [
+        {
+          "end": [
+            43.0,
+            -12.0
+          ],
+          "guid": "913d64ce-e41b-402b-ae64-2ba8884caf65",
+          "id": 998450,
+          "start": [
+            -43.0,
+            -12.0
+          ]
+        },
+        {
+          "end": [
+            43.0,
+            0.0
+          ],
+          "guid": "73813b88-9fdc-4e93-ab41-19d5cc5e28c0",
+          "id": 998449,
+          "start": [
+            43.0,
+            -12.0
+          ]
+        },
+        {
+          "end": [
+            -43.0,
+            0.0
+          ],
+          "guid": "9df507b2-f65b-4701-8024-252c8fa0b8c4",
+          "id": 998448,
+          "start": [
+            43.0,
+            0.0
+          ]
+        },
+        {
+          "end": [
+            -43.0,
+            -12.0
+          ],
+          "guid": "003b7230-9b7e-430f-ab14-8e80cfd13837",
+          "id": 998447,
+          "start": [
+            -43.0,
+            0.0
+          ]
+        }
+      ],
+      "to": "Mounting Height + 43"
+    },
+    {
+      "from": "Mounting Height + (-22)",
+      "guid": "60ba7d2d-e091-4315-a00c-b89ef20f8ffb",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998451,
+      "material": "RS Alu Profil Antracit RAL 7016",
+      "sketch": [
+        {
+          "end": [
+            22.0,
+            -16.0
+          ],
+          "guid": "f432652a-4824-4c5f-93c0-103d5cf6f3a7",
+          "id": 998446,
+          "start": [
+            -22.0,
+            -16.0
+          ]
+        },
+        {
+          "end": [
+            22.0,
+            -12.0
+          ],
+          "guid": "5c3d7a07-00e3-4b5d-aed3-47ab3f41bdb8",
+          "id": 998445,
+          "start": [
+            22.0,
+            -16.0
+          ]
+        },
+        {
+          "end": [
+            -22.0,
+            -12.0
+          ],
+          "guid": "e093b65c-4079-4cac-b8af-2fce72cb7fd6",
+          "id": 998444,
+          "start": [
+            22.0,
+            -12.0
+          ]
+        },
+        {
+          "end": [
+            -22.0,
+            -16.0
+          ],
+          "guid": "fbb245b7-d6d6-4c63-81a6-41259fcb7924",
+          "id": 998443,
+          "start": [
+            -22.0,
+            -12.0
+          ]
+        }
+      ],
+      "to": "Mounting Height + 22"
+    }
+  ],
+  "name": "RS_Uticnica_Schuko_230V",
+  "parameters": [
+    {
+      "kind": "length",
+      "name": "Mounting Height",
+      "value": 300.0
+    },
+    {
+      "kind": "number",
+      "name": "Load",
+      "value": 200.0
+    },
+    {
+      "kind": "text",
+      "name": "IP_Rating",
+      "value": "IP20"
+    },
+    {
+      "instance": true,
+      "kind": "text",
+      "name": "Circuit",
+      "value": "-"
+    },
+    {
+      "instance": true,
+      "kind": "yesno",
+      "name": "Show Circuit",
+      "value": false
+    },
+    {
+      "instance": true,
+      "kind": "integer",
+      "name": "Label Position",
+      "value": 0
+    },
+    {
+      "instance": true,
+      "kind": "length",
+      "name": "Symbol Offset X",
+      "value": 0.0
+    },
+    {
+      "instance": true,
+      "kind": "length",
+      "name": "Symbol Offset Y",
+      "value": 0.0
+    }
+  ],
+  "planes": [
+    {
+      "defines_origin": true,
+      "end": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1",
+      "level": true,
+      "name": "Ref. Level",
+      "reference": "bottom",
+      "start": [
+        -1000.0,
+        -0.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        1000.0,
+        0.0
+      ]
+    },
+    {
+      "defines_origin": true,
+      "end": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a2",
+      "name": "Center (Front/Back)",
+      "reference": "center_front_back",
+      "start": [
+        -1000.0,
+        -0.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1000.0
+      ]
+    },
+    {
+      "defines_origin": true,
+      "end": [
+        0.0,
+        1000.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a3",
+      "name": "Center (Left/Right)",
+      "reference": "center_left_right",
+      "start": [
+        -0.0,
+        -1000.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1000.0
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "arc": {
+        "centre": [
+          0.0,
+          -100.0
+        ],
+        "from": 0.0,
+        "radius": 80.0,
+        "to": 180.0
+      },
+      "guid": "8b5f7091-bd2c-4d91-8e59-72356493d93d",
+      "id": 998442
+    },
+    {
+      "guid": "28964a93-54d4-41e5-8c45-b07d29fa6bea",
+      "id": 998441,
+      "line": [
+        [
+          0.0,
+          -20.0
+        ],
+        [
+          0.0,
+          40.0
+        ]
+      ]
+    },
+    {
+      "guid": "bc4a1b2d-5499-4d13-9f6d-faf59627c5ce",
+      "id": 998440,
+      "line": [
+        [
+          -90.0,
+          40.0
+        ],
+        [
+          90.0,
+          40.0
+        ]
+      ]
+    },
+    {
+      "guid": "4f93d360-eb0c-4562-8ae6-e79f85a4d4f4",
+      "id": 998439,
+      "line": [
+        [
+          -80.0,
+          -100.0
+        ],
+        [
+          -100.0,
+          -100.0
+        ]
+      ]
+    },
+    {
+      "guid": "2f3007b3-378b-49b2-a6a0-356b6a3592ce",
+      "id": 998438,
+      "line": [
+        [
+          80.0,
+          -100.0
+        ],
+        [
+          100.0,
+          -100.0
+        ]
+      ]
+    },
+    {
+      "guid": "bddffbd7-760c-4bb7-ad26-315d98d92388",
+      "id": 998437,
+      "text": {
+        "align": "center",
+        "at": [
+          0.0,
+          -210.0
+        ],
+        "height": 90.0,
+        "value": "{Circuit}"
+      },
+      "visible": "Show Circuit"
+    }
+  ],
+  "types": {
+    "Kuhinja 1100 (Schuko)": {
+      "IP_Rating": "IP20",
+      "Load": 2000.0,
+      "Mounting Height": 1100.0
+    },
+    "Kupatilo 1150 (IP44)": {
+      "IP_Rating": "IP44",
+      "Load": 1500.0,
+      "Mounting Height": 1150.0
+    },
+    "Niska 300 (Schuko)": {
+      "IP_Rating": "IP20",
+      "Load": 200.0,
+      "Mounting Height": 300.0
+    },
+    "Visoka 2100 (Klima/Bojler)": {
+      "IP_Rating": "IP20",
+      "Load": 2500.0,
+      "Mounting Height": 2100.0
+    }
+  }
+}

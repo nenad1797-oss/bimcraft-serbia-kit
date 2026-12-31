@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local downloaded asset cache & dual-format BIMobject library
+asset-bridge/cache/
+assets_bimobject/
+
+# Blender backup files
+*.blend1
+*.blend2
+
+# Temp / OS files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

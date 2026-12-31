@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "regulation": "Pravilnik o energetskoj efikasnosti zgrada (Sl. glasnik RS br. 61/2011)",
+  "conventions": {
+    "walls": "exterior_to_interior",
+    "floors": "top_to_bottom",
+    "roofs": "top_to_bottom",
+    "bimcraft_layer_functions": ["structure", "substrate", "thermal", "membrane", "finish"]
+  },
+  "walls": [
+    {
+      "id": "NW-01",
+      "name": "RS NW-01 Akusticki Studio W115",
+      "description": "Double Knauf W115 acoustic wall (2x12.5 GKB + 75 wool + air gap + 75 wool + 2x12.5 GKB)",
+      "tags": ["acoustic", "studio", "cinema", "drywall"],
+      "use_case": "High-insulation acoustic walls for recording studios, cinemas, or conference rooms",
+      "pravilnik_element_class": "interior_partition",
+      "u_max_new": null,
+      "u_max_existing": null,
+      "r_si": 0.13,
+      "r_se": 0.13,
+      "expected_u_w_m2k": null,
+      "brgp_bonus_rule": "none",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "knauf_gkb", "thickness_mm": 25, "function": "finish" },
+        { "material_id": "knauf_unifit_035", "thickness_mm": 75, "function": "thermal" },
+        { "material_id": "vent_air_gap", "thickness_mm": 25, "function": "substrate" },
+        { "material_id": "knauf_unifit_035", "thickness_mm": 75, "function": "structure" },
+        { "material_id": "knauf_gkb", "thickness_mm": 25, "function": "finish" }
+      ]
+    },
+    {
+      "id": "NW-02",
+      "name": "RS NW-02 Pozarno Okno REI 120",
+      "description": "Fire-rated elevator/MEP shaft wall REI 120 (AB 200 mm + Knauf Fireboard lining)",
+      "tags": ["fire", "rei120", "shaft", "elevator"],
+      "use_case": "Fire-compartmented elevator shafts and vertical installation risers",
+      "pravilnik_element_class": "interior_partition",
+      "u_max_new": null,
+      "u_max_existing": null,
+      "r_si": 0.13,
+      "r_se": 0.13,
+      "expected_u_w_m2k": null,
+      "brgp_bonus_rule": "none",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "knauf_fireboard", "thickness_mm": 20, "function": "finish" },
+        { "material_id": "ab_c25_30", "thickness_mm": 200, "function": "structure" },
+        { "material_id": "knauf_fireboard", "thickness_mm": 20, "function": "finish" }
+      ]
+    },
+    {
+      "id": "NW-03",
+      "name": "RS NW-03 Pasivna Kuca EPS Plus 20",
+      "description": "Passive house exterior wall (Porotherm 25 S + 20 cm graphite EPS AF Plus)",
+      "tags": ["passive", "residential", "nzeb", "low-energy"],
+      "use_case": "Passive / near-zero energy houses targeting Q_H,nd <= 15 kWh/(m2*a)",
+      "pravilnik_element_class": "exterior_wall",
+      "u_max_new": 0.30,
+      "u_max_existing": 0.40,
+      "r_si": 0.13,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.13,
+      "brgp_bonus_rule": "heterogeneous_insulation_over_50mm_excluded",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "facade_render_etics", "thickness_mm": 7, "function": "finish" },
+        { "material_id": "eps_af_plus_graphite", "thickness_mm": 200, "function": "thermal" },
+        { "material_id": "etics_adhesive", "thickness_mm": 5, "function": "substrate" },
+        { "material_id": "porotherm_25_s", "thickness_mm": 250, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "NW-04",
+      "name": "RS NW-04 Sendvic Panel PIR 120",
+      "description": "Industrial hall metal-faced PIR sandwich panel wall (120 mm PIR core)",
+      "tags": ["industrial", "warehouse", "steel", "hall"],
+      "use_case": "Steel-framed warehouses, production halls, and logistics buildings",
+      "pravilnik_element_class": "exterior_wall",
+      "u_max_new": 0.30,
+      "u_max_existing": 0.40,
+      "r_si": 0.13,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.19,
+      "brgp_bonus_rule": "none",
+      "layer_order": "exterior_to_interior",
+      "layers": [
+        { "material_id": "steel_sheet", "thickness_mm": 1, "function": "finish" },
+        { "material_id": "pir_board", "thickness_mm": 120, "function": "structure" },
+        { "material_id": "steel_sheet", "thickness_mm": 1, "function": "finish" }
+      ]
+    }
+  ],
+  "floors": [],
+  "roofs": [
+    {
+      "id": "NR-01",
+      "name": "RS NR-01 Ekstenzivni Zeleni Krov",
+      "description": "Extensive green roof over AB slab (substrate 100 mm + drainage + root barrier + 24 cm XPS)",
+      "tags": ["green-roof", "ecological", "terrace"],
+      "use_case": "Multi-family/commercial flat roofs requiring rainwater retention and greenery",
+      "pravilnik_element_class": "flat_roof",
+      "u_max_new": 0.15,
+      "u_max_existing": 0.20,
+      "r_si": 0.10,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.13,
+      "brgp_bonus_rule": "none",
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "green_roof_substrate", "thickness_mm": 100, "function": "finish" },
+        { "material_id": "cepasta_folija", "thickness_mm": 25, "function": "membrane" },
+        { "material_id": "xps_top_30", "thickness_mm": 240, "function": "thermal" },
+        { "material_id": "bitumen_kondor", "thickness_mm": 8, "function": "membrane" },
+        { "material_id": "beton_za_pad", "thickness_mm": 80, "function": "substrate" },
+        { "material_id": "ab_c25_30", "thickness_mm": 200, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" }
+      ]
+    },
+    {
+      "id": "NR-02",
+      "name": "RS NR-02 Obrnuti Prohodni Krov",
+      "description": "Inverted walkable terrace roof (pavers on pedestals + 22 cm XPS + waterproofing + AB)",
+      "tags": ["inverted-roof", "walkable", "terrace"],
+      "use_case": "Walkable roof terraces with heavy protection over waterproofing",
+      "pravilnik_element_class": "flat_roof",
+      "u_max_new": 0.15,
+      "u_max_existing": 0.20,
+      "r_si": 0.10,
+      "r_se": 0.04,
+      "expected_u_w_m2k": 0.14,
+      "brgp_bonus_rule": "none",
+      "layer_order": "top_to_bottom",
+      "layers": [
+        { "material_id": "ceramic_tile", "thickness_mm": 20, "function": "finish" },
+        { "material_id": "vent_air_gap", "thickness_mm": 40, "function": "substrate" },
+        { "material_id": "xps_top_30", "thickness_mm": 220, "function": "thermal" },
+        { "material_id": "bitumen_kondor", "thickness_mm": 8, "function": "membrane" },
+        { "material_id": "beton_za_pad", "thickness_mm": 80, "function": "substrate" },
+        { "material_id": "ab_c25_30", "thickness_mm": 200, "function": "structure" },
+        { "material_id": "gypsum_plaster_mp75", "thickness_mm": 15, "function": "finish" }
+      ]
+    }
+  ],
+  "strip_footings": [],
+  "pad_footings": []
+}

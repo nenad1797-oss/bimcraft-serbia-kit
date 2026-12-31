@@ -1,0 +1,334 @@
+{
+  "category": "switch",
+  "connectors": [
+    {
+      "classification": "switching",
+      "guid": "f81ba308-7b10-4e1d-bc5b-0cfc3e0b8417",
+      "id": 998407,
+      "kind": "switch",
+      "load_va": 0.0,
+      "poles": 1,
+      "power_factor": 1.0,
+      "system": "switch",
+      "voltage": 0.0
+    }
+  ],
+  "forms": [
+    {
+      "from": "Mounting Height + (-43)",
+      "guid": "f3b5f878-cb4a-4309-a277-e5bb6525d04b",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998421,
+      "material": "RS PVC Profil Beli",
+      "sketch": [
+        {
+          "end": [
+            43.0,
+            -12.0
+          ],
+          "guid": "9c01f654-bc90-4e12-ac61-0e6d0203d758",
+          "id": 998419,
+          "start": [
+            -43.0,
+            -12.0
+          ]
+        },
+        {
+          "end": [
+            43.0,
+            0.0
+          ],
+          "guid": "acedeb5a-b314-43ac-87d6-f2e623691074",
+          "id": 998418,
+          "start": [
+            43.0,
+            -12.0
+          ]
+        },
+        {
+          "end": [
+            -43.0,
+            0.0
+          ],
+          "guid": "2b1062d7-00d8-4849-9f20-50c9e7f9d4f5",
+          "id": 998417,
+          "start": [
+            43.0,
+            0.0
+          ]
+        },
+        {
+          "end": [
+            -43.0,
+            -12.0
+          ],
+          "guid": "8d61abff-7c72-447e-b201-5eb60aafc5ef",
+          "id": 998416,
+          "start": [
+            -43.0,
+            0.0
+          ]
+        }
+      ],
+      "to": "Mounting Height + 43"
+    },
+    {
+      "from": "Mounting Height + (-25)",
+      "guid": "ed4b0a73-a033-4298-8096-2a9cc04e0b71",
+      "host": {
+        "plane": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1"
+      },
+      "id": 998420,
+      "material": "RS Vrata MDF Belo",
+      "sketch": [
+        {
+          "end": [
+            25.0,
+            -20.0
+          ],
+          "guid": "5f193a2c-0b17-42fa-8a79-f63e08c24446",
+          "id": 998415,
+          "start": [
+            -25.0,
+            -20.0
+          ]
+        },
+        {
+          "end": [
+            25.0,
+            -12.0
+          ],
+          "guid": "865190ba-a3e7-4905-b59f-00fbff08ed29",
+          "id": 998414,
+          "start": [
+            25.0,
+            -20.0
+          ]
+        },
+        {
+          "end": [
+            -25.0,
+            -12.0
+          ],
+          "guid": "00529867-39b5-418e-98a3-6b5c344c84d5",
+          "id": 998413,
+          "start": [
+            25.0,
+            -12.0
+          ]
+        },
+        {
+          "end": [
+            -25.0,
+            -20.0
+          ],
+          "guid": "8f9a854a-4e69-4ad2-bbbf-158f4426eb32",
+          "id": 998412,
+          "start": [
+            -25.0,
+            -12.0
+          ]
+        }
+      ],
+      "to": "Mounting Height + 25"
+    }
+  ],
+  "name": "RS_Prekidac_Jednopolni",
+  "parameters": [
+    {
+      "kind": "length",
+      "name": "Mounting Height",
+      "value": 1050.0
+    },
+    {
+      "kind": "text",
+      "name": "Switch_Type",
+      "value": "Jednopolni"
+    },
+    {
+      "instance": true,
+      "kind": "text",
+      "name": "Circuit",
+      "value": "-"
+    },
+    {
+      "instance": true,
+      "kind": "yesno",
+      "name": "Show Circuit",
+      "value": false
+    },
+    {
+      "instance": true,
+      "kind": "text",
+      "name": "Circuit 2",
+      "value": "-"
+    },
+    {
+      "instance": true,
+      "kind": "yesno",
+      "name": "Show Circuit 2",
+      "value": false
+    },
+    {
+      "instance": true,
+      "kind": "integer",
+      "name": "Label Position",
+      "value": 0
+    },
+    {
+      "instance": true,
+      "kind": "length",
+      "name": "Symbol Offset X",
+      "value": 0.0
+    },
+    {
+      "instance": true,
+      "kind": "length",
+      "name": "Symbol Offset Y",
+      "value": 0.0
+    }
+  ],
+  "planes": [
+    {
+      "defines_origin": true,
+      "end": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a1",
+      "level": true,
+      "name": "Ref. Level",
+      "reference": "bottom",
+      "start": [
+        -1000.0,
+        -0.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        1000.0,
+        0.0
+      ]
+    },
+    {
+      "defines_origin": true,
+      "end": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a2",
+      "name": "Center (Front/Back)",
+      "reference": "center_front_back",
+      "start": [
+        -1000.0,
+        -0.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1000.0
+      ]
+    },
+    {
+      "defines_origin": true,
+      "end": [
+        0.0,
+        1000.0,
+        0.0
+      ],
+      "guid": "9e3c0a10-1f0b-4d8c-8a5e-0000000000a3",
+      "name": "Center (Left/Right)",
+      "reference": "center_left_right",
+      "start": [
+        -0.0,
+        -1000.0,
+        -0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1000.0
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "arc": {
+        "centre": [
+          0.0,
+          0.0
+        ],
+        "from": 0.0,
+        "radius": 55.0,
+        "to": 360.0
+      },
+      "guid": "5343d40f-0763-4ad3-9991-f6674c2f3425",
+      "id": 998411
+    },
+    {
+      "guid": "dcf6821a-46c3-49d7-bb49-96ae05d038f1",
+      "id": 998410,
+      "line": [
+        [
+          38.0,
+          38.0
+        ],
+        [
+          150.0,
+          150.0
+        ]
+      ]
+    },
+    {
+      "guid": "3599b44a-ec45-419d-8517-afea46b1003a",
+      "id": 998409,
+      "line": [
+        [
+          150.0,
+          150.0
+        ],
+        [
+          190.0,
+          110.0
+        ]
+      ]
+    },
+    {
+      "guid": "688472c9-c1e6-403b-9579-b53c85218904",
+      "id": 998408,
+      "text": {
+        "align": "center",
+        "at": [
+          0.0,
+          -170.0
+        ],
+        "height": 90.0,
+        "value": "{Circuit}"
+      },
+      "visible": "Show Circuit"
+    }
+  ],
+  "types": {
+    "Jednopolni 1050": {
+      "Mounting Height": 1050.0,
+      "Switch_Type": "Jednopolni"
+    },
+    "Naizmenicni 1050": {
+      "Mounting Height": 1050.0,
+      "Switch_Type": "Naizmenicni"
+    },
+    "Serijski 1050": {
+      "Mounting Height": 1050.0,
+      "Switch_Type": "Serijski"
+    },
+    "Unakrsni 1050": {
+      "Mounting Height": 1050.0,
+      "Switch_Type": "Unakrsni"
+    }
+  }
+}
