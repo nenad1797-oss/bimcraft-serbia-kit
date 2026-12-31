@@ -29,7 +29,7 @@ Copy-paste the prompt below into your teammate's Antigravity to get a **100% ide
 >    - Run `blender -b --python-exit-code 1 --python bimolex\tests\test_bimolex.py` and confirm `ALL BIMOLEX TESTS PASSED!`.
 >    - Run `blender -b --factory-startup --python-exit-code 1 --python "<HDRI_SPLIT_DIR>\tests\test_hdri_split.py"` and confirm `ALL HDRI SPLIT TESTS PASSED`.
 >    - Start the silent local bridge (`python asset-bridge\server.py`) and verify `http://127.0.0.1:41735/health` responds OK.
->    - Print the exact path to `browser-addon\` so I can click **Load unpacked** in Chrome/Edge/Firefox (keep **`+ Auto-3D`** ON).
+>    - Print the exact path to `browser-addon\manifest.json` so I can load it in **Firefox** (`about:debugging#/runtime/this-firefox` → **Load Temporary Add-on...** → pick `browser-addon\manifest.json`; it's already pre-configured for Firefox out of the box, keep **`+ Auto-3D`** ON). *(For Chrome/Edge/Brave, rename `manifest.chrome.json` to `manifest.json` first.)*
 
 ---
 
